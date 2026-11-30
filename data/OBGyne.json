@@ -4030,5 +4030,2505 @@
     "tags": [
       "Menopause"
     ]
+  },
+  {
+    "id": "MD205-2NDSHIFT-001",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 28-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after uncomplicated placental expulsion, the nurse notes continuous, brisk bright-red vaginal bleeding. On physical examination, blood pressure is 94/58 mmHg, heart rate is 112 bpm, and palpation of the lower abdomen reveals a soft, boggy, poorly contracted uterine fundus extending 3 cm above the umbilicus. Bimanual uterine massage is immediately initiated, and an intravenous bolus of oxytocin is infusing. Which pharmacologic agent is the most appropriate next-line uterotonic if atony persists?",
+    "questionImage": null,
+    "options": [
+      "Intramuscular Methylergonovine 0.2 mg",
+      "Intravenous Tranexamic acid 1 g",
+      "Sublingual or rectal Misoprostol 800–1,000 µg",
+      "Intramuscular 15-methyl PGF2α 0.25 mg"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Intramuscular 15-methyl PGF2α 0.25 mg\n\nPersistent uterine atony requires a second uterotonic. Carboprost (15-methyl PGF2α) is an effective escalation after oxytocin when no contraindication such as asthma is present.\n\nOption-by-option analysis:\nA. Intramuscular Methylergonovine 0.2 mg — A reasonable alternative second-line agent, but it is avoided with hypertension or preeclampsia; this item keys carboprost.\nB. Intravenous Tranexamic acid 1 g — Tranexamic acid is an antifibrinolytic adjunct, not a uterotonic, so it does not treat atony.\nC. Sublingual or rectal Misoprostol 800–1,000 µg — Misoprostol is a weaker uterotonic used as an adjunct or when other agents are unavailable.\nD. Intramuscular 15-methyl PGF2α 0.25 mg — Correct. Persistent uterine atony requires a second uterotonic. Carboprost (15-methyl PGF2α) is an effective escalation after oxytocin when no contraindication such as asthma is present.\n\nNote: ACOG also lists methylergonovine as an acceptable second-line agent when there is no hypertension; this item keys carboprost.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Application",
+    "itemNumber": 1
+  },
+  {
+    "id": "MD205-2NDSHIFT-002",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 32-year-old G1P1 with chronic hypertension and well-controlled moderate persistent asthma experiences postpartum hemorrhage secondary to uterine atony refractory to continuous intravenous oxytocin infusion. Her blood pressure is 168/104 mmHg, heart rate is 108 bpm, and respiratory rate is 18 breaths/min with clear breath sounds bilaterally. Which uterotonic agent is strictly CONTRAINDICATED in this patient due to her underlying medical conditions?",
+    "questionImage": null,
+    "options": [
+      "Methylergonovine maleate",
+      "Misoprostol",
+      "Dinoprostone vaginal suppository",
+      "Carbetocin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Methylergonovine maleate\n\nMethylergonovine causes vasoconstriction and can worsen severe hypertension; avoid with hypertension/preeclampsia.\n\nOption-by-option analysis:\nA. Methylergonovine maleate — Correct. Methylergonovine causes vasoconstriction and can worsen severe hypertension; avoid with hypertension/preeclampsia.\nB. Misoprostol — Misoprostol is not a vasoconstrictor and is safe with hypertension and asthma.\nC. Dinoprostone vaginal suppository — Dinoprostone (PGE2) causes bronchodilation and is not contraindicated by hypertension or asthma.\nD. Carbetocin — Carbetocin is a long-acting oxytocin analog with no vasoconstrictor effect.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 2
+  },
+  {
+    "id": "MD205-2NDSHIFT-003",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 24-year-old primipara delivers a 3,600 g infant. During active management of the third stage of labor, aggressive fundal pressure combined with umbilical cord traction is applied before placental separation. The patient suddenly screams with severe lower abdominal pain and exhibits sudden pallor. Her blood pressure drops acutely to 70/40 mmHg with a pulse of 130 bpm. Abdominal palpation reveals a deep cup-shaped depression where the fundus should be, and vaginal examination identifies a dark, red-blue, rounded, fleshy mass protruding through the dilated cervix. Which sequence of emergency maneuvers is clinically correct?",
+    "questionImage": null,
+    "options": [
+      "Administer intramuscular methylergonovine, manually detach the adherent placenta, and apply cephalad pressure to the uterus.",
+      "Transfer immediately for emergent laparotomy, perform uterine artery ligation, and resect the prolapsed lower uterine segment.",
+      "Immediately detach the placenta from the uterine wall, infuse 40 units of oxytocin, and push the cervix upward.",
+      "Administer uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, and then administer high-dose uterotonics."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Administer uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, and then administer high-dose uterotonics.\n\nAcute uterine inversion: resuscitate, promptly replace uterus (Johnson maneuver), consider uterine relaxation, then uterotonics after replacement to maintain tone.\n\nOption-by-option analysis:\nA. Administer intramuscular methylergonovine, manually detach the adherent placenta, and apply cephalad pressure to the uterus. — Methylergonovine contracts the cervix and uterus before replacement, trapping the inversion; the placenta should not be detached first.\nB. Transfer immediately for emergent laparotomy, perform uterine artery ligation, and resect the prolapsed lower uterine segment. — Laparotomy is reserved for failed vaginal replacement; resection of the lower segment is not part of management.\nC. Immediately detach the placenta from the uterine wall, infuse 40 units of oxytocin, and push the cervix upward. — Detaching the placenta first increases hemorrhage, and oxytocin before replacement worsens cervical constriction.\nD. Administer uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, and then administer high-dose uterotonics. — Correct. Acute uterine inversion: resuscitate, promptly replace uterus (Johnson maneuver), consider uterine relaxation, then uterotonics after replacement to maintain tone.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 3
+  },
+  {
+    "id": "MD205-2NDSHIFT-004",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 34-year-old G3P2 with two prior low transverse cesarean deliveries is evaluated at 34 weeks gestation. A routine transabdominal and transvaginal ultrasound demonstrates an anterior low-lying placenta completely covering the internal cervical os. Color Doppler imaging reveals marked loss of the normal retroplacental hypoechoic clear zone, extensive lacunar vascular spaces within the placental parenchyma creating a 'moth-eaten' appearance, and tortuous vascular bridges crossing the uterine serosa into the bladder wall. Which clinical diagnosis is best supported by these sonographic findings?",
+    "questionImage": null,
+    "options": [
+      "Placenta accreta",
+      "Placenta percreta",
+      "Placenta increta",
+      "Placenta previa totalis"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Placenta percreta\n\nPlacental tissue traversing the uterine serosa into adjacent bladder tissue indicates percreta (invasion through myometrium and serosa).\n\nOption-by-option analysis:\nA. Placenta accreta — Accreta villi attach to the myometrium without invading it; no serosal or bladder involvement.\nB. Placenta percreta — Correct. Placental tissue traversing the uterine serosa into adjacent bladder tissue indicates percreta (invasion through myometrium and serosa).\nC. Placenta increta — Increta invades the myometrium but does not reach the serosa or bladder.\nD. Placenta previa totalis — Total previa describes location, which coexists here, but the findings asked about indicate invasion.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Application",
+    "itemNumber": 4
+  },
+  {
+    "id": "MD205-2NDSHIFT-005",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 29-year-old G1P1 undergoes an uncomplicated vacuum-assisted vaginal delivery for prolonged second-stage labor. Thirty minutes postpartum, despite a firmly contracted uterine fundus at the level of the umbilicus, persistent and steady bright-red vaginal bleeding is observed dripping into the collection drape. Total measured blood loss reaches 1,100 mL. Her vital signs are: BP 100/60 mmHg, HR 102 bpm. What is the most appropriate next diagnostic action?",
+    "questionImage": null,
+    "options": [
+      "Order a stat coagulation profile and transfuse 2 units of uncrossed packed red blood cells.",
+      "Perform immediate bimanual compression and insert a Bakri intrauterine balloon.",
+      "Administer intramuscular 15-methyl prostaglandin F2α to treat concealed uterine atony.",
+      "Inspect the cervix, vagina, and perineum under adequate regional anesthesia and direct lighting."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Inspect the cervix, vagina, and perineum under adequate regional anesthesia and direct lighting.\n\nFirm uterus with ongoing bleeding suggests genital tract trauma; inspect cervix, vagina, and perineum.\n\nOption-by-option analysis:\nA. Order a stat coagulation profile and transfuse 2 units of uncrossed packed red blood cells. — A coagulopathy work-up and transfusion are not the next step in a stable patient with a firm uterus; look for trauma first.\nB. Perform immediate bimanual compression and insert a Bakri intrauterine balloon. — Bimanual compression and a Bakri balloon treat atony, and the uterus is firm.\nC. Administer intramuscular 15-methyl prostaglandin F2α to treat concealed uterine atony. — Carboprost treats atony, but the uterus here is well contracted.\nD. Inspect the cervix, vagina, and perineum under adequate regional anesthesia and direct lighting. — Correct. Firm uterus with ongoing bleeding suggests genital tract trauma; inspect cervix, vagina, and perineum.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 5
+  },
+  {
+    "id": "MD205-2NDSHIFT-006",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "According to consensus definitions in Williams Obstetrics and ACOG/POGS clinical guidelines, what is the standardized threshold criterion for defining Postpartum Hemorrhage (PPH) regardless of the route of delivery?",
+    "questionImage": null,
+    "options": [
+      "Cumulative blood loss ≥500 mL",
+      "Cumulative blood loss ≥1,000 mL",
+      "Cumulative blood loss ≥750 mL",
+      "Cumulative blood loss exceeding 10% of total maternal circulating plasma volume"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Cumulative blood loss ≥1,000 mL\n\nCurrent consensus defines PPH as cumulative blood loss ≥1,000 mL or blood loss with signs/symptoms of hypovolemia, regardless of delivery route.\n\nOption-by-option analysis:\nA. Cumulative blood loss ≥500 mL — 500 mL for vaginal birth is the older definition and does not match the current consensus.\nB. Cumulative blood loss ≥1,000 mL — Correct. Current consensus defines PPH as cumulative blood loss ≥1,000 mL or blood loss with signs/symptoms of hypovolemia, regardless of delivery route.\nC. Cumulative blood loss ≥750 mL — 750 mL is not a recognized PPH threshold.\nD. Cumulative blood loss exceeding 10% of total maternal circulating plasma volume — A percentage of plasma volume is not used as a definition.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 6
+  },
+  {
+    "id": "MD205-2NDSHIFT-007",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G2P1 at 39 weeks gestation undergoes emergent cesarean delivery for nonreassuring fetal status. Extensive intraoperative uterine atony develops that fails to respond to intravenous oxytocin, intramuscular carboprost, and rectal misoprostol. The obstetrical team decides to initiate conservative mechanical tamponade prior to attempting surgical compression sutures or hysterectomy. Which device and technique represents standard evidence-based management?",
+    "questionImage": null,
+    "options": [
+      "Tight intraabdominal packing using multiple sterile laparotomy sponges soaked in warm saline.",
+      "Transcervical insertion of a Foley catheter inflated with 30 mL of sterile water.",
+      "Insertion of an intrauterine Bakri balloon filled with 300–500 mL of sterile isotonic saline",
+      "Manual digital compression of the abdominal aorta against the lumbar spine for 45 continuous minutes."
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Insertion of an intrauterine Bakri balloon filled with 300–500 mL of sterile isotonic saline\n\nIntrauterine balloon tamponade is a uterus-preserving mechanical option for refractory atony after uterotonics.\n\nOption-by-option analysis:\nA. Tight intraabdominal packing using multiple sterile laparotomy sponges soaked in warm saline. — Intraabdominal sponge packing is not a standard uterine-sparing tamponade technique.\nB. Transcervical insertion of a Foley catheter inflated with 30 mL of sterile water. — A Foley with 30 mL is too small for the uterine cavity and is not the standard device.\nC. Insertion of an intrauterine Bakri balloon filled with 300–500 mL of sterile isotonic saline — Correct. Intrauterine balloon tamponade is a uterus-preserving mechanical option for refractory atony after uterotonics.\nD. Manual digital compression of the abdominal aorta against the lumbar spine for 45 continuous minutes. — Aortic compression for 45 minutes is a temporizing measure and risks ischemia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Application",
+    "itemNumber": 7
+  },
+  {
+    "id": "MD205-2NDSHIFT-008",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 22-year-old primipara delivered a 3,400 g infant over an uncomplicated midline episiotomy 3 hours ago. She calls the postpartum nurse complaining of agonizing, escalating pelvic pressure and severe unilateral rectal and perineal pain that is unresponsive to oral acetaminophen and ibuprofen. On physical examination, the uterine fundus is firm and non-tender at the level of the umbilicus. Vaginal inspection reveals a tense, exquisitely tender, violaceous, fluctuant 6-cm mass protruding from the right lateral vaginal wall near the ischial spine with intact overlying mucosa. What is the most appropriate management?",
+    "questionImage": null,
+    "options": [
+      "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels.",
+      "Perform immediate transcatheter arterial embolization of the hypogastric artery under fluoroscopy.",
+      "Insert an indwelling Foley catheter and apply tight vaginal gauze packing without incision.",
+      "Apply cold ice packs, administer broad-spectrum intravenous antibiotics, and observe for 24 hours."
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels.\n\nA tense, exquisitely painful vulvovaginal/perineal mass with pressure and a firm uterus indicates a genital-tract hematoma (concealed bleeding). Large or expanding hematomas are treated surgically: incise, evacuate clot, ligate bleeding vessels, and close or drain. Embolization is an adjunct when surgical control fails or the bleeding is deep; small, stable hematomas can be observed.\n\nOption-by-option analysis:\nA. Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels. — Correct. A tense, exquisitely painful vulvovaginal/perineal mass with pressure and a firm uterus indicates a genital-tract hematoma (concealed bleeding).\nB. Perform immediate transcatheter arterial embolization of the hypogastric artery under fluoroscopy. — Embolization is reserved for bleeding that cannot be controlled surgically or is deep or retroperitoneal; it is not first-line for an accessible vulvovaginal hematoma.\nC. Insert an indwelling Foley catheter and apply tight vaginal gauze packing without incision. — Packing alone does not evacuate an expanding hematoma or ligate the bleeding vessel.\nD. Apply cold ice packs, administer broad-spectrum intravenous antibiotics, and observe for 24 hours. — Ice and observation suit small, stable hematomas only; this one is large and expanding.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 8
+  },
+  {
+    "id": "MD205-2NDSHIFT-009",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Based on landmark findings from the international WOMAN (World Maternal Antifibrinolytic) trial detailed in obstetrical hemorrhage protocols, what is the critical time window within which intravenous Tranexamic Acid (TXA) must be administered following the onset of postpartum hemorrhage to achieve significant reduction in maternal mortality from bleeding?",
+    "questionImage": null,
+    "options": [
+      "Within 60 minutes of delivery",
+      "Within 3 hours of birth or hemorrhage onset",
+      "Within 6 hours of birth or hemorrhage onset",
+      "Within 12 hours of delivery"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Within 3 hours of birth or hemorrhage onset\n\nTXA should be given as early as possible and within 3 hours of birth for PPH; later administration has no demonstrated benefit and may harm.\n\nOption-by-option analysis:\nA. Within 60 minutes of delivery — WOMAN trial benefit was shown within 3 hours, not limited to 60 minutes, although earlier is better.\nB. Within 3 hours of birth or hemorrhage onset — Correct. TXA should be given as early as possible and within 3 hours of birth for PPH; later administration has no demonstrated benefit and may harm.\nC. Within 6 hours of birth or hemorrhage onset — Benefit falls with delay and is not shown beyond 3 hours.\nD. Within 12 hours of delivery — No benefit has been demonstrated at 12 hours.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 9
+  },
+  {
+    "id": "MD205-2NDSHIFT-010",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 36-year-old G4P3 with severe abruptio placentae delivers a stillborn infant and develops massive postpartum hemorrhage secondary to acute consumptive disseminated intravascular coagulation (DIC). Vital signs are: BP 74/42 mmHg, HR 138 bpm. Point-of-care laboratory evaluation shows: Hemoglobin 6.2 g/dL, Platelets 42,000/µL, PT/INR 2.4, and plasma Fibrinogen 95 mg/dL. Massive Transfusion Protocol (MTP) is activated. In addition to infusing Packed Red Blood Cells (PRBCs) and Fresh Frozen Plasma (FFP) in a balanced 1:1 ratio, which transfusion product is specifically required to rapidly correct this patient's critical fibrinogen deficit to achieve the minimum target threshold (>200 mg/dL)?",
+    "questionImage": null,
+    "options": [
+      "Platelet concentrate",
+      "25% Human Serum Albumin",
+      "Recombinant Factor VIIa",
+      "Cryoprecipitate"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Cryoprecipitate\n\nFibrinogen of 95 mg/dL in obstetric DIC is replaced with cryoprecipitate (or fibrinogen concentrate) alongside balanced red cell and plasma resuscitation; the usual target is above 200 mg/dL.\n\nOption-by-option analysis:\nA. Platelet concentrate — Platelets are low at 42,000/µL and may be needed, but they do not replace fibrinogen.\nB. 25% Human Serum Albumin — Albumin expands volume and provides no clotting factors.\nC. Recombinant Factor VIIa — Recombinant factor VIIa is an off-label rescue agent; it works poorly without adequate fibrinogen and platelets and is not a fibrinogen replacement.\nD. Cryoprecipitate — Correct. Fibrinogen of 95 mg/dL in obstetric DIC is replaced with cryoprecipitate (or fibrinogen concentrate) alongside balanced red cell and plasma resuscitation; the usual target is above 200 mg/dL.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 11",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 10
+  },
+  {
+    "id": "MD205-2NDSHIFT-011",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old postpartum woman is evaluated on Day 3 following an uncomplicated vaginal delivery. Her temperature is 38.2°C (100.8°F). According to standard obstetrical definitions, which criterion formally defines Puerperal Morbidity / Puerperal Infection?",
+    "questionImage": null,
+    "options": [
+      "A persistent low-grade fever between 37.5°C and 37.9°C documented for at least 48 continuous hours.",
+      "Any oral temperature ≥38.0°C occurring within the first 24 hours following delivery.",
+      "A single oral temperature spike ≥38.5°C occurring at any time within the first 42 days postpartum.",
+      "An oral temperature ≥38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. An oral temperature ≥38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily.\n\nStandard puerperal fever definition uses ≥38°C on at least 2 days during first 10 postpartum days excluding first 24 h; verify local definition.\n\nOption-by-option analysis:\nA. A persistent low-grade fever between 37.5°C and 37.9°C documented for at least 48 continuous hours. — Low-grade temperatures below 38.0°C do not meet the definition.\nB. Any oral temperature ≥38.0°C occurring within the first 24 hours following delivery. — The first 24 hours are excluded because transient fever is common then.\nC. A single oral temperature spike ≥38.5°C occurring at any time within the first 42 days postpartum. — A single spike is not the definition, and 42 days is the length of the puerperium, not the window.\nD. An oral temperature ≥38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily. — Correct. Standard puerperal fever definition uses ≥38°C on at least 2 days during first 10 postpartum days excluding first 24 h; verify local definition.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 11
+  },
+  {
+    "id": "MD205-2NDSHIFT-012",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 24-year-old primipara undergoes an emergent cesarean delivery following a 26-hour labor complicated by prelabor rupture of membranes for 18 hours and multiple digital examinations. On postpartum Day 2, she develops a temperature of 38.8°C (101.8°F), chills, lower abdominal pain, and foul-smelling purulent lochia. Physical examination reveals exquisite uterine fundal tenderness on bimanual examination, with no wound erythema or costovertebral angle tenderness. What is the gold-standard first-line intravenous antimicrobial regimen for this condition?",
+    "questionImage": null,
+    "options": [
+      "Intravenous Clindamycin 900 mg every 8 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours",
+      "Intravenous Ampicillin 2 g every 6 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours",
+      "Intravenous Vancomycin 1 g every 12 hours plus Oral Metronidazole 500 mg every 8 hours",
+      "Intravenous Ceftriaxone 1 g every 24 hours plus Oral Doxycycline 100 mg every 12 hours"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Intravenous Clindamycin 900 mg every 8 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours\n\nPostpartum endometritis is polymicrobial; clindamycin plus gentamicin is standard empiric IV therapy.\n\nOption-by-option analysis:\nA. Intravenous Clindamycin 900 mg every 8 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours — Correct. Postpartum endometritis is polymicrobial; clindamycin plus gentamicin is standard empiric IV therapy.\nB. Intravenous Ampicillin 2 g every 6 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours — Ampicillin plus gentamicin lacks anaerobic coverage; ampicillin is added to the standard regimen when enterococcus is a concern.\nC. Intravenous Vancomycin 1 g every 12 hours plus Oral Metronidazole 500 mg every 8 hours — Vancomycin plus oral metronidazole is not a first-line regimen and lacks gram-negative coverage.\nD. Intravenous Ceftriaxone 1 g every 24 hours plus Oral Doxycycline 100 mg every 12 hours — Ceftriaxone plus doxycycline is a pelvic inflammatory disease regimen, not postpartum endometritis therapy.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Application",
+    "itemNumber": 12
+  },
+  {
+    "id": "MD205-2NDSHIFT-013",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 31-year-old woman is treated for acute post-cesarean endometritis with intravenous Clindamycin and Gentamicin. On postpartum Day 5 (after 72 hours of appropriate dual-agent antibiotic therapy), she remains febrile with erratic temperature spikes up to 39.4°C (103°F) accompanied by chills and tachycardia (HR 120 bpm). Repeated physical examination reveals a non-tender abdomen, firm involuting uterus, clean healing Pfannenstiel incision, and clear breath sounds. Pelvic CT scan reveals bilateral ovarian veins with luminal hypodense filling defects and vessel wall enhancement. What is the definitive management strategy for this patient?",
+    "questionImage": null,
+    "options": [
+      "Immediate exploratory laparotomy with bilateral salpingo-oophorectomy and pelvic lymphadenectomy",
+      "Discontinue all antibiotics and perform an urgent uterine curettage for retained infected decidua",
+      "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad-spectrum antibiotics",
+      "Switch antibiotic coverage to oral amoxicillin-clavulanic acid and discharge on supportive home care"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad-spectrum antibiotics\n\nSeptic pelvic thrombophlebitis/ovarian vein thrombosis: continue broad antibiotics and add therapeutic anticoagulation when diagnosed.\n\nOption-by-option analysis:\nA. Immediate exploratory laparotomy with bilateral salpingo-oophorectomy and pelvic lymphadenectomy — Surgery is not indicated for septic pelvic thrombophlebitis; bilateral oophorectomy is not part of management.\nB. Discontinue all antibiotics and perform an urgent uterine curettage for retained infected decidua — Stopping antibiotics is wrong, and the uterus is involuting with no sign of retained tissue.\nC. Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad-spectrum antibiotics — Correct. Septic pelvic thrombophlebitis/ovarian vein thrombosis: continue broad antibiotics and add therapeutic anticoagulation when diagnosed.\nD. Switch antibiotic coverage to oral amoxicillin-clavulanic acid and discharge on supportive home care — Oral therapy and discharge are inadequate for persistent fever and a venous thrombus.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 13
+  },
+  {
+    "id": "MD205-2NDSHIFT-014",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 27-year-old primipara who is exclusively breastfeeding her 3-week-old infant presents with a 24-hour history of right breast pain, malaise, and fever of 38.5°C (101.3°F). Physical examination reveals a wedge-shaped, exquisitely tender, erythematous, indurated area in the upper outer quadrant of the right breast. There is no fluctuance, skin tenting, or purulent nipple discharge. Which management plan is clinically indicated?",
+    "questionImage": null,
+    "options": [
+      "Immediate cessation of breastfeeding from both breasts and application of tight chest binding.",
+      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts.",
+      "Perform needle aspiration of the indurated area in the clinic and initiate oral ciprofloxacin.",
+      "Prescribe oral bromocriptine to suppress milk lactation and apply cold cabbage leaves."
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts.\n\nLactational mastitis: antibiotics when indicated and continue milk removal/breastfeeding; avoid abrupt cessation.\n\nOption-by-option analysis:\nA. Immediate cessation of breastfeeding from both breasts and application of tight chest binding. — Stopping breastfeeding and binding worsens engorgement; milk removal helps resolution.\nB. Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts. — Correct. Lactational mastitis: antibiotics when indicated and continue milk removal/breastfeeding; avoid abrupt cessation.\nC. Perform needle aspiration of the indurated area in the clinic and initiate oral ciprofloxacin. — Aspiration is for abscess or fluctuance, and ciprofloxacin is avoided in lactation.\nD. Prescribe oral bromocriptine to suppress milk lactation and apply cold cabbage leaves. — Lactation suppression is unnecessary; mastitis does not require weaning.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Application",
+    "itemNumber": 14
+  },
+  {
+    "id": "MD205-2NDSHIFT-015",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 25-year-old G1P1 visits the outpatient clinic on postpartum Day 6. She reports feeling emotionally labile, tearful without an identifiable trigger, anxious, and fatigued over the past 3 days. However, she demonstrates warm and affectionate interaction with her newborn, feeds him regularly, and expresses no thoughts of self-harm or harm to her infant. Which condition is the most likely diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Postpartum Blues",
+      "Major Postpartum Depression",
+      "Postpartum Psychosis",
+      "Generalized Postpartum Panic Disorder"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Postpartum Blues\n\nPostpartum blues typically begin in the first several days after delivery and cause transient tearfulness, emotional lability, anxiety, and fatigue. Her preserved bonding and caregiving, with no self-harm or infant-harm thoughts and no psychotic symptoms, support blues rather than a more severe postpartum psychiatric disorder.\n\nOption-by-option analysis:\nA. Postpartum Blues — Correct. Postpartum blues typically begin in the first several days after delivery and cause transient tearfulness, emotional lability, anxiety, and fatigue.\nB. Major Postpartum Depression — A depressive episode is more persistent and associated with clinically significant impairment; assess duration and symptoms rather than labeling normal transient blues as depression.\nC. Postpartum Psychosis — Typically involves psychosis, severe confusion, delusions, hallucinations, or disorganized behavior and is an emergency; none is described.\nD. Generalized Postpartum Panic Disorder — Panic disorder requires recurrent panic attacks and related persistent concern/behavioral change; the vignette instead describes nonspecific transient postpartum emotional lability.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 15
+  },
+  {
+    "id": "MD205-2NDSHIFT-016",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "On postpartum Day 4 following a cesarean delivery for chorioamnionitis, a 33-year-old woman has persistent low-grade fever. Inspection of her Pfannenstiel incision reveals extensive erythema extending 4 cm beyond the incision margin, focal serosanguinous wound drainage, and exquisite localized tenderness. Gentle palpation yields separation of the skin and subcutaneous tissue down to the rectus fascia. The rectus fascia is intact on digital probing. What is the most appropriate initial surgical management?",
+    "questionImage": null,
+    "options": [
+      "Administer oral cephalexin and apply topical silver sulfadiazine cream without opening the wound.",
+      "Inject local anesthetic, immediately place secondary retention sutures, and close the wound primarily.",
+      "Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics.",
+      "Transfer immediately to the operating room for exploratory laparotomy and fascial debridement."
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics.\n\nSuperficial wound infection with separation down to an intact fascia is treated by opening the whole incision, debriding necrotic tissue, irrigating, packing with moist gauze, and giving parenteral antibiotics, with delayed secondary closure. An intact fascia argues against laparotomy.\n\nOption-by-option analysis:\nA. Administer oral cephalexin and apply topical silver sulfadiazine cream without opening the wound. — Oral antibiotic and topical cream without opening the wound does not drain the infected, separated incision.\nB. Inject local anesthetic, immediately place secondary retention sutures, and close the wound primarily. — Primary closure of an infected wound traps infection and risks further breakdown.\nC. Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics. — Correct. Superficial wound infection with separation down to an intact fascia is treated by opening the whole incision, debriding necrotic tissue, irrigating, packing with moist gauze, and giving parenteral antibiotics, with delayed secondary closure.\nD. Transfer immediately to the operating room for exploratory laparotomy and fascial debridement. — Laparotomy is for fascial dehiscence or necrotizing infection; the fascia is intact on probing.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 16
+  },
+  {
+    "id": "MD205-2NDSHIFT-017",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 22-year-old woman presents on postpartum Day 10 with sudden, foul-smelling, purulent vaginal discharge accompanied by pelvic pressure. Physical examination demonstrates an enlarged, soft, tender uterus with an internal os obstructed by cervical stenosis and retained necrotic lochia. What is the specific clinical term for this condition?",
+    "questionImage": null,
+    "options": [
+      "Puerperal Lochiometra",
+      "Subinvolution of the placental site",
+      "Late primary postpartum hemorrhage",
+      "Uterine sacculation"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Puerperal Lochiometra\n\nLochiometra is retention of lochia in the uterus behind an obstructed cervical os; it presents with an enlarged, soft, tender uterus and, when infected, foul purulent discharge. Treatment is relief of the obstruction and drainage, with antibiotics if infected.\n\nOption-by-option analysis:\nA. Puerperal Lochiometra — Correct. Lochiometra is retention of lochia in the uterus behind an obstructed cervical os; it presents with an enlarged, soft, tender uterus and, when infected, foul purulent discharge.\nB. Subinvolution of the placental site — Subinvolution is delayed involution of the placental site, usually with late bleeding, not obstructed purulent lochia.\nC. Late primary postpartum hemorrhage — Late postpartum hemorrhage means excessive bleeding after 24 hours; this patient has discharge and pressure.\nD. Uterine sacculation — Sacculation is a pouch of the uterine wall, not retained infected lochia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 17
+  },
+  {
+    "id": "MD205-2NDSHIFT-018",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 28-year-old postpartum woman presents on postpartum Day 2 with high fever (39.8°C), profound hypotension (BP 72/40 mmHg), diffuse scarlatiniform erythroderma, and rapid multiorgan decompensation. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). Which antimicrobial agent must be added to the broad-spectrum beta-lactam regimen specifically to halt ribosomal protein synthesis and suppress bacterial exotoxin production in severe streptococcal toxic shock syndrome?",
+    "questionImage": null,
+    "options": [
+      "Intravenous Vancomycin",
+      "Intravenous Clindamycin",
+      "Intravenous Gentamicin",
+      "Intravenous Metronidazole"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Intravenous Clindamycin\n\nGroup A streptococcal toxic shock needs resuscitation, source control, and a beta-lactam plus clindamycin. Clindamycin binds the 50S ribosomal subunit and suppresses exotoxin and M-protein synthesis even when bacterial growth is high.\n\nOption-by-option analysis:\nA. Intravenous Vancomycin — Vancomycin acts on the cell wall and does not suppress toxin synthesis; group A streptococcus is penicillin-sensitive.\nB. Intravenous Clindamycin — Correct. Group A streptococcal toxic shock needs resuscitation, source control, and a beta-lactam plus clindamycin. Clindamycin binds the 50S ribosomal subunit and suppresses exotoxin and M-protein synthesis even when bacterial growth is high.\nC. Intravenous Gentamicin — Gentamicin (30S aminoglycoside) is not effective against streptococci alone and does not suppress toxin production.\nD. Intravenous Metronidazole — Metronidazole covers anaerobes and has no group A streptococcal activity.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 12",
+    "cognitiveLevel": "Application",
+    "itemNumber": 18
+  },
+  {
+    "id": "MD205-2NDSHIFT-019",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 21-year-old G1P0 at 8 weeks gestation presents to the emergency department with mild lower abdominal cramping and light vaginal spotting. Speculum examination demonstrates a closed internal cervical os with a small amount of dark blood in the posterior vaginal fornix. Transvaginal ultrasound demonstrates an intact intrauterine gestational sac with a fetal crown-rump length corresponding to 8 weeks and clear, rhythmic fetal cardiac activity (HR 158 bpm). What is the definitive clinical diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Inevitable abortion",
+      "Incomplete abortion",
+      "Missed abortion",
+      "Threatened abortion"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Threatened abortion\n\nFirst-trimester bleeding with mild cramping, a closed cervix, and an intrauterine pregnancy with cardiac activity is threatened abortion. The ongoing viable pregnancy and closed os are the decisive findings.\n\nOption-by-option analysis:\nA. Inevitable abortion — Typically bleeding/cramping with cervical dilation and pregnancy loss in progress; the cervix here is closed.\nB. Incomplete abortion — Requires partial passage/retention of products after pregnancy loss; ultrasound shows an intact ongoing pregnancy.\nC. Missed abortion — Nonviable intrauterine pregnancy retained with a closed cervix; fetal cardiac activity is clearly present here.\nD. Threatened abortion — Correct. First-trimester bleeding with mild cramping, a closed cervix, and an intrauterine pregnancy with cardiac activity is threatened abortion. The ongoing viable pregnancy and closed os are the decisive findings.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Application",
+    "itemNumber": 19
+  },
+  {
+    "id": "MD205-2NDSHIFT-020",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old G2P1 at 7 weeks gestation presents with persistent dark brown vaginal bleeding. Speculum examination reveals an open internal cervical os with fragments of tissue visible at the external os. Transvaginal ultrasound confirms disorganized intrauterine echogenic tissue, collapsed gestational sac architecture, and an endometrial thickness of 22 mm with active vascular flow. What is the most appropriate management?",
+    "questionImage": null,
+    "options": [
+      "Bed rest, daily serum progesterone measurements, and repeat ultrasound in 7 days.",
+      "Intramuscular methotrexate 50 mg/m² body surface area.",
+      "Emergency exploratory laparotomy with bilateral uterine artery ligation.",
+      "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference.\n\nIncomplete abortion in a stable patient is managed by evacuating retained products: expectant care, medical treatment with misoprostol (with or without mifepristone), or suction aspiration, chosen with the patient. Bed rest and progesterone do not apply once tissue has passed, methotrexate treats ectopic pregnancy, and laparotomy is not indicated.\n\nOption-by-option analysis:\nA. Bed rest, daily serum progesterone measurements, and repeat ultrasound in 7 days. — Bed rest and progesterone have no role once an open-cervix miscarriage with tissue passage has begun.\nB. Intramuscular methotrexate 50 mg/m² body surface area. — Methotrexate is a treatment for ectopic pregnancy or trophoblastic disease, not miscarriage.\nC. Emergency exploratory laparotomy with bilateral uterine artery ligation. — Laparotomy with artery ligation is not indicated in a stable incomplete abortion.\nD. Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference. — Correct. Incomplete abortion in a stable patient is managed by evacuating retained products: expectant care, medical treatment with misoprostol (with or without mifepristone), or suction aspiration, chosen with the patient.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 20
+  },
+  {
+    "id": "MD205-2NDSHIFT-021",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 19-year-old G1P0 presents to the clinic at 10 weeks gestation with no vaginal bleeding or abdominal pain. A transvaginal ultrasound reveals an intrauterine gestational sac containing a fetal pole with a crown-rump length of 12 mm, but there is complete absence of fetal cardiac motion confirmed by color Doppler over 60 seconds. The internal cervical os is tightly closed. The patient is diagnosed with a missed abortion and opts for medical management. What is the recommended evidence-based pharmacologic regimen?",
+    "questionImage": null,
+    "options": [
+      "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)",
+      "Oral Misoprostol 800 µg",
+      "Intramuscular Methotrexate 50 mg/m²",
+      "Oral Medroxyprogesterone acetate 10 mg daily for 10 days."
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)\n\nEmbryonic demise with a closed cervix is a missed abortion. The most effective evidence-based medical regimen is mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg vaginally or buccally. Misoprostol alone is an acceptable but less effective alternative.\n\nOption-by-option analysis:\nA. Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal) — Correct. Embryonic demise with a closed cervix is a missed abortion.\nB. Oral Misoprostol 800 µg — Misoprostol alone is an acceptable alternative but less effective than the combination, and oral dosing works less well than vaginal or buccal.\nC. Intramuscular Methotrexate 50 mg/m² — Methotrexate is used for ectopic pregnancy, not miscarriage evacuation.\nD. Oral Medroxyprogesterone acetate 10 mg daily for 10 days. — Medroxyprogesterone supports the endometrium and does not expel a nonviable pregnancy.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 21
+  },
+  {
+    "id": "MD205-2NDSHIFT-022",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 23-year-old G2P1 presents to the triage unit with fever of 38.9°C (102°F), foul-smelling vaginal bleeding, and severe pelvic pain 3 days following an unsafe clandestine instrumentation of the uterus at 10 weeks gestation. Physical examination reveals guarding, rebound tenderness, a patulous foul-smelling cervical os, and extreme uterine tenderness. Her blood pressure is 88/54 mmHg, HR is 124 bpm. Which management sequence is mandatory?",
+    "questionImage": null,
+    "options": [
+      "Initiate broad-spectrum parenteral antibiotics immediately, perform fluid resuscitation.",
+      "Administer high-dose intravenous oxytocin infusion and observe for 48 hours before considering curettage.",
+      "Discharge home on oral amoxicillin-clavulanic acid and schedule elective curettage in 1 week.",
+      "Perform emergent suction curettage immediately before administering any antibiotics to prevent bacterial endotoxin release."
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Initiate broad-spectrum parenteral antibiotics immediately, perform fluid resuscitation.\n\nSeptic abortion requires immediate broad-spectrum antibiotics, resuscitation, and evacuation after stabilization.\n\nOption-by-option analysis:\nA. Initiate broad-spectrum parenteral antibiotics immediately, perform fluid resuscitation. — Correct. Septic abortion requires immediate broad-spectrum antibiotics, resuscitation, and evacuation after stabilization.\nB. Administer high-dose intravenous oxytocin infusion and observe for 48 hours before considering curettage. — Oxytocin and a 48-hour wait delay source control in septic abortion.\nC. Discharge home on oral amoxicillin-clavulanic acid and schedule elective curettage in 1 week. — Discharge with oral antibiotics is unsafe in a hypotensive, septic patient.\nD. Perform emergent suction curettage immediately before administering any antibiotics to prevent bacterial endotoxin release. — Antibiotics and resuscitation come first; evacuation follows shortly after.\n\nNote: Option A appears truncated; the key assumes uterine evacuation follows stabilization and antibiotics.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Application",
+    "itemNumber": 22
+  },
+  {
+    "id": "MD205-2NDSHIFT-023",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 24-year-old G1P0 at 11 weeks gestation undergoes suction curettage for a complete hydatidiform mole. Histopathologic analysis confirms marked, generalized trophoblastic hyperplasia, diffuse hydropic swelling of chorionic villi with cistern formation, and complete absence of fetal or embryonic tissues. Which immunohistochemical staining marker is completely ABSENT (negative) in the villous stroma and cytotrophoblast of a complete hydatidiform mole due to the absence of maternal genomic contribution?",
+    "questionImage": null,
+    "options": [
+      "Beta-hCG",
+      "Human Placental Lactogen",
+      "p57",
+      "Cytokeratin-7"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. p57\n\np57(KIP2) is a paternally imprinted, maternally expressed gene product. A complete mole is androgenetic (paternal DNA only), so villous cytotrophoblast and stromal cells lack p57 nuclear staining; partial moles and non-molar abortions are p57-positive.\n\nOption-by-option analysis:\nA. Beta-hCG — β-hCG is markedly elevated, not absent, in complete mole.\nB. Human Placental Lactogen — hPL is a trophoblast product and is reduced rather than consistently absent in complete mole; it is not the discriminating stain.\nC. p57 — Correct. p57(KIP2) is a paternally imprinted, maternally expressed gene product. A complete mole is androgenetic (paternal DNA only), so villous cytotrophoblast and stromal cells lack p57 nuclear staining; partial moles and non-molar abortions are p57-positive.\nD. Cytokeratin-7 — Cytokeratin 7 labels trophoblast and is positive in complete mole.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 23
+  },
+  {
+    "id": "MD205-2NDSHIFT-024",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G2P1 is followed in the outpatient clinic after surgical evacuation of a complete molar pregnancy. Her baseline post-evacuation serum β-hCG levels are tracked weekly. According to FIGO / WHO diagnostic criteria, which pattern of post-molar β-hCG surveillance confirms the diagnosis of Gestational Trophoblastic Neoplasia (GTN)?",
+    "questionImage": null,
+    "options": [
+      "A 15% drop in β-hCG levels over 2 consecutive weeks.",
+      "A progressive decline in β-hCG levels reaching normal non-pregnant levels within 8 weeks.",
+      "Any detectable β-hCG titer at 4 weeks post-evacuation.",
+      "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks.\n\nPostmolar gestational trophoblastic neoplasia is diagnosed by persistent plateau/rising hCG patterns or histology; exact criteria should be checked against the stem.\n\nOption-by-option analysis:\nA. A 15% drop in β-hCG levels over 2 consecutive weeks. — A 15% fall is a normal regression pattern, not GTN.\nB. A progressive decline in β-hCG levels reaching normal non-pregnant levels within 8 weeks. — Normal decline to non-pregnant levels excludes GTN.\nC. Any detectable β-hCG titer at 4 weeks post-evacuation. — Detectable hCG at 4 weeks is common after evacuation and is not diagnostic.\nD. A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks. — Correct. Postmolar gestational trophoblastic neoplasia is diagnosed by persistent plateau/rising hCG patterns or histology; exact criteria should be checked against the stem.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 24
+  },
+  {
+    "id": "MD205-2NDSHIFT-025",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 29-year-old G2P1 at 9 weeks gestation presents with persistent severe nausea, vomiting, and bilateral lower abdominal fullness. Pelvic ultrasound reveals a 'snowstorm' intracavitary appearance consistent with a hydatidiform mole, along with bilateral, multi-cystic, enlarged ovaries measuring 9 cm × 8 cm each. Which pathophysiologic mechanism directly causes the development of these bilateral ovarian theca lutein cysts?",
+    "questionImage": null,
+    "options": [
+      "Direct neoplastic metastasis of syncytiotrophoblastic cells to the ovarian cortex.",
+      "Primary autoimmune oophoritis triggered by fetal antigen exposure.",
+      "Acute torsion and infarction of the ovarian vascular pedicle.",
+      "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG."
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG.\n\nMarked hCG can stimulate ovarian LH receptors, producing bilateral theca-lutein cysts.\n\nOption-by-option analysis:\nA. Direct neoplastic metastasis of syncytiotrophoblastic cells to the ovarian cortex. — Theca-lutein cysts are benign hyperstimulation changes, not metastases.\nB. Primary autoimmune oophoritis triggered by fetal antigen exposure. — They are not autoimmune.\nC. Acute torsion and infarction of the ovarian vascular pedicle. — Torsion is a possible complication, not the cause.\nD. Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG. — Correct. Marked hCG can stimulate ovarian LH receptors, producing bilateral theca-lutein cysts.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 11–13",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 25
+  },
+  {
+    "id": "MD205-2NDSHIFT-026",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old G1P0 presents to the emergency department with sharp left lower quadrant pain and light vaginal spotting. Her vital signs are stable: blood pressure 118/74 mmHg, heart rate 76 bpm. Transvaginal ultrasound demonstrates an empty uterine cavity with a double decidual sign absent, normal right ovary, and a well-defined 2.8 cm unruptured mass in the left adnexa. No embryonic cardiac motion is visualized. Serum beta-hCG is 2,400 mIU/mL, and baseline renal and hepatic panels are completely normal. Which clinical management strategy is indicated?",
+    "questionImage": null,
+    "options": [
+      "Emergent exploratory laparotomy with left salpingo-oophorectomy",
+      "Intramuscular methotrexate 50 mg/m² body surface area",
+      "Diagnostic hysteroscopy with sharp uterine curettage",
+      "Expectant outpatient observation with repeat ultrasound in 4 weeks"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Intramuscular methotrexate 50 mg/m² body surface area\n\nStable, unruptured ectopic pregnancy may be managed medically with methotrexate if eligibility criteria are met.\n\nOption-by-option analysis:\nA. Emergent exploratory laparotomy with left salpingo-oophorectomy — Laparotomy is for rupture or instability; she is stable and unruptured.\nB. Intramuscular methotrexate 50 mg/m² body surface area — Correct. Stable, unruptured ectopic pregnancy may be managed medically with methotrexate if eligibility criteria are met.\nC. Diagnostic hysteroscopy with sharp uterine curettage — Curettage helps distinguish a failing intrauterine pregnancy and does not treat an ectopic.\nD. Expectant outpatient observation with repeat ultrasound in 4 weeks — Four weeks of observation is unsafe with an adnexal mass and hCG 2,400.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 12",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Application",
+    "itemNumber": 26
+  },
+  {
+    "id": "MD205-2NDSHIFT-027",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G2P1 at 7 weeks gestation presents with acute, agonizing pelvic pain and faintness. On examination, she is pale and diaphoretic with a blood pressure of 82/46 mmHg and heart rate of 128 bpm. The abdomen exhibits involuntary guarding, rigidity, and severe rebound tenderness. Digital vaginal examination produces severe cervical motion tenderness. Point-of-care transvaginal ultrasound reveals an empty uterus, an ill-defined heterogeneous 4.5 cm left adnexal mass, and large-volume echogenic fluid filling the cul-de-sac and extending into Morison's pouch. What is the most appropriate management?",
+    "questionImage": null,
+    "options": [
+      "Perform an immediate culdocentesis in the triage room",
+      "Administer intravenous methotrexate with leucovorin rescue",
+      "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy",
+      "Prescribe oral mifepristone"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy\n\nHemodynamic instability and peritoneal signs in ectopic pregnancy indicate rupture and emergency resuscitation/surgery.\n\nOption-by-option analysis:\nA. Perform an immediate culdocentesis in the triage room — Culdocentesis delays care; ultrasound already shows hemoperitoneum.\nB. Administer intravenous methotrexate with leucovorin rescue — Methotrexate is for stable, unruptured ectopic pregnancy.\nC. Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy — Correct. Hemodynamic instability and peritoneal signs in ectopic pregnancy indicate rupture and emergency resuscitation/surgery.\nD. Prescribe oral mifepristone — Mifepristone is not a treatment for ectopic pregnancy.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 12",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 27
+  },
+  {
+    "id": "MD205-2NDSHIFT-028",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Following administration of single-dose systemic methotrexate for an unruptured tubal ectopic pregnancy, on which post-treatment surveillance days must serum beta-hCG levels be measured to document the mandatory minimum 15% decline required to confirm therapeutic success?",
+    "questionImage": null,
+    "options": [
+      "Day 4 and Day 7",
+      "Day 7 and Day 14",
+      "Day 1 and Day 3",
+      "Day 14 and Day 21"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Day 4 and Day 7\n\nAfter MTX, measure hCG on days 4 and 7; a decline of ≥15% between these days supports response; otherwise reassess/add treatment.\n\nOption-by-option analysis:\nA. Day 4 and Day 7 — Correct. After MTX, measure hCG on days 4 and 7; a decline of ≥15% between these days supports response; otherwise reassess/add treatment.\nB. Day 7 and Day 14 — Days 7 and 14 are too late; response is judged from the day 4 to day 7 change, with weekly levels thereafter.\nC. Day 1 and Day 3 — Levels on days 1 and 3 are uninterpretable: hCG often rises transiently after methotrexate.\nD. Day 14 and Day 21 — Days 14 and 21 are later follow-up points, not the response check.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 12",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 28
+  },
+  {
+    "id": "MD205-2NDSHIFT-029",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which anatomic site represents the most frequent location for ectopic tubal blastocyst implantation, accounting for more than 70% of all tubal pregnancies?",
+    "questionImage": null,
+    "options": [
+      "Ampullary segment",
+      "Interstitial portion",
+      "Isthmic portion",
+      "Fimbrial end"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Ampullary segment\n\nThe ampulla is the most common tubal ectopic implantation site.\n\nOption-by-option analysis:\nA. Ampullary segment — Correct. The ampulla is the most common tubal ectopic implantation site.\nB. Interstitial portion — Interstitial sites account for about 2% and rupture late with severe hemorrhage.\nC. Isthmic portion — The isthmus is the second most common site, about 12%.\nD. Fimbrial end — Fimbrial implantation accounts for about 5%.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 12",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 29
+  },
+  {
+    "id": "MD205-2NDSHIFT-030",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 31-year-old G2P1 at 32 weeks gestation undergoes a targeted obstetric ultrasound. The sonographer notes that the umbilical cord inserts directly into the fetal membranes rather than the central placental disc. The umbilical vessels subsequently travel unsupported between the amnion and chorion across the lower uterine segment, directly traversing the internal cervical os below the fetal vertex. Which anomaly is described?",
+    "questionImage": null,
+    "options": [
+      "Vasa previa",
+      "Furcate cord insertion",
+      "Placenta circumvallata",
+      "Battledore placenta"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Vasa previa\n\nVelamentous insertion is the underlying cord anatomy, but the stem specifically states that unprotected fetal vessels traverse the internal cervical os. That finding defines vasa previa and is the diagnosis asked for.\n\nOption-by-option analysis:\nA. Vasa previa — Correct. Velamentous insertion is the underlying cord anatomy, but the stem specifically states that unprotected fetal vessels traverse the internal cervical os. That finding defines vasa previa and is the diagnosis asked for.\nB. Furcate cord insertion — The cord vessels divide before insertion and insert separately; this does not describe vessels crossing the cervical os.\nC. Placenta circumvallata — A placental shape/edge abnormality, not fetal vessels crossing the internal os.\nD. Battledore placenta — Marginal cord insertion at the placental edge; it does not describe exposed vessels over the internal os.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 13",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 30
+  },
+  {
+    "id": "MD205-2NDSHIFT-031",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 29-year-old G3P2 at 33 weeks gestation presents to the labor unit with painless, bright red vaginal bleeding that started spontaneously while resting. She reports no uterine contractions or abdominal pain. Fetal heart tones are reassuring at 144 bpm. Abdominal examination reveals a soft, relaxed, non-tender uterus. What is the most critical initial diagnostic directive?",
+    "questionImage": null,
+    "options": [
+      "Perform a gentle digital vaginal examination to assess cervical dilation",
+      "Place the patient in a steep Trendelenburg position and perform an immediate artificial rupture of membranes",
+      "Administer an intravenous bolus of oxytocin to control lower segment bleeding",
+      "Perform a transvaginal ultrasound to localize the placenta before any digital examination"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Perform a transvaginal ultrasound to localize the placenta before any digital examination\n\nPainless bleeding with soft uterus suggests placenta previa; ultrasound localization before any digital exam is the safe directive.\n\nOption-by-option analysis:\nA. Perform a gentle digital vaginal examination to assess cervical dilation — A digital exam can provoke hemorrhage before previa is excluded.\nB. Place the patient in a steep Trendelenburg position and perform an immediate artificial rupture of membranes — Artificial rupture of membranes is contraindicated with suspected previa.\nC. Administer an intravenous bolus of oxytocin to control lower segment bleeding — Oxytocin cannot control bleeding from a lower segment that cannot contract.\nD. Perform a transvaginal ultrasound to localize the placenta before any digital examination — Correct. Painless bleeding with soft uterus suggests placenta previa; ultrasound localization before any digital exam is the safe directive.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Application",
+    "itemNumber": 31
+  },
+  {
+    "id": "MD205-2NDSHIFT-032",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 34-year-old G2P1 at 35 weeks gestation with chronic hypertension presents with sudden, agonizing, unrelenting lower abdominal pain and dark vaginal bleeding. Physical examination reveals a rigid, exquisitely tender, hypertonic uterus that fails to relax between contractions. Fetal heart tracing shows recurrent late decelerations and persistent bradycardia of 90 bpm. Her blood pressure is 158/104 mmHg, heart rate is 114 bpm. What is the most likely diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Vasa previa",
+      "Placenta previa",
+      "Abruptio placentae",
+      "Incomplete uterine rupture"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Abruptio placentae\n\nSudden severe abdominal pain, dark bleeding, a rigid hypertonic tender uterus, and fetal compromise in a patient with hypertension strongly indicate placental abruption.\n\nOption-by-option analysis:\nA. Vasa previa — Classically presents with bleeding after membrane rupture and acute fetal compromise; maternal uterus is generally not painful or hypertonic.\nB. Placenta previa — Usually painless bright-red bleeding with a soft, nontender uterus; the pain and hypertonus argue against it.\nC. Abruptio placentae — Correct. Sudden severe abdominal pain, dark bleeding, a rigid hypertonic tender uterus, and fetal compromise in a patient with hypertension strongly indicate placental abruption.\nD. Incomplete uterine rupture — Can cause pain and fetal compromise, but the described hypertonic rigid uterus with dark bleeding in the setting of hypertension is more characteristic of abruption; no rupture-specific findings are supplied.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 32
+  },
+  {
+    "id": "MD205-2NDSHIFT-033",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "During an emergent cesarean delivery performed for severe placental abruption, the obstetrician inspects the uterus and observes widespread, dark purplish-blue, ecchymotic extravasation of blood dissecting throughout the entire myometrium and beneath the uterine serosa. Which named clinical condition is present?",
+    "questionImage": null,
+    "options": [
+      "Couvelaire uterus",
+      "Asherman syndrome",
+      "Uterine sacculation",
+      "Bandl retraction ring"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Couvelaire uterus\n\nSevere placental abruption can cause blood to infiltrate the myometrium and reach the uterine serosa, producing the characteristic dark ecchymotic appearance called a Couvelaire uterus.\n\nOption-by-option analysis:\nA. Couvelaire uterus — Correct. Severe placental abruption can cause blood to infiltrate the myometrium and reach the uterine serosa, producing the characteristic dark ecchymotic appearance called a Couvelaire uterus.\nB. Asherman syndrome — Intrauterine adhesions, usually after endometrial injury; not acute myometrial ecchymosis.\nC. Uterine sacculation — Abnormal pouching of the uterine wall, not hemorrhagic infiltration.\nD. Bandl retraction ring — Pathologic ring between upper and lower uterine segments associated with obstructed labor, not abruption-related ecchymosis.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 33
+  },
+  {
+    "id": "MD205-2NDSHIFT-034",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 22-year-old G1P0 at 39 weeks gestation in active labor undergoes spontaneous rupture of membranes. The amniotic fluid is clear, but within 10 seconds, bright red vaginal hemorrhage of approximately 150 mL ensues. Simultaneously, the fetal heart tracing abruptly develops severe, sustained bradycardia of 70 bpm that rapidly shifts into a classic sinusoidal pattern. The maternal uterine tone remains completely soft and relaxed, and the mother's vital signs are normal. What is the immediate management?",
+    "questionImage": null,
+    "options": [
+      "Perform an emergency amnioinfusion with 500 mL warm saline",
+      "Administer intravenous terbutaline and encourage maternal lateral repositioning",
+      "Immediate delivery via emergent cesarean section",
+      "Obtain maternal blood for qualitative Apt testing and await results"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Immediate delivery via emergent cesarean section\n\nBleeding at the moment of membrane rupture, abrupt fetal bradycardia or a sinusoidal pattern, a soft uterus and normal maternal vital signs point to fetal exsanguination from ruptured vasa previa (velamentous vessels). Immediate cesarean delivery is the life-saving step; do not wait for confirmatory tests.\n\nOption-by-option analysis:\nA. Perform an emergency amnioinfusion with 500 mL warm saline — Amnioinfusion treats variable decelerations or oligohydramnios, not fetal hemorrhage.\nB. Administer intravenous terbutaline and encourage maternal lateral repositioning — Tocolysis and repositioning do not treat fetal blood loss.\nC. Immediate delivery via emergent cesarean section — Correct. Bleeding at the moment of membrane rupture, abrupt fetal bradycardia or a sinusoidal pattern, a soft uterus and normal maternal vital signs point to fetal exsanguination from ruptured vasa previa (velamentous vessels).\nD. Obtain maternal blood for qualitative Apt testing and await results — The Apt test confirms fetal blood but waiting for it delays an emergency delivery.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Application",
+    "itemNumber": 34
+  },
+  {
+    "id": "MD205-2NDSHIFT-035",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which laboratory test reliably differentiates fetal hemoglobin from adult maternal hemoglobin in a sample of vaginal blood by exploiting the intrinsic resistance of fetal erythrocytes to alkaline denaturation?",
+    "questionImage": null,
+    "options": [
+      "Kleihauer-Betke acid elution test",
+      "Apt alkali denaturation test",
+      "Direct antiglobulin test",
+      "Thrombin clot time test"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Apt alkali denaturation test\n\nThe Apt-Downey test mixes the bloody sample with alkali. Adult hemoglobin denatures (brown), fetal hemoglobin resists denaturation and stays pink, so it identifies fetal blood in vaginal bleeding. Kleihauer-Betke is an acid-elution smear of maternal blood used to quantify fetomaternal hemorrhage.\n\nOption-by-option analysis:\nA. Kleihauer-Betke acid elution test — Kleihauer-Betke uses acid elution on a maternal blood smear to count fetal cells; it is not the alkali-denaturation test.\nB. Apt alkali denaturation test — Correct. The Apt-Downey test mixes the bloody sample with alkali.\nC. Direct antiglobulin test — The direct antiglobulin test detects antibody-coated red cells, not hemoglobin type.\nD. Thrombin clot time test — Thrombin clot time evaluates fibrinogen and clotting.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 35
+  },
+  {
+    "id": "MD205-2NDSHIFT-036",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 32-year-old G3P2 in advanced active labor suddenly gasps, clutches her chest, and experiences profound dyspnea, cyanosis, and grand mal seizures followed immediately by cardiovascular collapse. Cardiopulmonary resuscitation is initiated. The arterial blood gas demonstrates severe hypoxemia, and bedside echocardiography confirms acute pulmonary hypertension, profound right ventricular dilatation, and left ventricular failure. Within minutes, continuous dark oozing begins from her IV sites and venipuncture wounds. What is the underlying diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Acute myocardial infarction",
+      "Amniotic fluid embolism",
+      "Pulmonary thromboembolism",
+      "Eclamptic encephalopathy"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Amniotic fluid embolism\n\nThe abrupt peripartum respiratory and cardiovascular collapse with acute pulmonary hypertension/right ventricular strain, left ventricular failure, seizures, and rapidly developing coagulopathy is the classic clinical pattern of amniotic fluid embolism (AFE).\n\nOption-by-option analysis:\nA. Acute myocardial infarction — May cause cardiac collapse but does not explain the abrupt pulmonary hypertension/right ventricular findings and consumptive coagulopathy pattern as well.\nB. Amniotic fluid embolism — Correct. The abrupt peripartum respiratory and cardiovascular collapse with acute pulmonary hypertension/right ventricular strain, left ventricular failure, seizures, and rapidly developing coagulopathy is the classic clinical pattern of amniotic fluid embolism (AFE).\nC. Massive pulmonary thromboembolism — Can cause acute right-heart strain and collapse, but the obstetric timing and immediate coagulopathy strongly favor AFE in this vignette.\nD. Eclamptic encephalopathy — Seizures can occur, but it does not account for acute pulmonary hypertension, cardiovascular collapse, and bleeding from puncture sites.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 36
+  },
+  {
+    "id": "MD205-2NDSHIFT-037",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "In the acute resuscitation of Amniotic Fluid Embolism, which pharmacologic combination constitutes the contemporary 'A-OK' evidence-based supportive protocol designed to reverse vagally mediated pulmonary vasospasm, inhibit thromboxane production, and treat cardiogenic shock?",
+    "questionImage": null,
+    "options": [
+      "Ampicillin, Oxytocin, and Ketamine",
+      "Atropine, Ondansetron, and Ketorolac",
+      "Adenosine, Oxygen, and Potassium chloride",
+      "Amiodarone, Octreotide, and Kayexalate"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Atropine, Ondansetron, and Ketorolac\n\nAOK is an exam-listed supportive combination, but evidence for this specific drug bundle is limited; AFE care is primarily resuscitative and multidisciplinary.\n\nOption-by-option analysis:\nA. Ampicillin, Oxytocin, and Ketamine — This combination is unrelated to AFE care.\nB. Atropine, Ondansetron, and Ketorolac — Correct. AOK is an exam-listed supportive combination, but evidence for this specific drug bundle is limited; AFE care is primarily resuscitative and multidisciplinary.\nC. Adenosine, Oxygen, and Potassium chloride — Potassium chloride would be dangerous, and the others are not the proposed bundle.\nD. Amiodarone, Octreotide, and Kayexalate — These drugs have no role in the A-OK proposal.\n\nNote: Evidence caution: the “A-OK” bundle (atropine, ondansetron, ketorolac) comes from case reports. AFE care is resuscitation, critical care and treatment of coagulopathy; do not teach this as a standard regimen.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Application",
+    "itemNumber": 37
+  },
+  {
+    "id": "MD205-2NDSHIFT-038",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "In a pregnant woman experiencing massive obstetric hemorrhage, which single laboratory coagulation parameter serves as the most sensitive early predictor of severe microvascular bleeding, progression to overt disseminated intravascular coagulation, and the need for massive transfusion?",
+    "questionImage": null,
+    "options": [
+      "Prothrombin time exceeding 18 seconds",
+      "Serum fibrinogen concentration falling below 200 mg/dL",
+      "Activated partial thromboplastin time exceeding 45 seconds",
+      "Platelet count dropping below 120,000/µL"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Serum fibrinogen concentration falling below 200 mg/dL\n\nLow fibrinogen (<200 mg/dL in this context) is an early warning for severe obstetric hemorrhage/coagulopathy.\n\nOption-by-option analysis:\nA. Prothrombin time exceeding 18 seconds — PT rises later and is a less sensitive early marker.\nB. Serum fibrinogen concentration falling below 200 mg/dL — Correct. Low fibrinogen (<200 mg/dL in this context) is an early warning for severe obstetric hemorrhage/coagulopathy.\nC. Activated partial thromboplastin time exceeding 45 seconds — aPTT is prolonged late in obstetric hemorrhage.\nD. Platelet count dropping below 120,000/µL — Platelets usually stay above 100,000/µL until later.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 38
+  },
+  {
+    "id": "MD205-2NDSHIFT-039",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Under the core framework of Patient Blood Management in Obstetrics, which intervention represents the primary target of Pillar 1?",
+    "questionImage": null,
+    "options": [
+      "Minimizing perioperative diagnostic phlebotomy blood loss",
+      "Early prophylactic transfusion of uncrossmatched packed red blood cells to maintain hemoglobin above 12 g/dL",
+      "Routine administration of intraoperative cell salvage during low-risk vaginal delivery",
+      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery\n\nPBM pillar 1 focuses on optimizing red-cell mass/hemoglobin and treating anemia before delivery/surgery.\n\nOption-by-option analysis:\nA. Minimizing perioperative diagnostic phlebotomy blood loss — Minimizing blood loss, including phlebotomy, belongs to the second pillar.\nB. Early prophylactic transfusion of uncrossmatched packed red blood cells to maintain hemoglobin above 12 g/dL — Prophylactic transfusion to hemoglobin above 12 contradicts restrictive transfusion practice.\nC. Routine administration of intraoperative cell salvage during low-risk vaginal delivery — Cell salvage is for selected high-risk surgery, not low-risk vaginal birth, and is a blood-conservation measure.\nD. Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery — Correct. PBM pillar 1 focuses on optimizing red-cell mass/hemoglobin and treating anemia before delivery/surgery.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 39
+  },
+  {
+    "id": "MD205-2NDSHIFT-040",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the recommended weight-based dosing threshold for administering prophylactic tranexamic acid to surgical patients in the second pillar of Patient Blood Management?",
+    "questionImage": null,
+    "options": [
+      "Intravenous Tranexamic Acid 5 g bolus",
+      "Intravenous Tranexamic Acid 1 g infused over 10 minutes",
+      "Oral Tranexamic Acid 500 mg every 12 hours for 3 days",
+      "Intramuscular Tranexamic Acid 250 mg injected into the myometrium"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Intravenous Tranexamic Acid 1 g infused over 10 minutes\n\nTranexamic acid for PPH is 1 g IV over 10 minutes, given as early as possible and within 3 hours of birth (WOMAN trial). A second 1 g dose can be given if bleeding continues after 30 minutes or restarts within 24 hours.\n\nOption-by-option analysis:\nA. Intravenous Tranexamic Acid 5 g bolus — 5 g is far above the 1 g dose.\nB. Intravenous Tranexamic Acid 1 g infused over 10 minutes — Correct. Tranexamic acid for PPH is 1 g IV over 10 minutes, given as early as possible and within 3 hours of birth (WOMAN trial). A second 1 g dose can be given if bleeding continues after 30 minutes or restarts within 24 hours.\nC. Oral Tranexamic Acid 500 mg every 12 hours for 3 days — An oral course is not used for acute PPH.\nD. Intramuscular Tranexamic Acid 250 mg injected into the myometrium — Myometrial injection has no supporting evidence.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 40
+  },
+  {
+    "id": "MD205-2NDSHIFT-041",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 36-year-old G4P3 with suspected placenta previa presents with unprovoked vaginal bleeding. Which clinical scenario represents an absolute indication for immediate delivery regardless of gestational age?",
+    "questionImage": null,
+    "options": [
+      "Persistent spotting with a reassuring category I fetal heart tracing",
+      "Gestational age reaching 34 weeks in an asymptomatic patient",
+      "Visualization of a marginal sinus lake without active bleeding",
+      "Refractory maternal hemodynamic instability"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Refractory maternal hemodynamic instability\n\nHemodynamic instability, uncontrolled hemorrhage, or fetal compromise requires urgent delivery irrespective of gestational age.\n\nOption-by-option analysis:\nA. Persistent spotting with a reassuring category I fetal heart tracing — Spotting with a reassuring tracing is managed expectantly.\nB. Gestational age reaching 34 weeks in an asymptomatic patient — An asymptomatic patient at 34 weeks is delivered electively later; it is not an emergency indication.\nC. Visualization of a marginal sinus lake without active bleeding — A marginal sinus lake without bleeding does not require immediate delivery.\nD. Refractory maternal hemodynamic instability — Correct. Hemodynamic instability, uncontrolled hemorrhage, or fetal compromise requires urgent delivery irrespective of gestational age.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 41
+  },
+  {
+    "id": "MD205-2NDSHIFT-042",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which obstetric complication represents the leading trigger for acute consumptive coagulopathy and Disseminated Intravascular Coagulation in pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Placenta previa totalis",
+      "Intrahepatic cholestasis of pregnancy",
+      "Severe abruptio placentae",
+      "Uncomplicated twin gestation"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Severe abruptio placentae\n\nSevere placental abruption is a classic obstetric trigger for consumptive coagulopathy/DIC.\n\nOption-by-option analysis:\nA. Placenta previa totalis — Previa causes hemorrhage but rarely consumptive coagulopathy.\nB. Intrahepatic cholestasis of pregnancy — Cholestasis impairs vitamin K absorption and does not cause consumptive DIC.\nC. Severe abruptio placentae — Correct. Severe placental abruption is a classic obstetric trigger for consumptive coagulopathy/DIC.\nD. Uncomplicated twin gestation — Uncomplicated twins raise PPH risk but do not trigger DIC.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 14",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 42
+  },
+  {
+    "id": "MD205-2NDSHIFT-043",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "In monozygotic twinning embryology, cleavage of the fertilized ovum occurring between Days 4 and 8 post-fertilization results in which specific anatomical placental and membrane configuration?",
+    "questionImage": null,
+    "options": [
+      "Dichorionic Diamniotic",
+      "Monochorionic Diamniotic",
+      "Monochorionic Monoamniotic",
+      "Conjoined twins"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Monochorionic Diamniotic\n\nCleavage at days 4–8 generally produces monochorionic diamniotic twins.\n\nOption-by-option analysis:\nA. Dichorionic Diamniotic — Dichorionic diamniotic arises with splitting in the first 3 days.\nB. Monochorionic Diamniotic — Correct. Cleavage at days 4–8 generally produces monochorionic diamniotic twins.\nC. Monochorionic Monoamniotic — Monoamniotic twins arise from splitting at days 8 to 12.\nD. Conjoined twins — Conjoined twins arise from splitting after day 13.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 43
+  },
+  {
+    "id": "MD205-2NDSHIFT-044",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "On a first-trimester pelvic ultrasound at 8 weeks gestation, the presence of which sonographic sign reliably confirms a dichorionic diamniotic twin pregnancy by demonstrating a triangular projection of placental tissue extending into the base of the dividing inter-twin septum?",
+    "questionImage": null,
+    "options": [
+      "T-sign",
+      "Double bubble sign",
+      "Lambda sign",
+      "Keyhole sign"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Lambda sign\n\nThe lambda/twin-peak sign supports dichorionicity; T-sign suggests monochorionic diamniotic.\n\nOption-by-option analysis:\nA. T-sign — The T-sign indicates monochorionic diamniotic twins.\nB. Double bubble sign — The double bubble sign indicates duodenal atresia.\nC. Lambda sign — Correct. The lambda/twin-peak sign supports dichorionicity; T-sign suggests monochorionic diamniotic.\nD. Keyhole sign — The keyhole sign indicates posterior urethral valves.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 44
+  },
+  {
+    "id": "MD205-2NDSHIFT-045",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 24-year-old G1P0 at 20 weeks gestation with a monochorionic diamniotic twin pregnancy undergoes routine sonographic evaluation. Twin A has a single deepest vertical fluid pocket of 1.2 cm, and the fetal bladder is not visualized. Twin B has a single deepest vertical fluid pocket of 9.4 cm, an enlarged distended bladder, and cardiomegaly. Umbilical artery Doppler waveforms in Twin A reveal preserved forward end-diastolic flow. What is the Quintero stage of this condition?",
+    "questionImage": null,
+    "options": [
+      "Stage I",
+      "Stage III",
+      "Stage II",
+      "Stage IV"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Stage II\n\nStage II TTTS: donor bladder not visualized; stage III requires abnormal Doppler, stage IV hydrops.\n\nOption-by-option analysis:\nA. Stage I — Stage I still has a visible donor bladder; here the donor bladder is not seen.\nB. Stage III — Stage III requires abnormal Doppler (absent or reversed end-diastolic flow, abnormal ductus venosus or pulsatile umbilical vein); the donor shows forward flow.\nC. Stage II — Correct. Stage II TTTS: donor bladder not visualized; stage III requires abnormal Doppler, stage IV hydrops.\nD. Stage IV — Stage IV requires hydrops; cardiomegaly alone does not meet it.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 45
+  },
+  {
+    "id": "MD205-2NDSHIFT-046",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the definitive first-line therapeutic intervention for Quintero Stage II to IV Twin-to-Twin Transfusion Syndrome diagnosed between 16 and 26 weeks gestation?",
+    "questionImage": null,
+    "options": [
+      "Serial maternal oral hydration and daily nonstress testing",
+      "Fetoscopic laser photocoagulation",
+      "Aggressive digital amniotomy of the intervening septum",
+      "Immediate preterm delivery via emergent classical cesarean section"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Fetoscopic laser photocoagulation\n\nFetoscopic laser ablation of placental anastomoses is standard definitive treatment for suitable stage II–IV TTTS at 16–26 weeks.\n\nOption-by-option analysis:\nA. Serial maternal oral hydration and daily nonstress testing — Hydration and monitoring do not treat the transfusion process.\nB. Fetoscopic laser photocoagulation — Correct. Fetoscopic laser ablation of placental anastomoses is standard definitive treatment for suitable stage II–IV TTTS at 16–26 weeks.\nC. Aggressive digital amniotomy of the intervening septum — Septostomy is inferior to laser and is not the standard first-line.\nD. Immediate preterm delivery via emergent classical cesarean section — Delivery at 16 to 26 weeks is previable.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Application",
+    "itemNumber": 46
+  },
+  {
+    "id": "MD205-2NDSHIFT-047",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which vascular connection across a shared monochorionic placenta is primarily responsible for the development of Twin-to-Twin Transfusion Syndrome?",
+    "questionImage": null,
+    "options": [
+      "Deep, unidirectional cotyledonary artery-to-vein anastomoses",
+      "Superficial, bidirectional artery-to-artery anastomoses",
+      "Superficial, low-resistance vein-to-vein anastomoses",
+      "Direct villous syncytiotrophoblast fusion bridges"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Deep, unidirectional cotyledonary artery-to-vein anastomoses\n\nUnbalanced deep arterio-venous placental anastomoses drive transfusion; superficial AA/ VV connections may counterbalance.\n\nOption-by-option analysis:\nA. Deep, unidirectional cotyledonary artery-to-vein anastomoses — Correct. Unbalanced deep arterio-venous placental anastomoses drive transfusion; superficial AA/ VV connections may counterbalance.\nB. Superficial, bidirectional artery-to-artery anastomoses — Superficial artery-to-artery connections are bidirectional and protective.\nC. Superficial, low-resistance vein-to-vein anastomoses — Superficial vein-to-vein connections also compensate for imbalance.\nD. Direct villous syncytiotrophoblast fusion bridges — No such fusion bridges exist.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 47
+  },
+  {
+    "id": "MD205-2NDSHIFT-048",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "In a monochorionic diamniotic gestation, Doppler ultrasound reveals Middle Cerebral Artery Peak Systolic Velocity of 1.65 MoM in Twin A and 0.75 MoM in Twin B. Amniotic fluid volume is completely concordant between both sacs, with no polyhydramnios or oligohydramnios present. What is the definitive diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Twin Reversed Arterial Perfusion Sequence",
+      "Twin-to-Twin Transfusion Syndrome",
+      "Congenital parvovirus B19 infection",
+      "Twin Anemia-Polycythemia Sequence"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Twin Anemia-Polycythemia Sequence\n\nIn monochorionic twins, discordant MCA peak systolic velocities (donor anemia with elevated MCA-PSV and recipient polycythemia with low MCA-PSV) without the amniotic-fluid discordance of TTTS is characteristic of TAPS. The reported values, 1.65 MoM and 0.75 MoM, support this diagnosis.\n\nOption-by-option analysis:\nA. Twin Reversed Arterial Perfusion Sequence — Characterized by an acardiac twin with reversed arterial perfusion, not paired MCA-PSV anemia/polycythemia findings.\nB. Twin-to-Twin Transfusion Syndrome — Typically diagnosed by the oligohydramnios-polyhydramnios sequence; the stem explicitly says fluid volumes are concordant.\nC. Congenital parvovirus B19 infection — Can cause fetal anemia, but does not explain the paired discordant MCA-PSV pattern in a monochorionic twin pair.\nD. Twin Anemia-Polycythemia Sequence — Correct. In monochorionic twins, discordant MCA peak systolic velocities (donor anemia with elevated MCA-PSV and recipient polycythemia with low MCA-PSV) without the amniotic-fluid discordance of TTTS is characteristic of TAPS.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 48
+  },
+  {
+    "id": "MD205-2NDSHIFT-049",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the universally accepted mathematical threshold that defines clinically significant inter-twin birthweight discordance?",
+    "questionImage": null,
+    "options": [
+      "Birthweight difference exceeding 10%",
+      "Abdominal circumference difference exceeding 5 mm",
+      "Birthweight difference exceeding 20% to 25%",
+      "Absolute birthweight difference of at least 250 g"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Birthweight difference exceeding 20% to 25%\n\nClinically significant twin birthweight discordance is generally >20% (some definitions use 25%); item-specific threshold needs check.\n\nOption-by-option analysis:\nA. Birthweight difference exceeding 10% — 10% discordance is common and not clinically significant.\nB. Abdominal circumference difference exceeding 5 mm — A 5 mm difference is too small to define discordance.\nC. Birthweight difference exceeding 20% to 25% — Correct. Clinically significant twin birthweight discordance is generally >20% (some definitions use 25%); item-specific threshold needs check.\nD. Absolute birthweight difference of at least 250 g — An absolute weight difference is not the accepted criterion.\n\nNote: The stem’s “universally accepted” overstates it; >20% is common and some definitions use 25%.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 49
+  },
+  {
+    "id": "MD205-2NDSHIFT-050",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G2P1 carries an uncomplicated, normally growing monochorionic monoamniotic twin pregnancy. Fetal monitoring and growth remain completely reassuring. What is the recommended delivery timing and route for this pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Elective cesarean delivery at 32 0/7 to 34 0/7 weeks following antenatal corticosteroids",
+      "Induction of labor for vaginal delivery at 38 0/7 to 38 6/7 weeks",
+      "Expectant outpatient management until spontaneous labor occurs after 40 weeks",
+      "Planned vaginal breech extraction of both twins at 36 0/7 weeks"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Elective cesarean delivery at 32 0/7 to 34 0/7 weeks following antenatal corticosteroids\n\nMonoamniotic twins have cord-entanglement risk; planned cesarean is typically recommended around 32–34 weeks, individualized to surveillance.\n\nOption-by-option analysis:\nA. Elective cesarean delivery at 32 0/7 to 34 0/7 weeks following antenatal corticosteroids — Correct. Monoamniotic twins have cord-entanglement risk; planned cesarean is typically recommended around 32–34 weeks, individualized to surveillance.\nB. Induction of labor for vaginal delivery at 38 0/7 to 38 6/7 weeks — Monoamniotic twins are not induced at 38 weeks because of cord entanglement and stillbirth risk.\nC. Expectant outpatient management until spontaneous labor occurs after 40 weeks — Expectant management until after 40 weeks is unsafe.\nD. Planned vaginal breech extraction of both twins at 36 0/7 weeks — Planned vaginal breech extraction of twins is not recommended.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 48",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Application",
+    "itemNumber": 50
+  },
+  {
+    "id": "MD205-2NDSHIFT-051",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which sonographic parameter and quantitative threshold officially defines polyhydramnios when performing an objective assessment of amniotic fluid volume?",
+    "questionImage": null,
+    "options": [
+      "Single deepest pocket at or above eight centimeters",
+      "Single deepest pocket under two centimeters",
+      "Amniotic fluid index between five and twenty-four centimeters",
+      "Total amniotic fluid volume calculated under five hundred milliliters"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Single deepest pocket at or above eight centimeters\n\nPolyhydramnios is commonly defined by deepest vertical pocket ≥8 cm (or AFI ≥24/25 cm).\n\nOption-by-option analysis:\nA. Single deepest pocket at or above eight centimeters — Correct. Polyhydramnios is commonly defined by deepest vertical pocket ≥8 cm (or AFI ≥24/25 cm).\nB. Single deepest pocket under two centimeters — A deepest pocket under 2 cm defines oligohydramnios.\nC. Amniotic fluid index between five and twenty-four centimeters — An AFI of 5 to 24 cm is normal.\nD. Total amniotic fluid volume calculated under five hundred milliliters — A volume under 500 mL indicates oligohydramnios.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 18, 57",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 51
+  },
+  {
+    "id": "MD205-2NDSHIFT-052",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 28-year-old G1P0 at 30 weeks gestation is diagnosed with symptomatic polyhydramnios causing maternal dyspnea. The physician considers short-term indomethacin therapy to reduce fetal urine output. Which fetal adverse effect mandates strict serial echocardiographic monitoring when this medication is administered?",
+    "questionImage": null,
+    "options": [
+      "Severe pulmonary hypoplasia with thoracic collapse",
+      "Premature closure of the foramen ovale",
+      "Premature constriction of the ductus arteriosus",
+      "Acceleration of fetal renal parenchymal dysgenesis"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Premature constriction of the ductus arteriosus\n\nIndomethacin may constrict the fetal ductus arteriosus; use is restricted and fetal surveillance is needed.\n\nOption-by-option analysis:\nA. Severe pulmonary hypoplasia with thoracic collapse — Pulmonary hypoplasia comes from prolonged oligohydramnios, not the echocardiographic concern with indomethacin.\nB. Premature closure of the foramen ovale — The ductus arteriosus, not the foramen ovale, is what indomethacin constricts.\nC. Premature constriction of the ductus arteriosus — Correct. Indomethacin may constrict the fetal ductus arteriosus; use is restricted and fetal surveillance is needed.\nD. Acceleration of fetal renal parenchymal dysgenesis — Indomethacin can reduce fetal renal function and cause oligohydramnios, monitored by amniotic fluid index, not by echocardiography.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 18, 57",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 52
+  },
+  {
+    "id": "MD205-2NDSHIFT-053",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 22-year-old primigravida at 19 weeks gestation is diagnosed with bilateral fetal renal agenesis and anhydramnios. The parents are counseled regarding the severe neonatal prognosis. Which physiologic mechanism directly produces the lethal pulmonary hypoplasia characteristic of the Potter sequence?",
+    "questionImage": null,
+    "options": [
+      "Direct compressive thoracic remodeling from abnormal fetal diaphragmatic elevation",
+      "Severe biochemical surfactant destruction induced by retained maternal metabolites",
+      "Absence of fluid inhalation and lack of mechanical thoracic expansion",
+      "Acute circulatory overload caused by retrograde umbilical venous congestion"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Absence of fluid inhalation and lack of mechanical thoracic expansion\n\nAnhydramnios from renal agenesis deprives fetus of amniotic fluid, causing pulmonary hypoplasia (Potter sequence).\n\nOption-by-option analysis:\nA. Direct compressive thoracic remodeling from abnormal fetal diaphragmatic elevation — Diaphragmatic elevation is not the mechanism.\nB. Severe biochemical surfactant destruction induced by retained maternal metabolites — Surfactant is not destroyed by maternal metabolites.\nC. Absence of fluid inhalation and lack of mechanical thoracic expansion — Correct. Anhydramnios from renal agenesis deprives fetus of amniotic fluid, causing pulmonary hypoplasia (Potter sequence).\nD. Acute circulatory overload caused by retrograde umbilical venous congestion — Venous congestion is unrelated to the lung hypoplasia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 18, 57",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 53
+  },
+  {
+    "id": "MD205-2NDSHIFT-054",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old G2P1 at 31 weeks gestation presents reporting sudden, painless clear fluid leaking from her vagina. Her vital signs are stable and the fetal heart tracing is reassuring. What is the mandatory initial diagnostic approach?",
+    "questionImage": null,
+    "options": [
+      "Perform an immediate digital examination to determine cervical effacement",
+      "Administer an intravenous bolus of oxytocin and perform artificial rupture of membranes",
+      "Insert an intrauterine pressure catheter to evaluate baseline resting tone",
+      "Inspect the vaginal fornix via sterile speculum examination and avoid digital exam"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Inspect the vaginal fornix via sterile speculum examination and avoid digital exam\n\nSuspected PPROM is initially evaluated by sterile speculum exam for pooling and appropriate bedside tests; avoid digital exams.\n\nOption-by-option analysis:\nA. Perform an immediate digital examination to determine cervical effacement — A digital exam raises infection risk and shortens latency.\nB. Administer an intravenous bolus of oxytocin and perform artificial rupture of membranes — Oxytocin and artificial rupture are not indicated; membranes are already ruptured.\nC. Insert an intrauterine pressure catheter to evaluate baseline resting tone — An intrauterine pressure catheter is not needed to diagnose rupture.\nD. Inspect the vaginal fornix via sterile speculum examination and avoid digital exam — Correct. Suspected PPROM is initially evaluated by sterile speculum exam for pooling and appropriate bedside tests; avoid digital exams.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Application",
+    "itemNumber": 54
+  },
+  {
+    "id": "MD205-2NDSHIFT-055",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. The maternal temperature is 36.8°C, white blood cell count is normal, and fetal monitoring is reassuring. Which antimicrobial regimen represents standard evidence-based latency therapy to prolong pregnancy and reduce neonatal morbidity?",
+    "questionImage": null,
+    "options": [
+      "Oral ciprofloxacin combined with oral metronidazole for fourteen days",
+      "Intravenous vancomycin combined with oral clindamycin for forty-eight hours",
+      "Intravenous amoxicillin-clavulanic acid monotherapy for seven days",
+      "Intravenous ampicillin and erythromycin"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Intravenous ampicillin and erythromycin\n\nLatency antibiotics prolong latency and reduce infection/neonatal morbidity in PPROM before 34 weeks, with regimen based on protocol.\n\nOption-by-option analysis:\nA. Oral ciprofloxacin combined with oral metronidazole for fourteen days — Ciprofloxacin and metronidazole are not latency therapy; fluoroquinolones are avoided.\nB. Intravenous vancomycin combined with oral clindamycin for forty-eight hours — Vancomycin and clindamycin are not the standard latency regimen.\nC. Intravenous amoxicillin-clavulanic acid monotherapy for seven days — Amoxicillin-clavulanate has been associated with neonatal necrotizing enterocolitis.\nD. Intravenous ampicillin and erythromycin — Correct. Latency antibiotics prolong latency and reduce infection/neonatal morbidity in PPROM before 34 weeks, with regimen based on protocol.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 55
+  },
+  {
+    "id": "MD205-2NDSHIFT-056",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 24-year-old G1P0 at 32 weeks gestation with ruptured membranes for 36 hours develops a temperature of 38.6°C, maternal pulse of 118 bpm, fetal heart rate of 172 bpm, and foul-smelling vaginal discharge. The uterus is tender to light palpation. What is the most appropriate management plan?",
+    "questionImage": null,
+    "options": [
+      "Administer high-dose tocolytics and defer delivery until thirty-four weeks",
+      "Administer intramuscular betamethasone and observe for forty-eight hours",
+      "Perform urgent therapeutic amnioinfusion and place the patient on bed rest",
+      "Initiate broad-spectrum intravenous ampicillin plus gentamicin and expedite delivery"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Initiate broad-spectrum intravenous ampicillin plus gentamicin and expedite delivery\n\nClinical intra-amniotic infection warrants antibiotics and delivery; do not delay delivery for steroid completion.\n\nOption-by-option analysis:\nA. Administer high-dose tocolytics and defer delivery until thirty-four weeks — Tocolysis is contraindicated with intra-amniotic infection.\nB. Administer intramuscular betamethasone and observe for forty-eight hours — Steroids may be given, but delivery should not wait 48 hours.\nC. Perform urgent therapeutic amnioinfusion and place the patient on bed rest — Amnioinfusion does not treat infection.\nD. Initiate broad-spectrum intravenous ampicillin plus gentamicin and expedite delivery — Correct. Clinical intra-amniotic infection warrants antibiotics and delivery; do not delay delivery for steroid completion.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 56
+  },
+  {
+    "id": "MD205-2NDSHIFT-057",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "In asymmetric fetal growth restriction secondary to chronic uteroplacental insufficiency, which hemodynamic compensatory response accounts for the clinical phenomenon known as the brain-sparing effect?",
+    "questionImage": null,
+    "options": [
+      "Preferential constriction of the cerebral vasculature to minimize intracranial hemorrhage",
+      "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands",
+      "Acceleration of hepatic glycogen synthesis to maintain abdominal circumference growth",
+      "Selective peripheral vasodilation with shunting of cardiac output toward the fetal kidneys"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands\n\nBrain-sparing reflects cerebral vasodilation and redistribution of cardiac output toward vital organs in hypoxemia.\n\nOption-by-option analysis:\nA. Preferential constriction of the cerebral vasculature to minimize intracranial hemorrhage — Cerebral vasoconstriction would reduce brain perfusion; the adaptation is vasodilation.\nB. Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands — Correct. Brain-sparing reflects cerebral vasodilation and redistribution of cardiac output toward vital organs in hypoxemia.\nC. Acceleration of hepatic glycogen synthesis to maintain abdominal circumference growth — Hepatic glycogen synthesis is unrelated; abdominal circumference falls in asymmetric FGR.\nD. Selective peripheral vasodilation with shunting of cardiac output toward the fetal kidneys — Renal vasoconstriction, not shunting to the kidneys, occurs in hypoxemia and contributes to oligohydramnios.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 47",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 57
+  },
+  {
+    "id": "MD205-2NDSHIFT-058",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 32-year-old G2P1 at 33 weeks gestation has severe fetal growth restriction with an estimated fetal weight below the third percentile. Umbilical artery Doppler velocimetry demonstrates persistent absent end-diastolic velocity. Biophysical profile score is 8 out of 10. What is the recommended delivery threshold for this clinical scenario?",
+    "questionImage": null,
+    "options": [
+      "Immediate delivery via classical cesarean section within two hours",
+      "Delivery at thirty-three to thirty-four weeks",
+      "Outpatient surveillance until thirty-eight to thirty-nine weeks gestation",
+      "Weekly ultrasound with delivery deferred until forty completed weeks"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Delivery at thirty-three to thirty-four weeks\n\nPersistently absent umbilical-artery end-diastolic flow in severe FGR is high risk. SMFM recommends delivery at 33 0/7–34 0/7 weeks (30 0/7–32 0/7 for reversed flow), with earlier delivery for abnormal ductus venosus flow, nonreassuring testing or maternal indications.\n\nOption-by-option analysis:\nA. Immediate delivery via classical cesarean section within two hours — Immediate classical cesarean within two hours is not needed for stable surveillance findings.\nB. Delivery at thirty-three to thirty-four weeks — Correct. Persistently absent umbilical-artery end-diastolic flow in severe FGR is high risk.\nC. Outpatient surveillance until thirty-eight to thirty-nine weeks gestation — Waiting until 38 to 39 weeks is too late.\nD. Weekly ultrasound with delivery deferred until forty completed weeks — Waiting until 40 weeks is unsafe.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 47",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 15",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 58
+  },
+  {
+    "id": "MD205-2NDSHIFT-059",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "During the vaginal delivery of a 4,400 g infant, the fetal head delivers over the perineum and immediately retracts tightly against the maternal vulva. Gentle downward traction fails to deliver the anterior shoulder. What is the correct initial maneuver to resolve this obstetric emergency?",
+    "questionImage": null,
+    "options": [
+      "Apply forceful fundal pressure directly to the superior uterine pole",
+      "Apply vigorous downward traction on the fetal head to dislodge the shoulder",
+      "Perform immediate intentional clavicular fracture with blunt digital force",
+      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Hyperflex and abduct the maternal hips firmly against the maternal abdomen\n\nInitial shoulder dystocia maneuvers are McRoberts positioning and suprapubic pressure; avoid excessive traction/fundal pressure.\n\nOption-by-option analysis:\nA. Apply forceful fundal pressure directly to the superior uterine pole — Fundal pressure further impacts the shoulder and raises the risk of uterine rupture.\nB. Apply vigorous downward traction on the fetal head to dislodge the shoulder — Traction on the head risks brachial plexus injury and does not release the impacted shoulder.\nC. Perform immediate intentional clavicular fracture with blunt digital force — Clavicular fracture is a last-resort measure, not the initial maneuver.\nD. Hyperflex and abduct the maternal hips firmly against the maternal abdomen — Correct. Initial shoulder dystocia maneuvers are McRoberts positioning and suprapubic pressure; avoid excessive traction/fundal pressure.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 47",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Application",
+    "itemNumber": 59
+  },
+  {
+    "id": "MD205-2NDSHIFT-060",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "According to standard obstetrical classifications, which gestational age tier defines very preterm birth?",
+    "questionImage": null,
+    "options": [
+      "Birth occurring prior to twenty-four completed weeks of gestation",
+      "Birth occurring between thirty-four and thirty-six weeks plus six days",
+      "Birth occurring between thirty-seven and thirty-eight weeks plus six days",
+      "Birth occurring between twenty-eight and thirty-one weeks plus six days"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Birth occurring between twenty-eight and thirty-one weeks plus six days\n\nWHO subcategories: extremely preterm <28 weeks, very preterm 28 0/7–31 6/7, moderate to late preterm 32 0/7–36 6/7. Only D matches the very preterm range.\n\nOption-by-option analysis:\nA. Birth occurring prior to twenty-four completed weeks of gestation — Birth before 24 weeks is periviable or extremely preterm.\nB. Birth occurring between thirty-four and thirty-six weeks plus six days — 34 to 36+6 weeks is late preterm.\nC. Birth occurring between thirty-seven and thirty-eight weeks plus six days — 37 to 38+6 weeks is early term.\nD. Birth occurring between twenty-eight and thirty-one weeks plus six days — Correct. WHO subcategories: extremely preterm <28 weeks, very preterm 28 0/7–31 6/7, moderate to late preterm 32 0/7–36 6/7. Only D matches the very preterm range.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 60
+  },
+  {
+    "id": "MD205-2NDSHIFT-061",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 23-year-old G1P0 at 29 weeks gestation presents with painful contractions every four minutes. Cervical examination reveals one centimeter dilation and fifty percent effacement. Transvaginal ultrasound demonstrates a cervical length of twenty-eight millimeters, and a fetal fibronectin test from the cervicovaginal secretions is negative. What is the most appropriate management?",
+    "questionImage": null,
+    "options": [
+      "Reassurance and outpatient management because delivery within seven days is unlikely",
+      "Administration of intravenous betamethasone and emergent labor induction",
+      "Immediate admission for intravenous magnesium sulfate and emergency tocolysis",
+      "Urgent placement of a rescue cervical cerclage under regional anesthesia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Reassurance and outpatient management because delivery within seven days is unlikely\n\nNegative fetal fibronectin and cervical length 28 mm suggest low likelihood of imminent delivery; avoid unnecessary admission/tocolysis if stable.\n\nOption-by-option analysis:\nA. Reassurance and outpatient management because delivery within seven days is unlikely — Correct. Negative fetal fibronectin and cervical length 28 mm suggest low likelihood of imminent delivery; avoid unnecessary admission/tocolysis if stable.\nB. Administration of intravenous betamethasone and emergent labor induction — Induction is not indicated, and steroids alone do not justify it.\nC. Immediate admission for intravenous magnesium sulfate and emergency tocolysis — A negative fibronectin and a 28 mm cervix make admission and tocolysis unnecessary.\nD. Urgent placement of a rescue cervical cerclage under regional anesthesia — Rescue cerclage is for painless dilation with exposed membranes, not this picture.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Application",
+    "itemNumber": 61
+  },
+  {
+    "id": "MD205-2NDSHIFT-062",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 27-year-old G2P1 at 30 weeks gestation is admitted in active preterm labor with four centimeters cervical dilation. The clinical team administers intramuscular betamethasone to accelerate fetal pulmonary maturity. What is the primary molecular mechanism by which antenatal corticosteroids reduce neonatal respiratory distress syndrome?",
+    "questionImage": null,
+    "options": [
+      "Inhibition of pulmonary fluid secretion across the fetal bronchial epithelium",
+      "Direct dilation of terminal bronchioles via beta-adrenergic receptor stimulation",
+      "Suppression of endogenous fetal cortisol production by the adrenal cortex",
+      "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Induction of surfactant synthesis and maturation of alveolar type II pneumocytes\n\nBetamethasone/dexamethasone induce fetal maturation and surfactant-related pathways, reducing neonatal respiratory morbidity.\n\nOption-by-option analysis:\nA. Inhibition of pulmonary fluid secretion across the fetal bronchial epithelium — Corticosteroids do not act by inhibiting fluid secretion.\nB. Direct dilation of terminal bronchioles via beta-adrenergic receptor stimulation — Beta-adrenergic bronchodilation is the mechanism of beta-agonists, not steroids.\nC. Suppression of endogenous fetal cortisol production by the adrenal cortex — Suppressing fetal cortisol is not the benefit.\nD. Induction of surfactant synthesis and maturation of alveolar type II pneumocytes — Correct. Betamethasone/dexamethasone induce fetal maturation and surfactant-related pathways, reducing neonatal respiratory morbidity.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 62
+  },
+  {
+    "id": "MD205-2NDSHIFT-063",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 31-year-old G1P0 at 27 weeks gestation in active preterm labor requires acute tocolysis to allow completion of a course of antenatal corticosteroids. The obstetrician selects indomethacin. What is the maximum duration this medication should be administered to minimize adverse fetal cardiovascular effects?",
+    "questionImage": null,
+    "options": [
+      "Fourteen days",
+      "Seven days",
+      "Forty-eight hours",
+      "Until thirty-four weeks gestation"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Forty-eight hours\n\nIndomethacin is generally used short-term (≤48 h) and avoided after 32 weeks due to ductal constriction/oligohydramnios risks.\n\nOption-by-option analysis:\nA. Fourteen days — 14 days is far too long.\nB. Seven days — 7 days is too long and raises the risk of ductal constriction.\nC. Forty-eight hours — Correct. Indomethacin is generally used short-term (≤48 h) and avoided after 32 weeks due to ductal constriction/oligohydramnios risks.\nD. Until thirty-four weeks gestation — Use until 34 weeks exposes the fetus to ductal constriction, oligohydramnios and other harms.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 63
+  },
+  {
+    "id": "MD205-2NDSHIFT-064",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 25-year-old G1P0 at 28 weeks gestation presents with advanced cervical dilation of six centimeters and persistent contractions. Preterm delivery is anticipated within twelve hours. Which medication is specifically indicated to provide fetal neuroprotection and reduce the risk of cerebral palsy?",
+    "questionImage": null,
+    "options": [
+      "Oral immediate-release nifedipine",
+      "Intramuscular 17-alpha hydroxyprogesterone caproate",
+      "Intravenous terbutaline sulfate",
+      "Intravenous magnesium sulfate"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Intravenous magnesium sulfate\n\nMagnesium sulfate is used for fetal neuroprotection when imminent early preterm delivery, generally <32 weeks, is anticipated.\n\nOption-by-option analysis:\nA. Oral immediate-release nifedipine — Nifedipine is a tocolytic without neuroprotective effect.\nB. Intramuscular 17-alpha hydroxyprogesterone caproate — 17-OHP is for prior preterm birth and is not neuroprotective.\nC. Intravenous terbutaline sulfate — Terbutaline is a tocolytic with maternal risks and no neuroprotection.\nD. Intravenous magnesium sulfate — Correct. Magnesium sulfate is used for fetal neuroprotection when imminent early preterm delivery, generally <32 weeks, is anticipated.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Application",
+    "itemNumber": 64
+  },
+  {
+    "id": "MD205-2NDSHIFT-065",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the recommended first-line intravenous antibiotic regimen for intrapartum Group B Streptococcus chemoprophylaxis in a woman admitted in preterm labor with unknown culture status and no penicillin allergy?",
+    "questionImage": null,
+    "options": [
+      "Intravenous penicillin G initial load",
+      "Oral azithromycin single dose",
+      "Intravenous cefazolin every twelve hours",
+      "Intravenous clindamycin every six hours"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Intravenous penicillin G initial load\n\nPenicillin G is first-line intrapartum GBS prophylaxis when no allergy; loading dose followed by q4h until delivery.\n\nOption-by-option analysis:\nA. Intravenous penicillin G initial load — Correct. Penicillin G is first-line intrapartum GBS prophylaxis when no allergy; loading dose followed by q4h until delivery.\nB. Oral azithromycin single dose — Azithromycin is not recommended for GBS prophylaxis.\nC. Intravenous cefazolin every twelve hours — Cefazolin is for low-risk penicillin allergy and is given at a different interval.\nD. Intravenous clindamycin every six hours — Clindamycin is reserved for high-risk allergy with a susceptible isolate.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 65
+  },
+  {
+    "id": "MD205-2NDSHIFT-066",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 29-year-old G2P1 whose previous pregnancy resulted in spontaneous preterm birth at 26 weeks presents for prenatal care at 10 weeks gestation. Transvaginal ultrasound at 18 weeks shows a cervical length of eighteen millimeters. What is the standard evidence-based management to prevent recurrent spontaneous preterm delivery?",
+    "questionImage": null,
+    "options": [
+      "Immediate bed rest with continuous oral terbutaline therapy",
+      "Surgical placement of a cervical cerclage",
+      "Weekly intraamniotic infusions of normal saline solution",
+      "Insertion of an indwelling pessary combined with indomethacin"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Surgical placement of a cervical cerclage\n\nPrior spontaneous preterm birth plus short cervix before 24 weeks can indicate cerclage; this item requires options/guideline context for exact choice.\n\nOption-by-option analysis:\nA. Immediate bed rest with continuous oral terbutaline therapy — Bed rest and tocolytics do not reduce recurrent preterm birth risk.\nB. Surgical placement of a cervical cerclage — Correct. Prior spontaneous preterm birth plus short cervix before 24 weeks can indicate cerclage; this item requires options/guideline context for exact choice.\nC. Weekly intraamniotic infusions of normal saline solution — Intraamniotic saline infusion has no role in preventing preterm birth.\nD. Insertion of an indwelling pessary combined with indomethacin — A pessary has inconsistent evidence and indomethacin is not used for this indication.\n\nNote: The stem is internally inconsistent (presents at 10 weeks but the scan is at 18 weeks); the key is unaffected.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 45",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 66
+  },
+  {
+    "id": "MD205-2NDSHIFT-067",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "At what precise gestational age does an ongoing pregnancy transition from late term to postterm gestation?",
+    "questionImage": null,
+    "options": [
+      "At or beyond forty-two weeks plus zero days",
+      "At or beyond forty weeks plus zero days",
+      "At or beyond forty-one weeks plus zero days",
+      "At or beyond forty-three weeks plus zero days"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. At or beyond forty-two weeks plus zero days\n\nPostterm pregnancy begins at 42+0 weeks.\n\nOption-by-option analysis:\nA. At or beyond forty-two weeks plus zero days — Correct. Postterm pregnancy begins at 42+0 weeks.\nB. At or beyond forty weeks plus zero days — 40 weeks falls in full term.\nC. At or beyond forty-one weeks plus zero days — 41 0/7 to 41 6/7 weeks is late term.\nD. At or beyond forty-three weeks plus zero days — 43 weeks is not the boundary.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 46, 26–29",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 67
+  },
+  {
+    "id": "MD205-2NDSHIFT-068",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A neonate delivered at 42 weeks plus 3 days exhibits long thin extremities, loose wrinkled peeling parchment-like skin, prominent fingernails, advanced alertness, and yellow-green meconium staining of the skin and umbilical cord. Which clinical syndrome is described?",
+    "questionImage": null,
+    "options": [
+      "Neonatal progeria",
+      "Potter sequence",
+      "Down syndrome",
+      "Clifford syndrome"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Clifford syndrome\n\nThe post-term infant has the classic postmaturity phenotype: thin/long appearance, peeling parchment-like skin, prominent nails, and meconium staining.\n\nOption-by-option analysis:\nA. Neonatal progeria — A rare premature-aging syndrome; it is not the characteristic post-term phenotype described.\nB. Potter sequence — Associated with severe oligohydramnios and characteristic deformities, including pulmonary hypoplasia; not the findings given.\nC. Down syndrome — A chromosomal syndrome with characteristic features not described in this vignette.\nD. Clifford syndrome — Correct. The post-term infant has the classic postmaturity phenotype: thin/long appearance, peeling parchment-like skin, prominent nails, and meconium staining.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 46, 26–29",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 68
+  },
+  {
+    "id": "MD205-2NDSHIFT-069",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 35-year-old G1P0 reaches 41 weeks gestation with an uncomplicated pregnancy. Pelvic examination reveals a firm, posterior cervix that is two centimeters long, closed, with the fetal vertex at minus three station, yielding a calculated Bishop score of 3. What is the most appropriate initial management step for labor induction?",
+    "questionImage": null,
+    "options": [
+      "Immediate intravenous high-dose oxytocin infusion without cervical ripening",
+      "Immediate amniotomy",
+      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent",
+      "Emergent cesarean section without attempting labor induction"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Cervical ripening using a mechanical balloon catheter or prostaglandin agent\n\nUnfavorable Bishop score calls for cervical ripening before oxytocin/amniotomy.\n\nOption-by-option analysis:\nA. Immediate intravenous high-dose oxytocin infusion without cervical ripening — Oxytocin without ripening is less likely to succeed with an unfavorable cervix.\nB. Immediate amniotomy — Amniotomy is not feasible with a closed cervix and high station.\nC. Cervical ripening using a mechanical balloon catheter or prostaglandin agent — Correct. Unfavorable Bishop score calls for cervical ripening before oxytocin/amniotomy.\nD. Emergent cesarean section without attempting labor induction — Cesarean without a trial of induction is not indicated.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 46, 26–29",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Application",
+    "itemNumber": 69
+  },
+  {
+    "id": "MD205-2NDSHIFT-070",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "During an artificial rupture of membranes in a laboring patient at 38 weeks gestation with an unengaged vertex at minus two station, the fetal heart monitor suddenly shows severe sustained bradycardia of 65 bpm. Digital vaginal examination reveals a pulsating loop of umbilical cord protruding through the cervix into the vagina. What is the immediate life-saving maneuver while preparing for emergency cesarean section?",
+    "questionImage": null,
+    "options": [
+      "Push the exteriorized umbilical cord back into the uterine cavity with forceps",
+      "Manually elevate the fetal presenting part upward off the umbilical cord",
+      "Administer an intravenous bolus of oxytocin to hasten vaginal expulsion",
+      "Place the patient in a prone position and encourage active bearing down"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Manually elevate the fetal presenting part upward off the umbilical cord\n\nCord prolapse: manually elevate presenting part to relieve compression while urgently preparing delivery; avoid handling/replacing cord.\n\nOption-by-option analysis:\nA. Push the exteriorized umbilical cord back into the uterine cavity with forceps — Pushing the cord back with forceps risks compression and spasm.\nB. Manually elevate the fetal presenting part upward off the umbilical cord — Correct. Cord prolapse: manually elevate presenting part to relieve compression while urgently preparing delivery; avoid handling/replacing cord.\nC. Administer an intravenous bolus of oxytocin to hasten vaginal expulsion — Oxytocin worsens cord compression.\nD. Place the patient in a prone position and encourage active bearing down — Bearing down increases compression; a knee-chest position is used, not prone pushing.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 46, 26–29",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 16",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 70
+  },
+  {
+    "id": "MD205-2NDSHIFT-071",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 28-year-old G1P0 at 32 weeks gestation presents for a routine prenatal visit. Her blood pressure is 146/94 mmHg, confirmed on repeat measurement four hours later. She has no headache, visual changes, or right upper quadrant pain. Clean-catch urine dipstick shows negative protein, and random urine protein-to-creatinine ratio is 0.18. Platelet count and serum creatinine are normal. What is the correct clinical diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Chronic hypertension",
+      "Preeclampsia without severe features",
+      "Superimposed preeclampsia",
+      "Gestational hypertension"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Gestational hypertension\n\nNew hypertension after 20 weeks in a previously normotensive patient, without proteinuria or severe features, is gestational hypertension. Her urine protein-to-creatinine ratio and laboratory studies do not support preeclampsia in the presented scenario.\n\nOption-by-option analysis:\nA. Chronic hypertension — Hypertension predating pregnancy or diagnosed before 20 weeks is not established in the stem.\nB. Preeclampsia without severe features — Requires hypertension with proteinuria or qualifying end-organ features; neither is shown here.\nC. Superimposed preeclampsia — Requires chronic hypertension with new preeclampsia features; chronic hypertension is not part of the history.\nD. Gestational hypertension — Correct. New hypertension after 20 weeks in a previously normotensive patient, without proteinuria or severe features, is gestational hypertension. Her urine protein-to-creatinine ratio and laboratory studies do not support preeclampsia in the presented scenario.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 71
+  },
+  {
+    "id": "MD205-2NDSHIFT-072",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which clinical or laboratory finding in a preeclamptic patient fulfills the diagnostic criteria for preeclampsia with severe features?",
+    "questionImage": null,
+    "options": [
+      "Serum transaminases elevated to twice the upper limit of normal",
+      "Trace pedal edema documented in the late afternoon",
+      "Serum creatinine concentration of 0.8 milligrams per deciliter",
+      "Total urinary protein excretion of four hundred milligrams per twenty-four hours"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Serum transaminases elevated to twice the upper limit of normal\n\nTransaminases ≥2× normal are a severe feature; edema and proteinuria amount alone do not define severe features.\n\nOption-by-option analysis:\nA. Serum transaminases elevated to twice the upper limit of normal — Correct. Transaminases ≥2× normal are a severe feature; edema and proteinuria amount alone do not define severe features.\nB. Trace pedal edema documented in the late afternoon — Mild edema is nonspecific and not a severe feature.\nC. Serum creatinine concentration of 0.8 milligrams per deciliter — A creatinine of 0.8 mg/dL is normal; above 1.1 is a severe feature.\nD. Total urinary protein excretion of four hundred milligrams per twenty-four hours — 400 mg/24 h meets the proteinuria threshold but does not make the disease severe.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 72
+  },
+  {
+    "id": "MD205-2NDSHIFT-073",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What are the three cardinal diagnostic components that comprise the laboratory criteria for HELLP syndrome?",
+    "questionImage": null,
+    "options": [
+      "Hyperglycemia, elevated lipase, and low prothrombin time",
+      "Hematuria, elevated creatinine kinase, and low fibrinogen",
+      "Hypocalcemia, elevated blood urea nitrogen, and low leukocytes",
+      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count\n\nHELLP: hemolysis, elevated liver enzymes, low platelets.\n\nOption-by-option analysis:\nA. Hyperglycemia, elevated lipase, and low prothrombin time — This panel does not describe HELLP.\nB. Hematuria, elevated creatinine kinase, and low fibrinogen — These tests do not define HELLP.\nC. Hypocalcemia, elevated blood urea nitrogen, and low leukocytes — These tests do not define HELLP.\nD. Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count — Correct. HELLP: hemolysis, elevated liver enzymes, low platelets.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 73
+  },
+  {
+    "id": "MD205-2NDSHIFT-074",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving an intravenous magnesium sulfate infusion for seizure prophylaxis. During hourly assessment, the nurse notes absent patellar deep tendon reflexes and a respiratory rate of 9 breaths per minute. Urine output over the past two hours has been 15 mL per hour. What is the immediate priority action?",
+    "questionImage": null,
+    "options": [
+      "Stop the magnesium sulfate infusion and administer intravenous calcium gluconate",
+      "Administer intravenous furosemide to accelerate renal magnesium clearance",
+      "Intubate the patient immediately and perform an emergent bedside cesarean",
+      "Increase the magnesium sulfate infusion rate to prevent eclamptic convulsions"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Stop the magnesium sulfate infusion and administer intravenous calcium gluconate\n\nAbsent reflexes and respiratory depression indicate magnesium toxicity; stop infusion and give calcium gluconate, support airway/breathing.\n\nOption-by-option analysis:\nA. Stop the magnesium sulfate infusion and administer intravenous calcium gluconate — Correct. Absent reflexes and respiratory depression indicate magnesium toxicity; stop infusion and give calcium gluconate, support airway/breathing.\nB. Administer intravenous furosemide to accelerate renal magnesium clearance — Furosemide does not reverse toxicity.\nC. Intubate the patient immediately and perform an emergent bedside cesarean — Intubation and cesarean are not the first step; stop magnesium and give calcium.\nD. Increase the magnesium sulfate infusion rate to prevent eclamptic convulsions — Increasing the rate would worsen toxicity.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Application",
+    "itemNumber": 74
+  },
+  {
+    "id": "MD205-2NDSHIFT-075",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G2P1 at 34 weeks gestation with preeclampsia presents with persistent severe blood pressure measurements of 170/115 mmHg. Which first-line antihypertensive regimen is appropriate for the rapid acute reduction of severe pregnancy-induced hypertension?",
+    "questionImage": null,
+    "options": [
+      "Intravenous labetalol or intravenous hydralazine",
+      "Continuous intravenous sodium nitroprusside infusion",
+      "Sublingual immediate-release captopril tablets",
+      "Oral spironolactone combined with hydrochlorothiazide"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Intravenous labetalol or intravenous hydralazine\n\nSevere-range BP in pregnancy is treated urgently with IV labetalol, IV hydralazine, or oral immediate-release nifedipine.\n\nOption-by-option analysis:\nA. Intravenous labetalol or intravenous hydralazine — Correct. Severe-range BP in pregnancy is treated urgently with IV labetalol, IV hydralazine, or oral immediate-release nifedipine.\nB. Continuous intravenous sodium nitroprusside infusion — Nitroprusside risks fetal cyanide toxicity and is reserved for refractory cases.\nC. Sublingual immediate-release captopril tablets — ACE inhibitors are contraindicated in pregnancy.\nD. Oral spironolactone combined with hydrochlorothiazide — Diuretics worsen volume depletion in preeclampsia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 75
+  },
+  {
+    "id": "MD205-2NDSHIFT-076",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the recommended diagnostic glucose threshold when performing a 50 g 1-hour oral glucose challenge screening test for gestational diabetes mellitus?",
+    "questionImage": null,
+    "options": [
+      "110 mg/dL",
+      "125 mg/dL",
+      "140 mg/dL",
+      "180 mg/dL"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. 140 mg/dL\n\nA 50-g 1-hour screen commonly uses 140 mg/dL as a threshold (lower cutoffs 130/135 also used).\n\nOption-by-option analysis:\nA. 110 mg/dL — 110 mg/dL is below the screening cutoffs.\nB. 125 mg/dL — 125 mg/dL is not a screening cutoff.\nC. 140 mg/dL — Correct. A 50-g 1-hour screen commonly uses 140 mg/dL as a threshold (lower cutoffs 130/135 also used).\nD. 180 mg/dL — 180 mg/dL is the 1-hour value of the 3-hour diagnostic test.\n\nNote: The stem says “diagnostic,” but the 50 g challenge is a screening test; 140 mg/dL is the commonly used cutoff (130 or 135 in some protocols).",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 76
+  },
+  {
+    "id": "MD205-2NDSHIFT-077",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which congenital cardiovascular malformation is considered a near-fatal contraindication to pregnancy, carrying maternal mortality rates approaching thirty to fifty percent due to fixed pulmonary vascular resistance?",
+    "questionImage": null,
+    "options": [
+      "Eisenmenger syndrome",
+      "Uncorrected tetralogy of Fallot",
+      "Isolated mild mitral valve prolapse",
+      "Bicuspid aortic valve without stenosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Eisenmenger syndrome\n\nEisenmenger physiology/pulmonary arterial hypertension has very high maternal risk and pregnancy is contraindicated.\n\nOption-by-option analysis:\nA. Eisenmenger syndrome — Correct. Eisenmenger physiology/pulmonary arterial hypertension has very high maternal risk and pregnancy is contraindicated.\nB. Uncorrected tetralogy of Fallot — Uncorrected tetralogy has high risk but lower mortality than Eisenmenger syndrome.\nC. Isolated mild mitral valve prolapse — Mild mitral valve prolapse is benign in pregnancy.\nD. Bicuspid aortic valve without stenosis — A bicuspid aortic valve without stenosis carries low risk.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 40–41, 53, 60",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 77
+  },
+  {
+    "id": "MD205-2NDSHIFT-078",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 29-year-old G1P0 at 8 weeks gestation presents with heat intolerance, tremor, weight loss, and tachycardia. Laboratory evaluation confirms overt primary hyperthyroidism. Which antithyroid drug is the preferred first-line agent during the first trimester of pregnancy to avoid major teratogenic embryopathy?",
+    "questionImage": null,
+    "options": [
+      "Propylthiouracil",
+      "Radioactive iodine-131",
+      "Methimazole",
+      "Potassium iodide drops"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Propylthiouracil\n\nPTU is preferred during first trimester due to methimazole-associated embryopathy; switch to methimazole after first trimester often considered.\n\nOption-by-option analysis:\nA. Propylthiouracil — Correct. PTU is preferred during first trimester due to methimazole-associated embryopathy; switch to methimazole after first trimester often considered.\nB. Radioactive iodine-131 — Radioactive iodine is contraindicated in pregnancy.\nC. Methimazole — Methimazole is linked to embryopathy in early pregnancy.\nD. Potassium iodide drops — Potassium iodide can cause fetal goiter and is not first-line.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Application",
+    "itemNumber": 78
+  },
+  {
+    "id": "MD205-2NDSHIFT-079",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 31-year-old G2P1 at 33 weeks gestation presents with generalized, severe nocturnal pruritus that predominantly affects the palms of her hands and soles of her feet. Visual inspection of the skin reveals excoriations without primary dermatologic eruptions or rash. Total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. What is the standard medical therapy of choice for this condition?",
+    "questionImage": null,
+    "options": [
+      "Oral cholestyramine resin",
+      "Oral ursodeoxycholic acid",
+      "Intravenous diphenhydramine",
+      "Oral dexamethasone"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Oral ursodeoxycholic acid\n\nUrsodeoxycholic acid is standard symptom/lab treatment for intrahepatic cholestasis; fetal risk management depends on bile acid level.\n\nOption-by-option analysis:\nA. Oral cholestyramine resin — Cholestyramine is less effective and can worsen vitamin K deficiency.\nB. Oral ursodeoxycholic acid — Correct. Ursodeoxycholic acid is standard symptom/lab treatment for intrahepatic cholestasis; fetal risk management depends on bile acid level.\nC. Intravenous diphenhydramine — Diphenhydramine only sedates and does not treat the cause.\nD. Oral dexamethasone — Dexamethasone is used for lung maturity and does not treat cholestasis.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 79
+  },
+  {
+    "id": "MD205-2NDSHIFT-080",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which congenital anomaly is most specifically characteristic of pregestational maternal diabetes mellitus with poor glycemic control during early embryogenesis?",
+    "questionImage": null,
+    "options": [
+      "Ventricular septal defect",
+      "Duodenal atresia",
+      "Anencephaly",
+      "Sacral agenesis"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Sacral agenesis\n\nCaudal regression/sacral agenesis is strongly associated with pregestational diabetes.\n\nOption-by-option analysis:\nA. Ventricular septal defect — VSD is common and not specific to diabetes.\nB. Duodenal atresia — Duodenal atresia is associated with Down syndrome.\nC. Anencephaly — Anencephaly is increased but sacral agenesis is more specific.\nD. Sacral agenesis — Correct. Caudal regression/sacral agenesis is strongly associated with pregestational diabetes.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 80
+  },
+  {
+    "id": "MD205-2NDSHIFT-081",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 25-year-old G1P0 with type 1 diabetes mellitus presents for prenatal counseling at 6 weeks gestation. Which maternal glycemic target is recommended for fasting blood glucose during pregnancy to minimize adverse perinatal outcomes?",
+    "questionImage": null,
+    "options": [
+      "Between 110 and 125 mg/dL",
+      "Below 140 mg/dL",
+      "Between 140 and 160 mg/dL",
+      "Below 95 mg/dL"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Below 95 mg/dL\n\nUsual fasting target in diabetes during pregnancy is <95 mg/dL.\n\nOption-by-option analysis:\nA. Between 110 and 125 mg/dL — 110 to 125 mg/dL is above the fasting target.\nB. Below 140 mg/dL — Below 140 mg/dL is the 1-hour postprandial target.\nC. Between 140 and 160 mg/dL — 140 to 160 mg/dL is above any fasting target.\nD. Below 95 mg/dL — Correct. Usual fasting target in diabetes during pregnancy is <95 mg/dL.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Application",
+    "itemNumber": 81
+  },
+  {
+    "id": "MD205-2NDSHIFT-082",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 32-year-old G2P1 with a mechanical aortic heart valve replacement receives therapeutic anticoagulation. Which anticoagulant regimen is strictly avoided during the first trimester between six and twelve weeks gestation due to the risk of embryopathy?",
+    "questionImage": null,
+    "options": [
+      "Subcutaneous low-molecular-weight heparin",
+      "Intravenous unfractionated heparin",
+      "Subcutaneous fondaparinux",
+      "Oral warfarin sodium"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Oral warfarin sodium\n\nWarfarin crosses placenta and causes embryopathy/fetal risks; management in mechanical valve pregnancy is complex and individualized.\n\nOption-by-option analysis:\nA. Subcutaneous low-molecular-weight heparin — Low-molecular-weight heparin is used with anti-Xa monitoring and avoids embryopathy.\nB. Intravenous unfractionated heparin — Unfractionated heparin does not cause embryopathy.\nC. Subcutaneous fondaparinux — Fondaparinux is reserved for heparin-induced thrombocytopenia and is not teratogenic.\nD. Oral warfarin sodium — Correct. Warfarin crosses placenta and causes embryopathy/fetal risks; management in mechanical valve pregnancy is complex and individualized.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 82
+  },
+  {
+    "id": "MD205-2NDSHIFT-083",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What laboratory threshold for serum total bile acids marks severe intrahepatic cholestasis of pregnancy that confers an increased risk of sudden intrauterine fetal demise?",
+    "questionImage": null,
+    "options": [
+      "100 µmol/L",
+      "10 µmol/L",
+      "20 µmol/L",
+      "40 µmol/L"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. 100 µmol/L\n\nBile acids ≥100 μmol/L are associated with substantially increased stillbirth risk in ICP.\n\nOption-by-option analysis:\nA. 100 µmol/L — Correct. Bile acids ≥100 μmol/L are associated with substantially increased stillbirth risk in ICP.\nB. 10 µmol/L — 10 µmol/L is the upper limit of normal.\nC. 20 µmol/L — 20 µmol/L is mildly elevated and not high-risk.\nD. 40 µmol/L — 40 µmol/L is moderate or severe by some definitions, but stillbirth risk rises sharply at 100.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 83
+  },
+  {
+    "id": "MD205-2NDSHIFT-084",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 34-year-old G3P2 at 32 weeks gestation presents with persistent vomiting, abdominal pain, jaundice, and polydipsia. Laboratory tests reveal blood glucose 48 mg/dL, AST 350 U/L, total bilirubin 6.2 mg/dL, platelet count 75,000/µL, fibrinogen 110 mg/dL, and elevated serum ammonia. What is the definitive life-saving management for Acute Fatty Liver of Pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Emergent liver transplantation while continuing pregnancy to term",
+      "High-dose systemic corticosteroid infusion and outpatient observation",
+      "Prompt maternal stabilization followed by expedited delivery",
+      "Broad-spectrum intravenous antibiotics and plasmapheresis alone"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Prompt maternal stabilization followed by expedited delivery\n\nAFLP is a maternal emergency: stabilize and expedite delivery; transplant is reserved for persistent severe hepatic failure.\n\nOption-by-option analysis:\nA. Emergent liver transplantation while continuing pregnancy to term — Transplant is reserved for hepatic failure that persists after delivery.\nB. High-dose systemic corticosteroid infusion and outpatient observation — Corticosteroids do not treat AFLP, and outpatient care is unsafe.\nC. Prompt maternal stabilization followed by expedited delivery — Correct. AFLP is a maternal emergency: stabilize and expedite delivery; transplant is reserved for persistent severe hepatic failure.\nD. Broad-spectrum intravenous antibiotics and plasmapheresis alone — Antibiotics and plasmapheresis alone do not remove the cause; delivery does.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 84
+  },
+  {
+    "id": "MD205-2NDSHIFT-085",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Why does the target dose of levothyroxine typically need to be increased by twenty-five to thirty percent in pregnant women with preexisting primary hypothyroidism?",
+    "questionImage": null,
+    "options": [
+      "Marked maternal renal excretion of free thyroxine",
+      "Destruction of maternal thyroid hormone by placental transfer",
+      "Increased estrogen-induced circulating thyroid-binding globulin",
+      "Acceleration of gastric degradation of synthetic levothyroxine"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Increased estrogen-induced circulating thyroid-binding globulin\n\nEstrogen increases thyroid-binding globulin, increasing total thyroid hormone requirement; levothyroxine dose often needs adjustment.\n\nOption-by-option analysis:\nA. Marked maternal renal excretion of free thyroxine — Renal excretion of free thyroxine does not explain the need.\nB. Destruction of maternal thyroid hormone by placental transfer — Placental transfer does not destroy maternal hormone.\nC. Increased estrogen-induced circulating thyroid-binding globulin — Correct. Estrogen increases thyroid-binding globulin, increasing total thyroid hormone requirement; levothyroxine dose often needs adjustment.\nD. Acceleration of gastric degradation of synthetic levothyroxine — Gastric degradation of levothyroxine does not change in pregnancy.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 85
+  },
+  {
+    "id": "MD205-2NDSHIFT-086",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 26-year-old G1P0 with asymptomatic bacteriuria identified on a clean-catch urine culture at 12 weeks gestation yields greater than 100,000 CFU/mL of Escherichia coli. Why is antimicrobial treatment mandatory even in the complete absence of maternal urinary symptoms?",
+    "questionImage": null,
+    "options": [
+      "Preventing fetal cardiac conduction defects",
+      "Preventing neonatal structural renal duplication",
+      "Minimizing progression to acute maternal pyelonephritis",
+      "Eradicating colonization to prevent early preeclampsia"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Minimizing progression to acute maternal pyelonephritis\n\nTreat asymptomatic bacteriuria in pregnancy to reduce progression to pyelonephritis and adverse pregnancy outcomes.\n\nOption-by-option analysis:\nA. Preventing fetal cardiac conduction defects — Bacteriuria is not linked to fetal conduction defects.\nB. Preventing neonatal structural renal duplication — It is not linked to renal duplication.\nC. Minimizing progression to acute maternal pyelonephritis — Correct. Treat asymptomatic bacteriuria in pregnancy to reduce progression to pyelonephritis and adverse pregnancy outcomes.\nD. Eradicating colonization to prevent early preeclampsia — Treatment is not given to prevent preeclampsia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 17",
+    "cognitiveLevel": "Application",
+    "itemNumber": 86
+  },
+  {
+    "id": "MD205-2NDSHIFT-087",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 27-year-old G2P1 at 30 weeks gestation presents with a 24-hour history of anorexia, low-grade fever, and right-sided abdominal pain. Physical examination reveals tenderness located high in the right flank above the iliac crest, with no tenderness at McBurney's point. Which anatomic alteration accounts for this atypical clinical presentation of acute appendicitis?",
+    "questionImage": null,
+    "options": [
+      "Downward traction of the round ligaments pulling the appendix into the obturator canal",
+      "Lateral migration of the gallbladder causing referred tenderness to the right lower quadrant",
+      "Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus",
+      "Congenital malrotation of the fetal intestines compressing the ascending colon"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus\n\nThe enlarging uterus displaces the appendix/cecum superiorly and laterally, changing pain localization.\n\nOption-by-option analysis:\nA. Downward traction of the round ligaments pulling the appendix into the obturator canal — The round ligament does not move the appendix into the obturator canal.\nB. Lateral migration of the gallbladder causing referred tenderness to the right lower quadrant — The gallbladder does not migrate in pregnancy.\nC. Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus — Correct. The enlarging uterus displaces the appendix/cecum superiorly and laterally, changing pain localization.\nD. Congenital malrotation of the fetal intestines compressing the ascending colon — Malrotation is not the cause of this shift.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 87
+  },
+  {
+    "id": "MD205-2NDSHIFT-088",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which imaging modality serves as the primary, safe, non-ionizing first-line diagnostic investigation for suspected acute appendicitis or acute cholecystitis in pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Technetium-99m labeled hepatobiliary iminodiacetic acid scanning",
+      "Abdominal and pelvic graded-compression ultrasonography",
+      "Contrast-enhanced abdominal and pelvic computed tomography",
+      "Plain supine and upright abdominal radiography"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Abdominal and pelvic graded-compression ultrasonography\n\nUltrasound is first-line imaging in pregnancy; MRI can follow nondiagnostic US; CT may be used if needed, balancing radiation.\n\nOption-by-option analysis:\nA. Technetium-99m labeled hepatobiliary iminodiacetic acid scanning — HIDA scanning involves radiation and is not first-line.\nB. Abdominal and pelvic graded-compression ultrasonography — Correct. Ultrasound is first-line imaging in pregnancy; MRI can follow nondiagnostic US; CT may be used if needed, balancing radiation.\nC. Contrast-enhanced abdominal and pelvic computed tomography — CT involves radiation and is reserved for when ultrasound and MRI are inconclusive.\nD. Plain supine and upright abdominal radiography — Plain films are low yield and expose the fetus to radiation.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 88
+  },
+  {
+    "id": "MD205-2NDSHIFT-089",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 23-year-old G1P0 at 16 weeks gestation presents with acute onset of severe, episodic, colicky right lower abdominal pain associated with nausea and vomiting. Bedside Doppler ultrasonography reveals a 7 cm cystic right adnexal mass with absent arterial and venous blood flow. What is the most appropriate management?",
+    "questionImage": null,
+    "options": [
+      "Conservative observation with intravenous analgesia and bed rest",
+      "Immediate surgical exploration via laparoscopy or laparotomy",
+      "Transvaginal needle aspiration of the cystic ovarian mass",
+      "Administration of intramuscular medroxyprogesterone acetate"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Immediate surgical exploration via laparoscopy or laparotomy\n\nSuspected ovarian torsion is a surgical emergency; urgent exploration/detorsion is indicated despite pregnancy.\n\nOption-by-option analysis:\nA. Conservative observation with intravenous analgesia and bed rest — Observation risks ovarian necrosis in a torsed adnexa.\nB. Immediate surgical exploration via laparoscopy or laparotomy — Correct. Suspected ovarian torsion is a surgical emergency; urgent exploration/detorsion is indicated despite pregnancy.\nC. Transvaginal needle aspiration of the cystic ovarian mass — Aspiration does not detorse the ovary.\nD. Administration of intramuscular medroxyprogesterone acetate — Medroxyprogesterone has no role.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Application",
+    "itemNumber": 89
+  },
+  {
+    "id": "MD205-2NDSHIFT-090",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 30-year-old G3P2 at 24 weeks gestation presents with severe right upper quadrant pain radiating to the right scapula after meals, accompanied by fever and leukocytosis. Ultrasonography confirms acute calculous cholecystitis with gallbladder wall thickening of 5 mm and pericholecystic fluid. Despite 48 hours of intravenous hydration and antibiotics, she develops intractable pain and peritoneal signs. What is the best management?",
+    "questionImage": null,
+    "options": [
+      "Elective open cholecystectomy deferred until six weeks postpartum",
+      "Daily therapeutic endoscopic retrograde biliary stenting without surgery",
+      "Oral dissolution therapy with chenodeoxycholic acid",
+      "Emergent laparoscopic cholecystectomy"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Emergent laparoscopic cholecystectomy\n\nPersistent/severe acute cholecystitis despite conservative care warrants laparoscopic cholecystectomy during pregnancy when indicated.\n\nOption-by-option analysis:\nA. Elective open cholecystectomy deferred until six weeks postpartum — Delay is inappropriate once conservative therapy has failed.\nB. Daily therapeutic endoscopic retrograde biliary stenting without surgery — ERCP stenting treats bile duct obstruction, not cholecystitis.\nC. Oral dissolution therapy with chenodeoxycholic acid — Chenodeoxycholic acid is ineffective acutely and not recommended in pregnancy.\nD. Emergent laparoscopic cholecystectomy — Correct. Persistent/severe acute cholecystitis despite conservative care warrants laparoscopic cholecystectomy during pregnancy when indicated.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 90
+  },
+  {
+    "id": "MD205-2NDSHIFT-091",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which underlying clinical entity is the leading cause of mechanical small bowel obstruction in pregnant women who have undergone previous pelvic surgery or cesarean delivery?",
+    "questionImage": null,
+    "options": [
+      "Intussusception",
+      "Intraabdominal adhesive bands",
+      "Cecal volvulus",
+      "Incarcerated femoral hernia"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Intraabdominal adhesive bands\n\nPostoperative adhesions are the leading cause of bowel obstruction after pelvic/abdominal surgery.\n\nOption-by-option analysis:\nA. Intussusception — Intussusception is a rare cause.\nB. Intraabdominal adhesive bands — Correct. Postoperative adhesions are the leading cause of bowel obstruction after pelvic/abdominal surgery.\nC. Cecal volvulus — Volvulus is less common than adhesions.\nD. Incarcerated femoral hernia — Femoral hernia is a rare cause.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 91
+  },
+  {
+    "id": "MD205-2NDSHIFT-092",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A pregnant trauma victim at 32 weeks gestation is brought to the emergency department following a motor vehicle collision. Maternal vital signs are stable, and abdominal examination reveals mild generalized tenderness without peritoneal signs. Fetal monitoring is initiated. What is the minimum duration of continuous electronic fetal monitoring required to exclude delayed traumatic placental abruption in a viable pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Thirty minutes",
+      "Four hours",
+      "Twenty-four hours",
+      "Forty-eight hours"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Four hours\n\nFour hours of monitoring is a common minimum after minor trauma; extend to 24 h for concerning findings/criteria.\n\nOption-by-option analysis:\nA. Thirty minutes — Thirty minutes is too short to detect abruption.\nB. Four hours — Correct. Four hours of monitoring is a common minimum after minor trauma; extend to 24 h for concerning findings/criteria.\nC. Twenty-four hours — 24 hours is for contractions, bleeding or other concerning findings.\nD. Forty-eight hours — 48 hours is not required.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 18",
+    "cognitiveLevel": "Application",
+    "itemNumber": 92
+  },
+  {
+    "id": "MD205-2NDSHIFT-093",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "What is the minimum fetal station threshold required before an obstetrician can safely attempt a low forceps or low vacuum-assisted vaginal delivery?",
+    "questionImage": null,
+    "options": [
+      "Station zero",
+      "Station plus two",
+      "Station minus one",
+      "Station plus one"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Station plus two\n\nLow operative vaginal delivery station is at least +2; outlet and low classifications differ.\n\nOption-by-option analysis:\nA. Station zero — Station zero is midpelvic, not low.\nB. Station plus two — Correct. Low operative vaginal delivery station is at least +2; outlet and low classifications differ.\nC. Station minus one — Station minus one is higher still and not suitable.\nD. Station plus one — Station +1 does not meet the low-operative criterion of +2.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 93
+  },
+  {
+    "id": "MD205-2NDSHIFT-094",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which condition represents an absolute contraindication to attempting a vacuum-assisted operative vaginal delivery?",
+    "questionImage": null,
+    "options": [
+      "Gestational age under thirty-four completed weeks",
+      "Vertex presentation at plus three station",
+      "Maternal exhaustion during active pushing",
+      "Fully dilated cervix in the second stage of labor"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Gestational age under thirty-four completed weeks\n\nVacuum is generally contraindicated before 34 weeks because of increased risk of fetal injury/hemorrhage.\n\nOption-by-option analysis:\nA. Gestational age under thirty-four completed weeks — Correct. Vacuum is generally contraindicated before 34 weeks because of increased risk of fetal injury/hemorrhage.\nB. Vertex presentation at plus three station — A vertex at +3 is favorable for vacuum.\nC. Maternal exhaustion during active pushing — Maternal exhaustion is an indication, not a contraindication.\nD. Fully dilated cervix in the second stage of labor — A fully dilated cervix is required.\n\nNote: Guidelines differ: vacuum is generally avoided before 34 weeks and contraindicated before 32 weeks in some references.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 94
+  },
+  {
+    "id": "MD205-2NDSHIFT-095",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 28-year-old primigravida delivers a 3,600 g infant via operative vacuum extraction. Two hours postpartum, the infant develops pallor, tachycardia, and a diffuse, fluctuant scalp swelling that crosses suture lines and expands into the neck and over the ear auricles. Which neonatal complication is described?",
+    "questionImage": null,
+    "options": [
+      "Caput succedaneum",
+      "Linear parietal skull fracture",
+      "Cephalohematoma",
+      "Subgaleal hemorrhage"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. Subgaleal hemorrhage\n\nThe diffuse fluctuant scalp collection crosses suture lines and extends broadly, including toward the neck/ears, after vacuum extraction. This pattern is subgaleal hemorrhage, a potentially life-threatening blood loss into the subaponeurotic space.\n\nOption-by-option analysis:\nA. Caput succedaneum — Superficial scalp edema, usually present at birth and often resolves; it can cross sutures but is not a rapidly expanding hemorrhagic collection with systemic compromise.\nB. Linear parietal skull fracture — A bony injury; it does not itself produce the described diffuse scalp collection crossing sutures.\nC. Cephalohematoma — Subperiosteal blood collection limited by sutures, so it does not cross suture lines.\nD. Subgaleal hemorrhage — Correct. The diffuse fluctuant scalp collection crosses suture lines and extends broadly, including toward the neck/ears, after vacuum extraction. This pattern is subgaleal hemorrhage, a potentially life-threatening blood loss into the subaponeurotic space.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 95
+  },
+  {
+    "id": "MD205-2NDSHIFT-096",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "During an assisted vaginal breech delivery of a frank breech fetus at term, the fetal legs and trunk have delivered to the level of the umbilicus. Which classic obstetric maneuver is used to promote head flexion and deliver the aftercoming head?",
+    "questionImage": null,
+    "options": [
+      "McRoberts maneuver",
+      "Mauriceau-Smellie-Veit maneuver",
+      "Zavanelli maneuver",
+      "Woods screw maneuver"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Mauriceau-Smellie-Veit maneuver\n\nMauriceau–Smellie–Veit maneuver supports/flexes the aftercoming head in breech delivery.\n\nOption-by-option analysis:\nA. McRoberts maneuver — McRoberts is for shoulder dystocia.\nB. Mauriceau-Smellie-Veit maneuver — Correct. Mauriceau–Smellie–Veit maneuver supports/flexes the aftercoming head in breech delivery.\nC. Zavanelli maneuver — Zavanelli replaces the head into the pelvis for shoulder dystocia.\nD. Woods screw maneuver — The Woods screw rotates the shoulders in shoulder dystocia.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Application",
+    "itemNumber": 96
+  },
+  {
+    "id": "MD205-2NDSHIFT-097",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Inspection of the perineum following an uncomplicated spontaneous vaginal delivery reveals a laceration involving the vaginal epithelium, perineal body, and extending through the complete thickness of both the external and internal anal sphincter complexes. The rectal mucosa remains intact. What is the formal anatomic classification of this perineal injury?",
+    "questionImage": null,
+    "options": [
+      "Third-degree perineal laceration",
+      "Fourth-degree perineal laceration",
+      "First-degree perineal laceration",
+      "Second-degree perineal laceration"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Correct answer: A. Third-degree perineal laceration\n\nComplete external and internal sphincter disruption with intact rectal mucosa is third-degree (3c); fourth degree includes mucosa.\n\nOption-by-option analysis:\nA. Third-degree perineal laceration — Correct. Complete external and internal sphincter disruption with intact rectal mucosa is third-degree (3c); fourth degree includes mucosa.\nB. Fourth-degree perineal laceration — Fourth degree includes the rectal mucosa.\nC. First-degree perineal laceration — First degree involves skin or mucosa only.\nD. Second-degree perineal laceration — Second degree involves the perineal muscles and spares the sphincter.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Analysis",
+    "itemNumber": 97
+  },
+  {
+    "id": "MD205-2NDSHIFT-098",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Following the surgical repair of an obstetric third-degree perineal laceration, which prophylactic intervention is recommended to prevent postpartum wound breakdown and anal incontinence?",
+    "questionImage": null,
+    "options": [
+      "Routine placement of a tight transvaginal gauze pack for 48 hours",
+      "Administration of constipating agents to delay bowel movements",
+      "Daily transrectal antiseptic irrigation with povidone-iodine",
+      "A single prophylactic dose of a broad-spectrum antibiotic"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Correct answer: D. A single prophylactic dose of a broad-spectrum antibiotic\n\nA single prophylactic antibiotic dose is recommended after OASIS repair; bowel regimen is also commonly used, but option D is best here.\n\nOption-by-option analysis:\nA. Routine placement of a tight transvaginal gauze pack for 48 hours — Tight packing is not used and does not prevent breakdown.\nB. Administration of constipating agents to delay bowel movements — Stool softeners are used; constipating agents are not.\nC. Daily transrectal antiseptic irrigation with povidone-iodine — Antiseptic rectal irrigation has no role.\nD. A single prophylactic dose of a broad-spectrum antibiotic — Correct. A single prophylactic antibiotic dose is recommended after OASIS repair; bowel regimen is also commonly used, but option D is best here.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Recall",
+    "itemNumber": 98
+  },
+  {
+    "id": "MD205-2NDSHIFT-099",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "Which type of uterine incision carries the highest risk of catastrophic complete uterine rupture during a subsequent pregnancy or trial of labor after cesarean?",
+    "questionImage": null,
+    "options": [
+      "Low vertical uterine incision",
+      "Low transverse uterine incision",
+      "Classical vertical uterine incision",
+      "Inverted T-shaped incision"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Correct answer: C. Classical vertical uterine incision\n\nClassical uterine incision is associated with high rupture risk in later pregnancy/TOLAC; T extensions also increase risk.\n\nOption-by-option analysis:\nA. Low vertical uterine incision — Low vertical incisions carry a rupture risk of roughly 1 to 7%.\nB. Low transverse uterine incision — Low transverse incisions carry the lowest risk, below 1%.\nC. Classical vertical uterine incision — Correct. Classical uterine incision is associated with high rupture risk in later pregnancy/TOLAC; T extensions also increase risk.\nD. Inverted T-shaped incision — An inverted T carries a high risk similar to classical, see the note.\n\nNote: An inverted-T incision or T extension also carries a high rupture risk; classical is keyed as highest.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Comprehension",
+    "itemNumber": 99
+  },
+  {
+    "id": "MD205-2NDSHIFT-100",
+    "subject": "Obstetrics and Gynecology",
+    "topic": "2nd Shifting Practice",
+    "question": "A 32-year-old G2P1 at 39 weeks gestation with one prior low transverse cesarean delivery is in active labor attempting a Trial of Labor After Cesarean (TOLAC). Suddenly, the patient complains of a sharp, tearing lower abdominal pain that persists between contractions. The continuous fetal heart tracing abruptly shows prolonged fetal bradycardia of 60 bpm. Examination reveals immediate loss of fetal station from plus one back to minus three, cessation of uterine contractions, and maternal hypovolemia. What is the definitive diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Normal transition to the second stage of labor",
+      "Spontaneous symptomatic complete uterine rupture",
+      "High spinal block from epidural migration",
+      "Acute placental abruption with revealed hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Correct answer: B. Spontaneous symptomatic complete uterine rupture\n\nDuring TOLAC, tearing pain with persistent fetal bradycardia, loss of fetal station, cessation of contractions, and maternal hypovolemia strongly indicate complete uterine rupture.\n\nOption-by-option analysis:\nA. Normal transition to the second stage of labor — Does not explain sudden severe pain, prolonged bradycardia, loss of station, cessation of contractions, or shock.\nB. Spontaneous symptomatic complete uterine rupture — Correct. During TOLAC, tearing pain with persistent fetal bradycardia, loss of fetal station, cessation of contractions, and maternal hypovolemia strongly indicate complete uterine rupture.\nC. High spinal block from epidural migration — Can cause hypotension and respiratory compromise, but not loss of fetal station or cessation of uterine contractions with tearing abdominal pain.\nD. Acute placental abruption with revealed hemorrhage — Can cause pain/bleeding and fetal compromise, but the combination of loss of station, cessation of contractions, and TOLAC is strongly suggestive of rupture.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 27–31",
+    "tags": [
+      "2nd Shifting Practice"
+    ],
+    "module": "Module 19",
+    "cognitiveLevel": "Synthesis/Evaluation",
+    "itemNumber": 100
   }
 ]
