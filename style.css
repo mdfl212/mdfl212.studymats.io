@@ -14154,3 +14154,11 @@ body[data-course="quiz"] .opt .controller-answer-indicator {
   margin-left: auto;
   align-self: center;
 }
+
+
+/* Microbiology: preserve the authored rationale section breaks and paragraph spacing. */
+body[data-course="microbiology"] .rationale {
+  white-space: pre-line;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
