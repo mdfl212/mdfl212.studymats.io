@@ -2113,7 +2113,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Answer and whyKey: C (Iron deficiency anemia)\nFerritin 12 ng/mL and TIBC 450 mean iron stores are empty and the body is hungry for iron. Without iron, ferrochelatase cannot make heme, so the cytoplasm of each erythroid precursor never reaches its target hemoglobin concentration. The cells divide extra times and leave small and pale (MCV 68), and RDW rises. In ACD ferritin is high, in thalassemia iron indices are normal, and in sideroblastic anemia iron is plentiful but trapped.\n\nWhy not?A. Excess free alpha tetramers is beta-thalassemia, where ferritin and TIBC are normal.\nB. Hepcidin excess from inflammation gives high ferritin and low TIBC, not this iron profile.\nC. Correct.\nD. ALAS2 deficiency is sideroblastic anemia, with iron-loaded mitochondria and high ferritin.",
+      "text": "Ferritin 12 ng/mL and TIBC 450 mean iron stores are empty and the body is hungry for iron. Without iron, ferrochelatase cannot make heme, so the cytoplasm of each erythroid precursor never reaches its target hemoglobin concentration. The cells divide extra times and leave small and pale (MCV 68), and RDW rises. In ACD ferritin is high, in thalassemia iron indices are normal, and in sideroblastic anemia iron is plentiful but trapped. Other options: A) Excess free alpha tetramers is beta-thalassemia, where ferritin and TIBC are normal. B) Hepcidin excess from inflammation gives high ferritin and low TIBC, not this iron profile. D) ALAS2 deficiency is sideroblastic anemia, with iron-loaded mitochondria and high ferritin.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2135,7 +2135,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Anemia of chronic disease)\nIL-6 from the inflamed synovium switches on hepatocyte hepcidin through STAT3. Hepcidin docks on ferroportin, the only cellular iron exporter, and sends it for lysosomal destruction. Macrophages and enterocytes then keep their iron, so serum iron falls while ferritin climbs. Transferrin drops as a negative acute-phase protein, which explains the low TIBC that separates this from iron deficiency.\n\nWhy not?A. Erythropoietin comes from the kidney and is relatively low in chronic disease, but it does not degrade ferroportin.\nB. Correct.\nC. Transferrin carries iron and falls in inflammation; it does not degrade ferroportin.\nD. Haptoglobin scavenges free hemoglobin and is not an iron regulator.",
+      "text": "IL-6 from the inflamed synovium switches on hepatocyte hepcidin through STAT3. Hepcidin docks on ferroportin, the only cellular iron exporter, and sends it for lysosomal destruction. Macrophages and enterocytes then keep their iron, so serum iron falls while ferritin climbs. Transferrin drops as a negative acute-phase protein, which explains the low TIBC that separates this from iron deficiency. Other options: A) Erythropoietin comes from the kidney and is relatively low in chronic disease, but it does not degrade ferroportin. C) Transferrin carries iron and falls in inflammation; it does not degrade ferroportin. D) Haptoglobin scavenges free hemoglobin and is not an iron regulator.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2157,7 +2157,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Beta-thalassemia minor)\nA Mentzer index below 13 (MCV 62 / RBC 6.2 = 10) with a raised HbA2 of 4.8% points to beta-thalassemia trait. One beta gene carries a promoter or splice mutation (beta+), so beta output is reduced but not absent. With less beta chain, more delta chains pair with alpha, which raises HbA2 above 3.5%. The red count is high because the marrow compensates with many small cells. Management is reassurance and genetic counseling, with no iron unless proven deficient.\n\nWhy not?A. Alpha-thalassemia trait with two genes deleted looks similar but has normal HbA2.\nB. Correct.\nC. Glutamic acid to valine at beta-6 is HbS, giving sickling and not an asymptomatic microcytosis.\nD. G6PD deficiency causes hemolysis with oxidant exposure, with a normal MCV.",
+      "text": "A Mentzer index below 13 (MCV 62 / RBC 6.2 = 10) with a raised HbA2 of 4.8% points to beta-thalassemia trait. One beta gene carries a promoter or splice mutation (beta+), so beta output is reduced but not absent. With less beta chain, more delta chains pair with alpha, which raises HbA2 above 3.5%. The red count is high because the marrow compensates with many small cells. Management is reassurance and genetic counseling, with no iron unless proven deficient. Other options: A) Alpha-thalassemia trait with two genes deleted looks similar but has normal HbA2. C) Glutamic acid to valine at beta-6 is HbS, giving sickling and not an asymptomatic microcytosis. D) G6PD deficiency causes hemolysis with oxidant exposure, with a normal MCV.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2179,7 +2179,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Vitamin B12 deficiency)\nMacrocytosis with hypersegmented neutrophils shows impaired DNA synthesis. The deciding clue is the raised methylmalonic acid: B12 is needed by methylmalonyl-CoA mutase, so MMA builds up, along with homocysteine because methionine synthase also needs B12. Folate deficiency lifts homocysteine alone. Paresthesias reflect demyelination of the dorsal columns, which is B12-specific. Alcoholics are often folate deficient, so MMA is the test that rules it in or out.\n\nWhy not?A. Folate deficiency leaves MMA normal and does not cause neuropathy.\nB. Correct.\nC. Pyridoxine deficiency is sideroblastic and microcytic.\nD. Iron deficiency is microcytic, with a low MMA.",
+      "text": "Macrocytosis with hypersegmented neutrophils shows impaired DNA synthesis. The deciding clue is the raised methylmalonic acid: B12 is needed by methylmalonyl-CoA mutase, so MMA builds up, along with homocysteine because methionine synthase also needs B12. Folate deficiency lifts homocysteine alone. Paresthesias reflect demyelination of the dorsal columns, which is B12-specific. Alcoholics are often folate deficient, so MMA is the test that rules it in or out. Other options: A) Folate deficiency leaves MMA normal and does not cause neuropathy. C) Pyridoxine deficiency is sideroblastic and microcytic. D) Iron deficiency is microcytic, with a low MMA.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2201,7 +2201,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (G6PD deficiency)\nSulfonamides such as TMP-SMX are oxidant drugs. G6PD normally generates NADPH to keep glutathione reduced, and without it hydrogen peroxide denatures hemoglobin into Heinz bodies, which splenic macrophages bite out to create bite cells. Hemolysis occurs on day 2 to 4 with dark urine, jaundice and back pain. The X-linked A- variant is common in people of African descent. Measure G6PD weeks after the episode, because young red cells carry more enzyme.\n\nWhy not?A. Pyruvate kinase deficiency causes ongoing hemolysis with burr cells and no oxidant trigger.\nB. Correct.\nC. UDP-glucuronosyltransferase deficiency causes unconjugated jaundice without anemia.\nD. Glutathione reductase deficiency is very rare and not the usual cause.",
+      "text": "Sulfonamides such as TMP-SMX are oxidant drugs. G6PD normally generates NADPH to keep glutathione reduced, and without it hydrogen peroxide denatures hemoglobin into Heinz bodies, which splenic macrophages bite out to create bite cells. Hemolysis occurs on day 2 to 4 with dark urine, jaundice and back pain. The X-linked A- variant is common in people of African descent. Measure G6PD weeks after the episode, because young red cells carry more enzyme. Other options: A) Pyruvate kinase deficiency causes ongoing hemolysis with burr cells and no oxidant trigger. C) UDP-glucuronosyltransferase deficiency causes unconjugated jaundice without anemia. D) Glutathione reductase deficiency is very rare and not the usual cause.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2223,7 +2223,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Hereditary spherocytosis)\nAnkyrin and spectrin defects (autosomal dominant) weaken the links between the lipid bilayer and the cytoskeleton, so membrane pinches off and the cell loses surface area but not volume. The result is a dense microspherocyte without central pallor, with MCHC above 36, which the spleen traps and destroys. Jaundice, splenomegaly and pigment gallstones follow. Osmotic fragility or EMA binding confirm, and splenectomy reduces hemolysis.\n\nWhy not?A. Correct.\nB. A beta-globin point mutation is the cause of sickle cell disease or beta-thalassemia, with different smears.\nC. GPI-anchor deficiency is PNH, with hemoglobinuria and thrombosis.\nD. Pyruvate kinase deficiency causes echinocytes, not spherocytes.",
+      "text": "Ankyrin and spectrin defects (autosomal dominant) weaken the links between the lipid bilayer and the cytoskeleton, so membrane pinches off and the cell loses surface area but not volume. The result is a dense microspherocyte without central pallor, with MCHC above 36, which the spleen traps and destroys. Jaundice, splenomegaly and pigment gallstones follow. Osmotic fragility or EMA binding confirm, and splenectomy reduces hemolysis. Other options: B) A beta-globin point mutation is the cause of sickle cell disease or beta-thalassemia, with different smears. C) GPI-anchor deficiency is PNH, with hemoglobinuria and thrombosis. D) Pyruvate kinase deficiency causes echinocytes, not spherocytes.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2245,7 +2245,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (PNH)\nA somatic PIGA mutation arises in one stem cell clone. PIGA builds the GPI anchor, so the clone's cells lack CD55 and CD59, which normally limit complement on the cell surface. Complement then lyses the red cells (dark morning urine) and promotes thrombosis at odd sites such as hepatic veins (Budd-Chiari), while the marrow is also underactive (pancytopenia). Flow cytometry is diagnostic, and C5 inhibition (eculizumab) is treatment.\n\nWhy not?A. Correct.\nB. JAK2 is mutated in polycythemia vera, ET and myelofibrosis.\nC. BCR-ABL1 is the CML fusion.\nD. FLT3 is an AML mutation.",
+      "text": "A somatic PIGA mutation arises in one stem cell clone. PIGA builds the GPI anchor, so the clone's cells lack CD55 and CD59, which normally limit complement on the cell surface. Complement then lyses the red cells (dark morning urine) and promotes thrombosis at odd sites such as hepatic veins (Budd-Chiari), while the marrow is also underactive (pancytopenia). Flow cytometry is diagnostic, and C5 inhibition (eculizumab) is treatment. Other options: B) JAK2 is mutated in polycythemia vera, ET and myelofibrosis. C) BCR-ABL1 is the CML fusion. D) FLT3 is an AML mutation.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2267,7 +2267,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Warm autoimmune hemolytic anemia)\nSLE commonly produces IgG autoantibodies against red cell antigens that react at body temperature. The positive direct Coombs for IgG, spherocytes, high reticulocytes, raised indirect bilirubin and low haptoglobin all indicate immune hemolysis. Splenic macrophages nibble the antibody-coated membrane, leaving spherocytes. Other causes include CLL, lymphoma, methyldopa and penicillins. Steroids are first-line, followed by rituximab, and splenectomy if refractory.\n\nWhy not?A. Cold agglutinin disease has IgM and C3 on the DAT, with cold-induced symptoms.\nB. Correct.\nC. PNH has a negative DAT and loss of CD55/CD59.\nD. Microangiopathic hemolysis shows schistocytes and a negative DAT.",
+      "text": "SLE commonly produces IgG autoantibodies against red cell antigens that react at body temperature. The positive direct Coombs for IgG, spherocytes, high reticulocytes, raised indirect bilirubin and low haptoglobin all indicate immune hemolysis. Splenic macrophages nibble the antibody-coated membrane, leaving spherocytes. Other causes include CLL, lymphoma, methyldopa and penicillins. Steroids are first-line, followed by rituximab, and splenectomy if refractory. Other options: A) Cold agglutinin disease has IgM and C3 on the DAT, with cold-induced symptoms. C) PNH has a negative DAT and loss of CD55/CD59. D) Microangiopathic hemolysis shows schistocytes and a negative DAT.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2289,7 +2289,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Cold agglutinin disease)\nMycoplasma induces IgM antibodies against the I antigen. IgM binds red cells in the cold extremities (acrocyanosis of the ears and fingers), fixes complement and agglutinates. When blood rewarms, IgM leaves but C3d stays on the cell, which is why the DAT is positive for C3d only. Because IgM is a pentamer, it is a very efficient agglutinin. EBV produces anti-i. Keep patients warm; steroids and splenectomy are poor.\n\nWhy not?A. IgG is the antibody in warm hemolysis, and gives a DAT positive for IgG.\nB. Correct.\nC. IgA is not the agglutinin in this disease.\nD. IgE mediates allergy.",
+      "text": "Mycoplasma induces IgM antibodies against the I antigen. IgM binds red cells in the cold extremities (acrocyanosis of the ears and fingers), fixes complement and agglutinates. When blood rewarms, IgM leaves but C3d stays on the cell, which is why the DAT is positive for C3d only. Because IgM is a pentamer, it is a very efficient agglutinin. EBV produces anti-i. Keep patients warm; steroids and splenectomy are poor. Other options: A) IgG is the antibody in warm hemolysis, and gives a DAT positive for IgG. C) IgA is not the agglutinin in this disease. D) IgE mediates allergy.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2311,7 +2311,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Aplastic anemia)\nPancytopenia with a marrow that is more than 90% fat and has no blasts or fibrosis defines aplastic anemia. Cytotoxic T cells, through interferon-gamma, destroy hematopoietic stem cells after an immune trigger, drug (chloramphenicol), virus or radiation, or because of inherited telomere or Fanconi defects. There is no splenomegaly and reticulocytes are low. Young patients with a matched sibling do best with transplant; others get antithymocyte globulin, cyclosporine and eltrombopag.\n\nWhy not?A. AML has marrow packed with myeloblasts.\nB. Correct.\nC. MDS has a hypercellular, dysplastic marrow.\nD. Primary myelofibrosis has marrow fibrosis, teardrop cells and a large spleen.",
+      "text": "Pancytopenia with a marrow that is more than 90% fat and has no blasts or fibrosis defines aplastic anemia. Cytotoxic T cells, through interferon-gamma, destroy hematopoietic stem cells after an immune trigger, drug (chloramphenicol), virus or radiation, or because of inherited telomere or Fanconi defects. There is no splenomegaly and reticulocytes are low. Young patients with a matched sibling do best with transplant; others get antithymocyte globulin, cyclosporine and eltrombopag. Other options: A) AML has marrow packed with myeloblasts. C) MDS has a hypercellular, dysplastic marrow. D) Primary myelofibrosis has marrow fibrosis, teardrop cells and a large spleen.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2333,7 +2333,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Immune thrombocytopenia)\nA viral illness preceding isolated thrombocytopenia with normal hemoglobin and white count is typical ITP. Anti-GPIIb/IIIa IgG coats platelets, which splenic macrophages clear, and the marrow answers with more megakaryocytes. Coagulation tests are normal, since the problem is platelets only. Treat with steroids or IVIG when bleeding or counts are under 30, with TPO agonists or splenectomy for refractory cases.\n\nWhy not?A. TTP shows schistocytes and ADAMTS13 deficiency.\nB. Correct.\nC. DIC has prolonged PT and aPTT.\nD. von Willebrand disease has a normal platelet count.",
+      "text": "A viral illness preceding isolated thrombocytopenia with normal hemoglobin and white count is typical ITP. Anti-GPIIb/IIIa IgG coats platelets, which splenic macrophages clear, and the marrow answers with more megakaryocytes. Coagulation tests are normal, since the problem is platelets only. Treat with steroids or IVIG when bleeding or counts are under 30, with TPO agonists or splenectomy for refractory cases. Other options: A) TTP shows schistocytes and ADAMTS13 deficiency. C) DIC has prolonged PT and aPTT. D) von Willebrand disease has a normal platelet count.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2355,7 +2355,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (TTP)\nADAMTS13 below 10% means ultra-large vWF multimers cannot be cut, so they grab platelets in small vessels and form microthrombi. Red cells shear through the fibrin strands to become schistocytes. This gives the pentad of microangiopathic hemolysis, thrombocytopenia, fever, neurologic and renal signs, with normal PT and aPTT. Emergency plasma exchange is life-saving, and platelets should not be given.\n\nWhy not?A. Splenic destruction of antibody-coated platelets is ITP.\nB. Correct.\nC. Thrombin activation with factor consumption is DIC.\nD. Factor VIII deficiency is hemophilia A.",
+      "text": "ADAMTS13 below 10% means ultra-large vWF multimers cannot be cut, so they grab platelets in small vessels and form microthrombi. Red cells shear through the fibrin strands to become schistocytes. This gives the pentad of microangiopathic hemolysis, thrombocytopenia, fever, neurologic and renal signs, with normal PT and aPTT. Emergency plasma exchange is life-saving, and platelets should not be given. Other options: A) Splenic destruction of antibody-coated platelets is ITP. C) Thrombin activation with factor consumption is DIC. D) Factor VIII deficiency is hemophilia",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2377,7 +2377,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (von Willebrand disease)\nMucosal bleeding (menorrhagia, dental extraction) with a prolonged bleeding time points to a platelet adhesion defect. vWF links platelet GPIb to the vessel wall and stabilizes factor VIII, so its loss gives an impaired ristocetin cofactor result and a mildly prolonged aPTT. Platelet count and PT are normal. It is the commonest inherited bleeding disorder; DDAVP releases stored vWF in type 1.\n\nWhy not?A. Hemophilia A has a normal bleeding time and normal ristocetin test, and mainly affects males.\nB. Correct.\nC. Factor XI deficiency lengthens the aPTT only, with a normal bleeding time.\nD. Glanzmann thrombasthenia has normal ristocetin response but absent aggregation to ADP.",
+      "text": "Mucosal bleeding (menorrhagia, dental extraction) with a prolonged bleeding time points to a platelet adhesion defect. vWF links platelet GPIb to the vessel wall and stabilizes factor VIII, so its loss gives an impaired ristocetin cofactor result and a mildly prolonged aPTT. Platelet count and PT are normal. It is the commonest inherited bleeding disorder; DDAVP releases stored vWF in type 1. Other options: A) Hemophilia A has a normal bleeding time and normal ristocetin test, and mainly affects males. C) Factor XI deficiency lengthens the aPTT only, with a normal bleeding time. D) Glanzmann thrombasthenia has normal ristocetin response but absent aggregation to ADP.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2399,7 +2399,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Hemophilia A)\nA boy with hemarthrosis after minor trauma, prolonged aPTT that corrects with 1:1 mixing (a factor is missing, not inhibited), normal PT and factor VIII at 2% is hemophilia A. It is X-linked recessive. Factor VIII cofactors factor IXa, so intrinsic tenase fails and the aPTT is long. Treat with factor VIII concentrate or emicizumab, and with DDAVP in mild cases.\n\nWhy not?A. Correct.\nB. Hemophilia B has the same picture, but factor VIII would be normal and factor IX low.\nC. von Willebrand disease type 3 also lowers factor VIII, but the bleeding time is prolonged and ristocetin is impaired.\nD. Factor VII deficiency prolongs the PT.",
+      "text": "A boy with hemarthrosis after minor trauma, prolonged aPTT that corrects with 1:1 mixing (a factor is missing, not inhibited), normal PT and factor VIII at 2% is hemophilia A. It is X-linked recessive. Factor VIII cofactors factor IXa, so intrinsic tenase fails and the aPTT is long. Treat with factor VIII concentrate or emicizumab, and with DDAVP in mild cases. Other options: B) Hemophilia B has the same picture, but factor VIII would be normal and factor IX low. C) von Willebrand disease type 3 also lowers factor VIII, but the bleeding time is prolonged and ristocetin is impaired. D) Factor VII deficiency prolongs the PT.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2421,7 +2421,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (DIC)\nSepsis releases tissue factor and cytokines that trigger widespread thrombin generation. Fibrin forms in small vessels (schistocytes as red cells shear), and platelets and clotting factors are consumed, so the PT and aPTT lengthen and fibrinogen falls. Plasmin then digests fibrin, which gives the very high D-dimer. The patient both clots and bleeds. Treat the sepsis and replace products only if bleeding.\n\nWhy not?A. ADAMTS13 inhibition is TTP, with normal PT and aPTT.\nB. Correct.\nC. Isolated antibody clearance of platelets is ITP.\nD. Vitamin K-dependent factor failure prolongs PT but does not lower fibrinogen or cause a very high D-dimer with schistocytes.",
+      "text": "Sepsis releases tissue factor and cytokines that trigger widespread thrombin generation. Fibrin forms in small vessels (schistocytes as red cells shear), and platelets and clotting factors are consumed, so the PT and aPTT lengthen and fibrinogen falls. Plasmin then digests fibrin, which gives the very high D-dimer. The patient both clots and bleeds. Treat the sepsis and replace products only if bleeding. Other options: A) ADAMTS13 inhibition is TTP, with normal PT and aPTT. C) Isolated antibody clearance of platelets is ITP. D) Vitamin K-dependent factor failure prolongs PT but does not lower fibrinogen or cause a very high D-dimer with schistocytes.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2443,7 +2443,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Acute promyelocytic leukemia)\nFaggot cells (many Auer rods) with t(15;17) define APL. PML-RARA blocks the retinoic acid receptor from driving differentiation. ATRA at pharmacologic doses releases the block, and arsenic trioxide degrades the fusion protein, so blasts mature into neutrophils. APL carries early DIC risk, so treatment begins before the genetics return, and differentiation syndrome is a known complication. The option 'Imantinib' is a misspelling of imatinib.\n\nWhy not?A. Imatinib targets BCR-ABL1 in CML.\nB. Correct.\nC. Rituximab targets CD20 on B cells.\nD. Bortezomib is a proteasome inhibitor used in myeloma.",
+      "text": "Faggot cells (many Auer rods) with t(15;17) define APL. PML-RARA blocks the retinoic acid receptor from driving differentiation. ATRA at pharmacologic doses releases the block, and arsenic trioxide degrades the fusion protein, so blasts mature into neutrophils. APL carries early DIC risk, so treatment begins before the genetics return, and differentiation syndrome is a known complication. The option 'Imantinib' is a misspelling of imatinib. Other options: A) Imatinib targets BCR-ABL1 in CML. C) Rituximab targets CD20 on B cells. D) Bortezomib is a proteasome inhibitor used in myeloma.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2465,7 +2465,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Acute lymphoblastic leukemia)\nLymphoblasts that stain for TdT (a DNA polymerase expressed in immature lymphocytes) and CD10 identify precursor B-cell ALL, the commonest childhood cancer. Marrow replacement causes anemia and low platelets, while bone pain, lymphadenopathy and hepatosplenomegaly reflect infiltration. Favorable features include age 2 to 10 and t(12;21) ETV6-RUNX1; Philadelphia positive disease is adverse. CNS prophylaxis is part of treatment.\n\nWhy not?A. Correct.\nB. AML blasts are MPO positive and TdT negative.\nC. CLL is an older adult disease with mature lymphocytes.\nD. Burkitt lymphoma shows mature B-cell markers and a starry-sky pattern, not TdT.",
+      "text": "Lymphoblasts that stain for TdT (a DNA polymerase expressed in immature lymphocytes) and CD10 identify precursor B-cell ALL, the commonest childhood cancer. Marrow replacement causes anemia and low platelets, while bone pain, lymphadenopathy and hepatosplenomegaly reflect infiltration. Favorable features include age 2 to 10 and t(12;21) ETV6-RUNX1; Philadelphia positive disease is adverse. CNS prophylaxis is part of treatment. Other options: B) AML blasts are MPO positive and TdT negative. C) CLL is an older adult disease with mature lymphocytes. D) Burkitt lymphoma shows mature B-cell markers and a starry-sky pattern, not TdT.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2487,7 +2487,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (CML)\nA full spectrum of granulocyte precursors with massive splenomegaly and very low LAP is chronic myeloid leukemia. t(9;22) fuses BCR to ABL1, creating a constitutively active tyrosine kinase that drives unchecked myeloid proliferation. Leukemoid reactions have high LAP and no fusion. Imatinib and newer TKIs control disease, and untreated cases progress to blast crisis.\n\nWhy not?A. PML-RARA is APL.\nB. Correct.\nC. ETV6-RUNX1 is in childhood B-ALL.\nD. MYC-IGH is in Burkitt lymphoma.",
+      "text": "A full spectrum of granulocyte precursors with massive splenomegaly and very low LAP is chronic myeloid leukemia. t(9;22) fuses BCR to ABL1, creating a constitutively active tyrosine kinase that drives unchecked myeloid proliferation. Leukemoid reactions have high LAP and no fusion. Imatinib and newer TKIs control disease, and untreated cases progress to blast crisis. Other options: A) PML-RARA is APL. C) ETV6-RUNX1 is in childhood B-ALL. D) MYC-IGH is in Burkitt lymphoma.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2509,7 +2509,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (CLL)\nOver 5,000 mature small B lymphocytes with smudge cells in an asymptomatic older adult, coexpressing CD5 (a T-cell marker on these B cells), CD19 and CD23, is CLL. Smudge cells are fragile lymphocytes broken on the smear. The disease is often found incidentally, and complications include hypogammaglobulinemia and autoimmune hemolysis. Mantle cell lymphoma is also CD5 positive but CD23 negative and has cyclin D1.\n\nWhy not?A. CML shows maturing granulocytes.\nB. Correct.\nC. Mantle cell lymphoma is CD5+ but CD23 negative, with t(11;14).\nD. Hairy cell leukemia is CD5 negative, with cytoplasmic projections and TRAP positivity.",
+      "text": "Over 5,000 mature small B lymphocytes with smudge cells in an asymptomatic older adult, coexpressing CD5 (a T-cell marker on these B cells), CD19 and CD23, is CLL. Smudge cells are fragile lymphocytes broken on the smear. The disease is often found incidentally, and complications include hypogammaglobulinemia and autoimmune hemolysis. Mantle cell lymphoma is also CD5 positive but CD23 negative and has cyclin D1. Other options: A) CML shows maturing granulocytes. C) Mantle cell lymphoma is CD5+ but CD23 negative, with t(11;14). D) Hairy cell leukemia is CD5 negative, with cytoplasmic projections and TRAP positivity.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2531,7 +2531,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Polycythemia vera)\nItching after a hot shower (aquagenic pruritus), plethora, high hemoglobin and hematocrit, mild leukocytosis and thrombocytosis with a suppressed erythropoietin show a panmyelosis driven by JAK2 V617F. This mutation keeps the receptor signaling without ligand, so red cell production is EPO independent. Secondary causes have high EPO. Treat with phlebotomy to Hct below 45%, aspirin and hydroxyurea if high risk.\n\nWhy not?A. Correct. About 95% of PV cases carry it.\nB. CALR is mutated in ET and myelofibrosis.\nC. MPL W515L is found in ET and myelofibrosis.\nD. KIT D816V is in systemic mastocytosis.",
+      "text": "Itching after a hot shower (aquagenic pruritus), plethora, high hemoglobin and hematocrit, mild leukocytosis and thrombocytosis with a suppressed erythropoietin show a panmyelosis driven by JAK2 V617F. This mutation keeps the receptor signaling without ligand, so red cell production is EPO independent. Secondary causes have high EPO. Treat with phlebotomy to Hct below 45%, aspirin and hydroxyurea if high risk. Other options: B) CALR is mutated in ET and myelofibrosis. C) MPL W515L is found in ET and myelofibrosis. D) KIT D816V is in systemic mastocytosis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2553,7 +2553,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Hodgkin lymphoma)\nPainless cervical nodes with Pel-Ebstein fever and Reed-Sternberg cells in a mixed background are classical Hodgkin lymphoma. Reed-Sternberg cells derive from germinal center B cells but have lost most B-cell markers, so they stain CD15 and CD30 positive while CD45 and CD20 are usually negative. Most of the lymph node is reactive cells, and EBV is often present. Treat with ABVD with or without radiation.\n\nWhy not?A. CD3 and CD4 mark helper T cells.\nB. Correct.\nC. CD19 and CD20 mark normal and most non-Hodgkin B cells, with RS cells usually negative.\nD. CD45 and TdT are in lymphoblasts.",
+      "text": "Painless cervical nodes with Pel-Ebstein fever and Reed-Sternberg cells in a mixed background are classical Hodgkin lymphoma. Reed-Sternberg cells derive from germinal center B cells but have lost most B-cell markers, so they stain CD15 and CD30 positive while CD45 and CD20 are usually negative. Most of the lymph node is reactive cells, and EBV is often present. Treat with ABVD with or without radiation. Other options: A) CD3 and CD4 mark helper T cells. C) CD19 and CD20 mark normal and most non-Hodgkin B cells, with RS cells usually negative. D) CD45 and TdT are in lymphoblasts.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2575,7 +2575,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Burkitt lymphoma)\nThe starry-sky pattern comes from pale macrophages engulfing apoptotic tumor cells against a dark sheet of fast-growing lymphocytes. t(8;14) places MYC beside the IgH enhancer, so MYC is overexpressed continuously and drives proliferation. The endemic form in Africa is linked to EBV and malaria and involves the jaw. Doubling times are among the fastest of any tumor, so watch for tumor lysis syndrome.\n\nWhy not?A. BCL2 is overexpressed in follicular lymphoma, t(14;18).\nB. Correct.\nC. CCND1 (cyclin D1) is overexpressed in mantle cell lymphoma, t(11;14).\nD. BCL6 is rearranged in some diffuse large B-cell lymphomas.",
+      "text": "The starry-sky pattern comes from pale macrophages engulfing apoptotic tumor cells against a dark sheet of fast-growing lymphocytes. t(8;14) places MYC beside the IgH enhancer, so MYC is overexpressed continuously and drives proliferation. The endemic form in Africa is linked to EBV and malaria and involves the jaw. Doubling times are among the fastest of any tumor, so watch for tumor lysis syndrome. Other options: A) BCL2 is overexpressed in follicular lymphoma, t(14;18). C) CCND1 (cyclin D1) is overexpressed in mantle cell lymphoma, t(11;14). D) BCL6 is rearranged in some diffuse large B-cell lymphomas.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2597,7 +2597,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Multiple myeloma)\nHypercalcemia, renal impairment, anemia and bone lesions (CRAB) with an IgG kappa M-spike are multiple myeloma. Clonal plasma cells activate osteoclasts through RANKL (punched-out lytic lesions), light chains injure tubules (renal failure) and normal immunoglobulin falls (recurrent infections). MGUS has under 10% plasma cells and no end-organ damage. Waldenstrom makes IgM with hyperviscosity, and AL amyloidosis deposits light chains in organs.\n\nWhy not?A. MGUS has no CRAB features.\nB. Correct.\nC. Waldenstrom has an IgM spike, lymphadenopathy and hyperviscosity, without lytic lesions.\nD. Systemic amyloidosis causes organ infiltration, not lytic bone lesions.",
+      "text": "Hypercalcemia, renal impairment, anemia and bone lesions (CRAB) with an IgG kappa M-spike are multiple myeloma. Clonal plasma cells activate osteoclasts through RANKL (punched-out lytic lesions), light chains injure tubules (renal failure) and normal immunoglobulin falls (recurrent infections). MGUS has under 10% plasma cells and no end-organ damage. Waldenstrom makes IgM with hyperviscosity, and AL amyloidosis deposits light chains in organs. Other options: A) MGUS has no CRAB features. C) Waldenstrom has an IgM spike, lymphadenopathy and hyperviscosity, without lytic lesions. D) Systemic amyloidosis causes organ infiltration, not lytic bone lesions.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2619,7 +2619,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (TRALI)\nHypoxemia and bilateral infiltrates within 6 hours of a transfusion with a normal pulmonary capillary wedge pressure (12 mmHg) means noncardiogenic edema, which excludes volume overload. Donor plasma anti-HLA or anti-neutrophil (HNA) antibodies bind recipient neutrophils sequestered in the lungs, which degranulate and make capillaries leak. A PaO2/FiO2 of 180 shows moderate ARDS-like injury. Management is oxygen and ventilation; diuretics do not help.\n\nWhy not?A. Hydrostatic edema from volume overload is TACO, with high wedge pressure.\nB. Correct.\nC. Recipient anti-IgA antibodies cause anaphylaxis in IgA-deficient patients.\nD. ABO incompatibility causes acute hemolysis with hemoglobinuria and DIC.",
+      "text": "Hypoxemia and bilateral infiltrates within 6 hours of a transfusion with a normal pulmonary capillary wedge pressure (12 mmHg) means noncardiogenic edema, which excludes volume overload. Donor plasma anti-HLA or anti-neutrophil (HNA) antibodies bind recipient neutrophils sequestered in the lungs, which degranulate and make capillaries leak. A PaO2/FiO2 of 180 shows moderate ARDS-like injury. Management is oxygen and ventilation; diuretics do not help. Other options: A) Hydrostatic edema from volume overload is TACO, with high wedge pressure. C) Recipient anti-IgA antibodies cause anaphylaxis in IgA-deficient patients. D) ABO incompatibility causes acute hemolysis with hemoglobinuria and DIC.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2641,7 +2641,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (TACO management)\nDyspnea, hypertension, JVD, basal crackles and a high BNP at the end of a transfusion in a patient with heart failure is transfusion-associated circulatory overload. The cause is volume, so management is to stop the transfusion, sit the patient upright, give oxygen and treat with IV furosemide. Prevent it with slow infusion and by transfusing one unit at a time in at-risk patients. TRALI would show hypotension and a normal BNP.\n\nWhy not?A. IVIG and steroids are not used here; this is not an immune reaction.\nB. Correct.\nC. Epinephrine and diphenhydramine treat anaphylaxis, which has urticaria, wheeze and hypotension.\nD. Antibiotics treat transfusion sepsis, which has fever, rigors and hypotension.",
+      "text": "Dyspnea, hypertension, JVD, basal crackles and a high BNP at the end of a transfusion in a patient with heart failure is transfusion-associated circulatory overload. The cause is volume, so management is to stop the transfusion, sit the patient upright, give oxygen and treat with IV furosemide. Prevent it with slow infusion and by transfusing one unit at a time in at-risk patients. TRALI would show hypotension and a normal BNP. Other options: A) IVIG and steroids are not used here; this is not an immune reaction. C) Epinephrine and diphenhydramine treat anaphylaxis, which has urticaria, wheeze and hypotension. D) Antibiotics treat transfusion sepsis, which has fever, rigors and hypotension.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2663,7 +2663,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Acute monoarthritis)\nA hot, tense, febrile knee is septic arthritis until proven otherwise, because cartilage destruction begins within days. The most urgent step is diagnostic arthrocentesis: cell count with differential, Gram stain, culture and crystal analysis, done before antibiotics when it does not delay care. Crystals do not exclude infection. Imaging and serum markers do not give the diagnosis.\n\nWhy not?A. Plain radiography is usually normal early and does not distinguish infection.\nB. Correct.\nC. Uric acid and ESR/CRP are nonspecific, and uric acid can be normal in acute gout.\nD. MRI is not the first urgent step and delays drainage.",
+      "text": "A hot, tense, febrile knee is septic arthritis until proven otherwise, because cartilage destruction begins within days. The most urgent step is diagnostic arthrocentesis: cell count with differential, Gram stain, culture and crystal analysis, done before antibiotics when it does not delay care. Crystals do not exclude infection. Imaging and serum markers do not give the diagnosis. Other options: A) Plain radiography is usually normal early and does not distinguish infection. C) Uric acid and ESR/CRP are nonspecific, and uric acid can be normal in acute gout. D) MRI is not the first urgent step and delays drainage.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2685,7 +2685,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Osteoarthritis)\nBony enlargement of the DIP (Heberden) and PIP (Bouchard) joints without warmth, stiffness under 30 minutes, pain with use and asymmetric joint-space narrowing with subchondral sclerosis make osteoarthritis. Cartilage loses aggrecan and collagen II to proteases, and the bone responds with osteophytes and sclerosis. Rheumatoid arthritis spares the DIP joints and has stiffness over an hour.\n\nWhy not?A. Rheumatoid arthritis is symmetric, warm, with MCP and wrist involvement and long morning stiffness.\nB. Correct.\nC. Psoriatic arthritis has psoriasis, nail pitting and dactylitis.\nD. Gout is episodic with crystal-proven inflammation.",
+      "text": "Bony enlargement of the DIP (Heberden) and PIP (Bouchard) joints without warmth, stiffness under 30 minutes, pain with use and asymmetric joint-space narrowing with subchondral sclerosis make osteoarthritis. Cartilage loses aggrecan and collagen II to proteases, and the bone responds with osteophytes and sclerosis. Rheumatoid arthritis spares the DIP joints and has stiffness over an hour. Other options: A) Rheumatoid arthritis is symmetric, warm, with MCP and wrist involvement and long morning stiffness. C) Psoriatic arthritis has psoriasis, nail pitting and dactylitis. D) Gout is episodic with crystal-proven inflammation.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2707,7 +2707,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Gout)\nPodagra after alcohol and needle crystals with strong negative birefringence (yellow when parallel to the axis) confirm monosodium urate crystals. Uric acid crystallizes when serum urate is high, and neutrophils phagocytose crystals, activating the NLRP3 inflammasome and IL-1. Treat flares with NSAIDs, colchicine or steroids, and start allopurinol or febuxostat for prevention after the flare settles.\n\nWhy not?A. CPPD shows rhomboid, weakly positive birefringent crystals.\nB. Correct.\nC. Basic calcium phosphate crystals are tiny and not birefringent.\nD. Septic arthritis shows organisms and cannot be excluded by crystals alone, but the crystals here are diagnostic of gout.",
+      "text": "Podagra after alcohol and needle crystals with strong negative birefringence (yellow when parallel to the axis) confirm monosodium urate crystals. Uric acid crystallizes when serum urate is high, and neutrophils phagocytose crystals, activating the NLRP3 inflammasome and IL-1. Treat flares with NSAIDs, colchicine or steroids, and start allopurinol or febuxostat for prevention after the flare settles. Other options: A) CPPD shows rhomboid, weakly positive birefringent crystals. C) Basic calcium phosphate crystals are tiny and not birefringent. D) Septic arthritis shows organisms and cannot be excluded by crystals alone, but the crystals here are diagnostic of gout.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2729,7 +2729,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Pseudogout)\nRhomboid crystals with weakly positive (blue when parallel) birefringence are calcium pyrophosphate dihydrate, and chondrocalcinosis on X-ray shows the same crystals in fibrocartilage. Think of older adults with a wrist or knee flare, and screen for hemochromatosis, hyperparathyroidism and hypomagnesemia. Treat with NSAIDs, colchicine or intra-articular steroid.\n\nWhy not?A. Monosodium urate is needle-shaped with negative birefringence.\nB. Correct.\nC. Cholesterol crystals are flat notched plates in chronic effusions.\nD. Calcium oxalate crystals are bipyramidal and found in renal failure or oxalosis.",
+      "text": "Rhomboid crystals with weakly positive (blue when parallel) birefringence are calcium pyrophosphate dihydrate, and chondrocalcinosis on X-ray shows the same crystals in fibrocartilage. Think of older adults with a wrist or knee flare, and screen for hemochromatosis, hyperparathyroidism and hypomagnesemia. Treat with NSAIDs, colchicine or intra-articular steroid. Other options: A) Monosodium urate is needle-shaped with negative birefringence. C) Cholesterol crystals are flat notched plates in chronic effusions. D) Calcium oxalate crystals are bipyramidal and found in renal failure or oxalosis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2751,7 +2751,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Fibromyalgia)\nChronic widespread pain with unrefreshing sleep, fatigue and cognitive fog, and normal inflammatory and autoimmune tests, is fibromyalgia. The pathophysiology is central sensitization, with amplified pain signaling and weakened descending inhibition. The 14-of-18 tender-point rule is the older 1990 criterion; current criteria use widespread pain and symptom severity scores. Treatment: exercise, sleep care, CBT, and duloxetine, pregabalin or amitriptyline.\n\nWhy not?A. Autoimmune synovial inflammation is rheumatoid arthritis, with swelling and raised markers.\nB. Correct.\nC. Progressive cartilage degradation is osteoarthritis.\nD. Microvascular injury with muscle necrosis is inflammatory myopathy, with high CK.",
+      "text": "Chronic widespread pain with unrefreshing sleep, fatigue and cognitive fog, and normal inflammatory and autoimmune tests, is fibromyalgia. The pathophysiology is central sensitization, with amplified pain signaling and weakened descending inhibition. The 14-of-18 tender-point rule is the older 1990 criterion; current criteria use widespread pain and symptom severity scores. Treatment: exercise, sleep care, CBT, and duloxetine, pregabalin or amitriptyline. Other options: A) Autoimmune synovial inflammation is rheumatoid arthritis, with swelling and raised markers. C) Progressive cartilage degradation is osteoarthritis. D) Microvascular injury with muscle necrosis is inflammatory myopathy, with high CK.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2773,7 +2773,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Rheumatoid arthritis)\nSymmetric small-joint synovitis (MCP, PIP, wrists) for over 6 weeks, morning stiffness of 2 hours, boggy synovium, periarticular osteopenia, marginal erosions and strongly positive anti-CCP make rheumatoid arthritis. Citrullinated peptides drive autoantibodies, and TNF and IL-6 sustain pannus formation that erodes bone at the margins, where cartilage is uncovered. Start a DMARD early (methotrexate).\n\nWhy not?A. Osteoarthritis spares the MCP and wrist and has short stiffness.\nB. Correct.\nC. SLE gives non-erosive arthritis.\nD. Polymyalgia rheumatica affects the girdles, and has no synovitis of hands.",
+      "text": "Symmetric small-joint synovitis (MCP, PIP, wrists) for over 6 weeks, morning stiffness of 2 hours, boggy synovium, periarticular osteopenia, marginal erosions and strongly positive anti-CCP make rheumatoid arthritis. Citrullinated peptides drive autoantibodies, and TNF and IL-6 sustain pannus formation that erodes bone at the margins, where cartilage is uncovered. Start a DMARD early (methotrexate). Other options: A) Osteoarthritis spares the MCP and wrist and has short stiffness. C) SLE gives non-erosive arthritis. D) Polymyalgia rheumatica affects the girdles, and has no synovitis of hands.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2795,7 +2795,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Limited cutaneous systemic sclerosis)\nRaynaud phenomenon, sclerodactyly, esophageal dysmotility, telangiectasia and anticentromere antibodies form the limited cutaneous subset (CREST). Skin thickening stays distal to the elbows and knees, and pulmonary hypertension is the late risk. Diffuse disease has rapid proximal skin involvement, anti-Scl-70 (topoisomerase I) and renal crisis. Treat renal crisis with ACE inhibitors.\n\nWhy not?A. Diffuse disease has anti-Scl-70, proximal skin involvement and early lung and kidney disease.\nB. Correct.\nC. SLE has anti-dsDNA and anti-Sm, with malar rash and nephritis.\nD. Mixed connective tissue disease has high-titer anti-U1 RNP.",
+      "text": "Raynaud phenomenon, sclerodactyly, esophageal dysmotility, telangiectasia and anticentromere antibodies form the limited cutaneous subset (CREST). Skin thickening stays distal to the elbows and knees, and pulmonary hypertension is the late risk. Diffuse disease has rapid proximal skin involvement, anti-Scl-70 (topoisomerase I) and renal crisis. Treat renal crisis with ACE inhibitors. Other options: A) Diffuse disease has anti-Scl-70, proximal skin involvement and early lung and kidney disease. C) SLE has anti-dsDNA and anti-Sm, with malar rash and nephritis. D) Mixed connective tissue disease has high-titer anti-U1 RNP.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2817,7 +2817,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Paget disease of bone)\nIncreasing hat size, hearing loss (cranial overgrowth compressing the cochlea), deep bone pain and an isolated high ALP with normal calcium and phosphate describe Paget disease. Osteoclast overactivity is followed by disorderly bone formation, producing a mosaic of lamellar bone. Complications: fractures, high-output heart failure and osteosarcoma. Bisphosphonates are first-line.\n\nWhy not?A. Osteosarcoma presents as a sunburst lesion in the young, or as a late complication of Paget.\nB. Correct.\nC. Osteomalacia has low calcium or phosphate with soft bones.\nD. Multiple myeloma has lytic lesions and normal ALP.",
+      "text": "Increasing hat size, hearing loss (cranial overgrowth compressing the cochlea), deep bone pain and an isolated high ALP with normal calcium and phosphate describe Paget disease. Osteoclast overactivity is followed by disorderly bone formation, producing a mosaic of lamellar bone. Complications: fractures, high-output heart failure and osteosarcoma. Bisphosphonates are first-line. Other options: A) Osteosarcoma presents as a sunburst lesion in the young, or as a late complication of Paget. C) Osteomalacia has low calcium or phosphate with soft bones. D) Multiple myeloma has lytic lesions and normal ALP.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2839,7 +2839,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Ankylosing spondylitis)\nYoung man with inflammatory back pain (morning stiffness, better with exercise, worse at rest), bilateral sacroiliitis, bamboo spine and HLA-B27 has ankylosing spondylitis. Enthesitis drives bone formation, so vertebrae fuse with syndesmophytes. Associations: anterior uveitis, aortic regurgitation and restrictive chest wall. Treat with NSAIDs, then TNF or IL-17 inhibitors.\n\nWhy not?A. Disc herniation gives mechanical pain that worsens with activity.\nB. Correct.\nC. DISH has flowing ossification of 4 vertebrae in older adults, with normal sacroiliac joints.\nD. Reactive arthritis is asymmetric and follows infection.",
+      "text": "Young man with inflammatory back pain (morning stiffness, better with exercise, worse at rest), bilateral sacroiliitis, bamboo spine and HLA-B27 has ankylosing spondylitis. Enthesitis drives bone formation, so vertebrae fuse with syndesmophytes. Associations: anterior uveitis, aortic regurgitation and restrictive chest wall. Treat with NSAIDs, then TNF or IL-17 inhibitors. Other options: A) Disc herniation gives mechanical pain that worsens with activity. C) DISH has flowing ossification of 4 vertebrae in older adults, with normal sacroiliac joints. D) Reactive arthritis is asymmetric and follows infection.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2861,7 +2861,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Reactive arthritis)\nAsymmetric lower-limb oligoarthritis 2 weeks after urethritis with conjunctivitis and keratoderma blennorrhagica on the soles is reactive arthritis, a post-infectious (often Chlamydia) HLA-B27 related disease. Gonococcal arthritis presents instead with migratory polyarthralgia, tenosynovitis and pustular skin lesions, and cultures are positive. Treat with NSAIDs and treat the infection.\n\nWhy not?A. Gonococcal arthritis has tenosynovitis, migratory pain and few pustules.\nB. Correct.\nC. Psoriatic arthritis has psoriasis and nail disease.\nD. Rheumatoid arthritis is symmetric and affects small joints.",
+      "text": "Asymmetric lower-limb oligoarthritis 2 weeks after urethritis with conjunctivitis and keratoderma blennorrhagica on the soles is reactive arthritis, a post-infectious (often Chlamydia) HLA-B27 related disease. Gonococcal arthritis presents instead with migratory polyarthralgia, tenosynovitis and pustular skin lesions, and cultures are positive. Treat with NSAIDs and treat the infection. Other options: A) Gonococcal arthritis has tenosynovitis, migratory pain and few pustules. C) Psoriatic arthritis has psoriasis and nail disease. D) Rheumatoid arthritis is symmetric and affects small joints.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2883,7 +2883,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Lupus nephritis)\nMalar rash, photosensitivity, oral ulcers, non-erosive arthritis, proteinuria, high-titer ANA and anti-dsDNA are SLE. The most characteristic and serious renal lesion is diffuse proliferative glomerulonephritis (class IV), caused by subendothelial immune complex deposition and giving wire-loop capillaries and a full-house immunofluorescence. It needs steroids with mycophenolate or cyclophosphamide.\n\nWhy not?A. FSGS is not the signature lesion of lupus.\nB. Correct.\nC. Amyloid deposition is not typical of lupus.\nD. IgA nephropathy has mesangial IgA, with hematuria after infections.",
+      "text": "Malar rash, photosensitivity, oral ulcers, non-erosive arthritis, proteinuria, high-titer ANA and anti-dsDNA are SLE. The most characteristic and serious renal lesion is diffuse proliferative glomerulonephritis (class IV), caused by subendothelial immune complex deposition and giving wire-loop capillaries and a full-house immunofluorescence. It needs steroids with mycophenolate or cyclophosphamide. Other options: A) FSGS is not the signature lesion of lupus. C) Amyloid deposition is not typical of lupus. D) IgA nephropathy has mesangial IgA, with hematuria after infections.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2905,7 +2905,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Psoriatic arthritis)\nDIP involvement, dactylitis, nail pitting, psoriatic plaques and pencil-in-cup deformities on X-ray identify psoriatic arthritis, a seronegative spondyloarthropathy. Erosion and new bone formation coexist. Treat with NSAIDs, methotrexate and biologics against TNF, IL-17 or IL-23.\n\nWhy not?A. Osteoarthritis has Heberden nodes but no dactylitis or nail pitting.\nB. Correct.\nC. Rheumatoid arthritis spares the DIP and is seropositive.\nD. Gouty tophi cause punched-out erosions with overhanging edges.",
+      "text": "DIP involvement, dactylitis, nail pitting, psoriatic plaques and pencil-in-cup deformities on X-ray identify psoriatic arthritis, a seronegative spondyloarthropathy. Erosion and new bone formation coexist. Treat with NSAIDs, methotrexate and biologics against TNF, IL-17 or IL-23. Other options: A) Osteoarthritis has Heberden nodes but no dactylitis or nail pitting. C) Rheumatoid arthritis spares the DIP and is seropositive. D) Gouty tophi cause punched-out erosions with overhanging edges.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2927,7 +2927,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Polymyalgia rheumatica)\nShoulder and hip girdle pain and stiffness in a person over 50 with a very high ESR and normal CK and strength testing is polymyalgia rheumatica. The dramatic response to low-dose prednisone within a day is typical. Always ask about headache, jaw claudication and visual symptoms, since 15 to 20% have giant cell arteritis.\n\nWhy not?A. Polymyositis has weakness and high CK.\nB. Correct.\nC. Fibromyalgia has normal ESR.\nD. Dermatomyositis has skin rash and high CK.",
+      "text": "Shoulder and hip girdle pain and stiffness in a person over 50 with a very high ESR and normal CK and strength testing is polymyalgia rheumatica. The dramatic response to low-dose prednisone within a day is typical. Always ask about headache, jaw claudication and visual symptoms, since 15 to 20% have giant cell arteritis. Other options: A) Polymyositis has weakness and high CK. C) Fibromyalgia has normal ESR. D) Dermatomyositis has skin rash and high CK.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2949,7 +2949,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Septic arthritis)\nA hot joint with WBC of 85,000 and 92% neutrophils with Gram-positive cocci in clusters is Staphylococcus aureus, the most common cause of septic arthritis in adults, especially with diabetes, prosthetic joints or skin infection. Neisseria gonorrhoeae is the commonest cause in sexually active young adults, but it is a Gram-negative diplococcus. Treat with drainage and IV antibiotics covering MRSA until cultures return.\n\nWhy not?A. Gonococcus is Gram-negative diplococci, in young sexually active people.\nB. Correct.\nC. Streptococcus pneumoniae is a Gram-positive diplococcus or chain.\nD. Pseudomonas is a Gram-negative rod, seen in IV drug users and puncture wounds.",
+      "text": "A hot joint with WBC of 85,000 and 92% neutrophils with Gram-positive cocci in clusters is Staphylococcus aureus, the most common cause of septic arthritis in adults, especially with diabetes, prosthetic joints or skin infection. Neisseria gonorrhoeae is the commonest cause in sexually active young adults, but it is a Gram-negative diplococcus. Treat with drainage and IV antibiotics covering MRSA until cultures return. Other options: A) Gonococcus is Gram-negative diplococci, in young sexually active people. C) Streptococcus pneumoniae is a Gram-positive diplococcus or chain. D) Pseudomonas is a Gram-negative rod, seen in IV drug users and puncture wounds.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2971,7 +2971,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Dermatomyositis)\nProximal weakness with heliotrope rash, Gottron papules and a very high CK is dermatomyositis. Complement-mediated microvascular injury and perifascicular atrophy on biopsy explain it, in contrast to polymyositis, where CD8 T cells invade fibers with no rash. Anti-Jo-1 (an antisynthetase antibody) can occur in both and predicts interstitial lung disease. Screen for an underlying malignancy in adults.\n\nWhy not?A. Polymyositis has no skin findings.\nB. Correct.\nC. Inclusion body myositis affects older men, with distal and quadriceps weakness and a mildly raised CK.\nD. Myasthenia gravis has fatigable weakness and a normal CK.",
+      "text": "Proximal weakness with heliotrope rash, Gottron papules and a very high CK is dermatomyositis. Complement-mediated microvascular injury and perifascicular atrophy on biopsy explain it, in contrast to polymyositis, where CD8 T cells invade fibers with no rash. Anti-Jo-1 (an antisynthetase antibody) can occur in both and predicts interstitial lung disease. Screen for an underlying malignancy in adults. Other options: A) Polymyositis has no skin findings. C) Inclusion body myositis affects older men, with distal and quadriceps weakness and a mildly raised CK. D) Myasthenia gravis has fatigable weakness and a normal CK.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -2993,7 +2993,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (De Quervain tenosynovitis)\nRadial wrist pain with a positive Finkelstein test is stenosing tenosynovitis of the first dorsal compartment, which holds abductor pollicis longus and extensor pollicis brevis. Repetitive thumb use (new mothers, typing) thickens the sheath and the tendons rub, so ulnar deviation with the thumb tucked in stretches them and reproduces pain. Treat with a thumb spica splint, NSAIDs, steroid injection and, rarely, release.\n\nWhy not?A. Flexor carpi radialis and palmaris longus are volar wrist tendons.\nB. Correct.\nC. Extensor carpi ulnaris is on the ulnar side, and flexor digitorum superficialis is volar.\nD. Pronator teres and brachioradialis act at the forearm, not the radial styloid sheath.",
+      "text": "Radial wrist pain with a positive Finkelstein test is stenosing tenosynovitis of the first dorsal compartment, which holds abductor pollicis longus and extensor pollicis brevis. Repetitive thumb use (new mothers, typing) thickens the sheath and the tendons rub, so ulnar deviation with the thumb tucked in stretches them and reproduces pain. Treat with a thumb spica splint, NSAIDs, steroid injection and, rarely, release. Other options: A) Flexor carpi radialis and palmaris longus are volar wrist tendons. C) Extensor carpi ulnaris is on the ulnar side, and flexor digitorum superficialis is volar. D) Pronator teres and brachioradialis act at the forearm, not the radial styloid sheath.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3015,7 +3015,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Carpal tunnel syndrome)\nNight-time numbness of the thumb, index and middle fingers with positive Tinel and Phalen tests is median nerve compression under the flexor retinaculum. Pregnancy raises tissue fluid and narrows the tunnel, and hypothyroidism, diabetes and RA do the same. Nocturnal symptoms are classic because the wrist flexes during sleep. Splint in neutral and give steroid injection; release if thenar atrophy or persistent weakness.\n\nWhy not?A. The ulnar nerve supplies the little finger and half the ring finger.\nB. Correct.\nC. The radial nerve gives wrist drop and dorsal hand sensory loss.\nD. The musculocutaneous nerve gives lateral forearm sensation and elbow flexion weakness.",
+      "text": "Night-time numbness of the thumb, index and middle fingers with positive Tinel and Phalen tests is median nerve compression under the flexor retinaculum. Pregnancy raises tissue fluid and narrows the tunnel, and hypothyroidism, diabetes and RA do the same. Nocturnal symptoms are classic because the wrist flexes during sleep. Splint in neutral and give steroid injection; release if thenar atrophy or persistent weakness. Other options: A) The ulnar nerve supplies the little finger and half the ring finger. C) The radial nerve gives wrist drop and dorsal hand sensory loss. D) The musculocutaneous nerve gives lateral forearm sensation and elbow flexion weakness.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3037,7 +3037,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Subacromial impingement)\nOverhead throwing repeatedly squeezes the supraspinatus tendon and subacromial bursa between the humeral head and the coracoacromial arch. The Neer sign (passive forward flexion with the scapula held) and the Hawkins-Kennedy test (flexed arm internally rotated) push the greater tuberosity under the arch and reproduce the pain. Treat with rest, physiotherapy, NSAIDs and a subacromial injection.\n\nWhy not?A. The biceps long head and subscapularis are anterior structures but are not the classical impingement target.\nB. Correct.\nC. Teres minor and infraspinatus are posterior rotator cuff muscles.\nD. The glenoid labrum is assessed with other tests (O'Brien, apprehension).",
+      "text": "Overhead throwing repeatedly squeezes the supraspinatus tendon and subacromial bursa between the humeral head and the coracoacromial arch. The Neer sign (passive forward flexion with the scapula held) and the Hawkins-Kennedy test (flexed arm internally rotated) push the greater tuberosity under the arch and reproduce the pain. Treat with rest, physiotherapy, NSAIDs and a subacromial injection. Other options: A) The biceps long head and subscapularis are anterior structures but are not the classical impingement target. C) Teres minor and infraspinatus are posterior rotator cuff muscles. D) The glenoid labrum is assessed with other tests (O'Brien, apprehension).",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3059,7 +3059,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Supraspinatus tear)\nThe supraspinatus starts abduction and holds the arm at 90 degrees. When the arm cannot be held against gravity and drops suddenly, the tendon is completely torn (drop arm test). The Empty Can test also isolates the supraspinatus by placing it in a position of greatest load. Infraspinatus tests external rotation, and subscapularis tests internal rotation (lift-off).\n\nWhy not?A. Subscapularis is tested by lift-off and belly press.\nB. Correct.\nC. Infraspinatus is tested by resisted external rotation.\nD. Teres major is not the abductor responsible.",
+      "text": "The supraspinatus starts abduction and holds the arm at 90 degrees. When the arm cannot be held against gravity and drops suddenly, the tendon is completely torn (drop arm test). The Empty Can test also isolates the supraspinatus by placing it in a position of greatest load. Infraspinatus tests external rotation, and subscapularis tests internal rotation (lift-off). Other options: A) Subscapularis is tested by lift-off and belly press. C) Infraspinatus is tested by resisted external rotation. D) Teres major is not the abductor responsible.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3081,7 +3081,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (ACL tear)\nA pivoting injury with a pop and immediate hemarthrosis suggests ACL rupture. The Lachman test, with the knee at 20 to 30 degrees, is the most sensitive and shows increased anterior tibial translation with a soft endpoint. A PCL tear gives a posterior sag, and collateral ligaments are tested by varus and valgus stress.\n\nWhy not?A. PCL injury gives posterior translation after a dashboard injury.\nB. Correct.\nC. MCL injury gives pain and laxity with valgus stress.\nD. LCL injury gives laxity with varus stress.",
+      "text": "A pivoting injury with a pop and immediate hemarthrosis suggests ACL rupture. The Lachman test, with the knee at 20 to 30 degrees, is the most sensitive and shows increased anterior tibial translation with a soft endpoint. A PCL tear gives a posterior sag, and collateral ligaments are tested by varus and valgus stress. Other options: A) PCL injury gives posterior translation after a dashboard injury. C) MCL injury gives pain and laxity with valgus stress. D) LCL injury gives laxity with varus stress.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3103,7 +3103,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Medial meniscal tear)\nLocking and catching with joint-line tenderness and a painful click on McMurray testing indicate a meniscal tear. Medial tears are more common because the medial meniscus is attached to the MCL and is less mobile. By convention, medial meniscus testing uses external rotation of the tibia with a valgus stress, and the stem says varus stress, which is the lateral maneuver, so the wording is inconsistent, but the medial joint line tenderness supports a medial tear. MRI confirms.\n\nWhy not?A. The ACL is tested with Lachman and anterior drawer.\nB. Correct.\nC. Patellar tendon injury causes loss of extension, with anterior knee pain.\nD. Suprapatellar bursitis gives swelling above the patella, not locking.",
+      "text": "Locking and catching with joint-line tenderness and a painful click on McMurray testing indicate a meniscal tear. Medial tears are more common because the medial meniscus is attached to the MCL and is less mobile. By convention, medial meniscus testing uses external rotation of the tibia with a valgus stress, and the stem says varus stress, which is the lateral maneuver, so the wording is inconsistent, but the medial joint line tenderness supports a medial tear. MRI confirms. Other options: A) The ACL is tested with Lachman and anterior drawer. C) Patellar tendon injury causes loss of extension, with anterior knee pain. D) Suprapatellar bursitis gives swelling above the patella, not locking.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3125,7 +3125,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (L5 radiculopathy)\nA herniated L4-L5 disc commonly compresses the L5 root, causing pain down the posterior-lateral leg to the great toe, with great toe dorsiflexion weakness. The straight leg raise stretches the sciatic nerve roots, reproducing pain between about 30 and 70 degrees. S1 involvement gives lateral foot pain and a lost ankle jerk, and L2 to L4 involve the anterior thigh and femoral stretch test.\n\nWhy not?A. L2 supplies the anterior and medial thigh.\nB. Correct.\nC. S3 supplies perineal sensation and parasympathetic outflow (cauda equina concern).\nD. T12 supplies the lower abdominal wall.",
+      "text": "A herniated L4-L5 disc commonly compresses the L5 root, causing pain down the posterior-lateral leg to the great toe, with great toe dorsiflexion weakness. The straight leg raise stretches the sciatic nerve roots, reproducing pain between about 30 and 70 degrees. S1 involvement gives lateral foot pain and a lost ankle jerk, and L2 to L4 involve the anterior thigh and femoral stretch test. Other options: A) L2 supplies the anterior and medial thigh. C) S3 supplies perineal sensation and parasympathetic outflow (cauda equina concern). D) T12 supplies the lower abdominal wall.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3147,7 +3147,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (FABER test)\nFlexion, abduction and external rotation of the hip stresses the sacroiliac joint, so posterior pelvic or buttock pain suggests sacroiliitis, as in ankylosing spondylitis. Pain in the anterior groin suggests hip joint disease instead. The test is sensitive but not specific, so confirm with MRI, which shows early bone marrow edema.\n\nWhy not?A. Femoroacetabular pathology gives groin pain on FABER.\nB. Correct.\nC. The pubic symphysis is tested with direct palpation and the squeeze test.\nD. Trochanteric bursitis gives lateral hip tenderness.",
+      "text": "Flexion, abduction and external rotation of the hip stresses the sacroiliac joint, so posterior pelvic or buttock pain suggests sacroiliitis, as in ankylosing spondylitis. Pain in the anterior groin suggests hip joint disease instead. The test is sensitive but not specific, so confirm with MRI, which shows early bone marrow edema. Other options: A) Femoroacetabular pathology gives groin pain on FABER. C) The pubic symphysis is tested with direct palpation and the squeeze test. D) Trochanteric bursitis gives lateral hip tenderness.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3169,7 +3169,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Synovial fluid group II)\nGroup II (inflammatory) fluid has about 2,000 to 50,000 white cells with over 50% neutrophils, translucent yellow and reduced viscosity, in RA, gout, spondyloarthropathy and crystal disease. A count of 12,000 with 62% neutrophils, normal glucose and no organisms or crystals fits. Septic fluid usually has over 50,000, with low glucose and positive Gram stain.\n\nWhy not?A. Group I has under 2,000 cells and is typical of osteoarthritis.\nB. Correct.\nC. Group III is septic, with a very high count and organisms.\nD. Group IV is bloody.",
+      "text": "Group II (inflammatory) fluid has about 2,000 to 50,000 white cells with over 50% neutrophils, translucent yellow and reduced viscosity, in RA, gout, spondyloarthropathy and crystal disease. A count of 12,000 with 62% neutrophils, normal glucose and no organisms or crystals fits. Septic fluid usually has over 50,000, with low glucose and positive Gram stain. Other options: A) Group I has under 2,000 cells and is typical of osteoarthritis. C) Group III is septic, with a very high count and organisms. D) Group IV is bloody.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3191,7 +3191,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Greater trochanteric pain syndrome)\nLateral hip pain worse when lying on the affected side with pinpoint tenderness over the greater trochanter and normal hip motion is greater trochanteric pain syndrome. It is tendinopathy of the gluteus medius and minimus, often with bursitis, in overweight middle-aged women. Hip osteoarthritis causes groin pain and reduced internal rotation. Treat with physiotherapy, weight loss and injection.\n\nWhy not?A. Hip osteoarthritis causes groin pain with restricted internal rotation.\nB. Correct.\nC. Avascular necrosis causes groin pain and reduced motion, with risk factors such as steroids and alcohol.\nD. Meralgia paresthetica causes burning anterolateral thigh numbness without tenderness.",
+      "text": "Lateral hip pain worse when lying on the affected side with pinpoint tenderness over the greater trochanter and normal hip motion is greater trochanteric pain syndrome. It is tendinopathy of the gluteus medius and minimus, often with bursitis, in overweight middle-aged women. Hip osteoarthritis causes groin pain and reduced internal rotation. Treat with physiotherapy, weight loss and injection. Other options: A) Hip osteoarthritis causes groin pain with restricted internal rotation. C) Avascular necrosis causes groin pain and reduced motion, with risk factors such as steroids and alcohol. D) Meralgia paresthetica causes burning anterolateral thigh numbness without tenderness.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3213,7 +3213,7 @@
     ],
     "correctAnswer": null,
     "rationale": {
-      "text": "Answer and whyKey: None (Atopic dermatitis (no correct option listed))\nAtopic dermatitis with asthma, allergic rhinitis and high IgE is the atopic triad. Loss-of-function mutations in FLG, the gene for filaggrin, are the strongest genetic risk factor: filaggrin aggregates keratin and forms the barrier that holds water, so its loss increases transepidermal water loss and allergen entry. None of the four options is filaggrin. Desmoglein 1 is a desmosomal protein targeted in pemphigus foliaceus and cleaved in bullous impetigo. BP180 is a hemidesmosome protein targeted in pemphigoid, and BP181 and BP182 are not recognized proteins. Treat with emollients, topical steroids or calcineurin inhibitors, and dupilumab (IL-4/IL-13) in severe cases. This item needs correcting before it is used.\n\nWhy not?A. Desmoglein 1 is a desmosomal cadherin, not the atopic barrier gene.\nB. BP180 is a hemidesmosomal protein in bullous pemphigoid.\nC. BP181 is not a recognized protein.\nD. BP182 is not a recognized protein.",
+      "text": "Answer and whyKey: None (Atopic dermatitis (no correct option listed)) Atopic dermatitis with asthma, allergic rhinitis and high IgE is the atopic triad. Loss-of-function mutations in FLG, the gene for filaggrin, are the strongest genetic risk factor: filaggrin aggregates keratin and forms the barrier that holds water, so its loss increases transepidermal water loss and allergen entry. None of the four options is filaggrin. Desmoglein 1 is a desmosomal protein targeted in pemphigus foliaceus and cleaved in bullous impetigo. BP180 is a hemidesmosome protein targeted in pemphigoid, and BP181 and BP182 are not recognized proteins. Treat with emollients, topical steroids or calcineurin inhibitors, and dupilumab (IL-4/IL-13) in severe cases. This item needs correcting before it is used. Other options: A) Desmoglein 1 is a desmosomal cadherin, not the atopic barrier gene. B) BP180 is a hemidesmosomal protein in bullous pemphigoid. C) BP181 is not a recognized protein. D) BP182 is not a recognized protein.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3235,7 +3235,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Allergic contact dermatitis)\nNickel is a hapten that binds skin proteins. Epidermal Langerhans cells take up the haptenated protein, migrate to lymph nodes and present it to naive T cells, which sensitizes the patient. On re-exposure, effector T cells in the skin release cytokines, causing a vesicular eruption at the contact site after 48 to 72 hours. Patch testing confirms. Mast cells drive type I reactions.\n\nWhy not?A. Mast cells mediate type I hypersensitivity.\nB. Correct.\nC. Eosinophils are effector cells in atopic disease and not the initiators.\nD. Plasma cells make antibody and are not the antigen-presenting cell.",
+      "text": "Nickel is a hapten that binds skin proteins. Epidermal Langerhans cells take up the haptenated protein, migrate to lymph nodes and present it to naive T cells, which sensitizes the patient. On re-exposure, effector T cells in the skin release cytokines, causing a vesicular eruption at the contact site after 48 to 72 hours. Patch testing confirms. Mast cells drive type I reactions. Other options: A) Mast cells mediate type I hypersensitivity. C) Eosinophils are effector cells in atopic disease and not the initiators. D) Plasma cells make antibody and are not the antigen-presenting cell.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3257,7 +3257,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Seborrheic dermatitis)\nGreasy yellow scales in sebum-rich areas (nasolabial folds, eyebrows, retroauricular scalp) are seborrheic dermatitis. Malassezia (M. furfur, M. globosa) is a lipophilic yeast that uses sebum and triggers inflammation through its lipase products. It is more severe in Parkinson disease and HIV. Treat with topical ketoconazole or selenium sulfide and mild steroids.\n\nWhy not?A. Candida albicans causes intertrigo and thrush.\nB. Correct.\nC. Trichophyton rubrum is the commonest dermatophyte.\nD. Microsporum canis causes tinea capitis in children from pets.",
+      "text": "Greasy yellow scales in sebum-rich areas (nasolabial folds, eyebrows, retroauricular scalp) are seborrheic dermatitis. Malassezia (M. furfur, M. globosa) is a lipophilic yeast that uses sebum and triggers inflammation through its lipase products. It is more severe in Parkinson disease and HIV. Treat with topical ketoconazole or selenium sulfide and mild steroids. Other options: A) Candida albicans causes intertrigo and thrush. C) Trichophyton rubrum is the commonest dermatophyte. D) Microsporum canis causes tinea capitis in children from pets.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3279,7 +3279,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Psoriasis)\nSilvery plaques on extensor surfaces, Auspitz sign and Munro microabscesses are psoriasis. Dendritic cells release IL-23, which sustains Th17 cells making IL-17 and IL-22, driving keratinocyte hyperproliferation. This explains why IL-17 and IL-23 inhibitors (secukinumab, guselkumab) work, along with TNF blockers. IL-4 and IL-13 drive atopic dermatitis.\n\nWhy not?A. IL-4 and IL-13 are the atopic dermatitis axis.\nB. Correct.\nC. TNF and IL-1 are involved but are not the central axis, and IL-1 drives autoinflammatory disease.\nD. IFN-gamma and IL-12 are the Th1 axis against intracellular pathogens.",
+      "text": "Silvery plaques on extensor surfaces, Auspitz sign and Munro microabscesses are psoriasis. Dendritic cells release IL-23, which sustains Th17 cells making IL-17 and IL-22, driving keratinocyte hyperproliferation. This explains why IL-17 and IL-23 inhibitors (secukinumab, guselkumab) work, along with TNF blockers. IL-4 and IL-13 drive atopic dermatitis. Other options: A) IL-4 and IL-13 are the atopic dermatitis axis. C) TNF and IL-1 are involved but are not the central axis, and IL-1 drives autoinflammatory disease. D) IFN-gamma and IL-12 are the Th1 axis against intracellular pathogens.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3301,7 +3301,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Lichen planus)\nPruritic violaceous polygonal papules, Wickham striae in the mouth and a band-like lymphocytic infiltrate with Civatte bodies are lichen planus, a T-cell attack on basal keratinocytes. Hepatitis C is the best-known association, so screen patients. Drugs (thiazides, gold) cause lichenoid reactions. Treat with potent topical steroids.\n\nWhy not?A. Hepatitis B has weaker links, to a vaccine reaction.\nB. Correct.\nC. HIV is associated with other skin conditions, not lichen planus specifically.\nD. EBV is linked to oral hairy leukoplakia.",
+      "text": "Pruritic violaceous polygonal papules, Wickham striae in the mouth and a band-like lymphocytic infiltrate with Civatte bodies are lichen planus, a T-cell attack on basal keratinocytes. Hepatitis C is the best-known association, so screen patients. Drugs (thiazides, gold) cause lichenoid reactions. Treat with potent topical steroids. Other options: A) Hepatitis B has weaker links, to a vaccine reaction. C) HIV is associated with other skin conditions, not lichen planus specifically. D) EBV is linked to oral hairy leukoplakia.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3323,7 +3323,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Pityriasis rosea)\nA herald patch followed by a Christmas-tree eruption of oval pink macules with collarette scale along the cleavage lines is pityriasis rosea, a self-limited illness thought to be linked to HHV-6 or HHV-7 reactivation. It resolves in 6 to 8 weeks. Check syphilis serology if palms or soles are involved.\n\nWhy not?A. Secondary syphilis involves palms and soles, with no herald patch.\nB. Correct.\nC. Erythema multiforme has target lesions.\nD. Tinea corporis is a single annular plaque with central clearing, and KOH is positive.",
+      "text": "A herald patch followed by a Christmas-tree eruption of oval pink macules with collarette scale along the cleavage lines is pityriasis rosea, a self-limited illness thought to be linked to HHV-6 or HHV-7 reactivation. It resolves in 6 to 8 weeks. Check syphilis serology if palms or soles are involved. Other options: A) Secondary syphilis involves palms and soles, with no herald patch. C) Erythema multiforme has target lesions. D) Tinea corporis is a single annular plaque with central clearing, and KOH is positive.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3345,7 +3345,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Acne vulgaris)\nFollicular hyperkeratinization, excess sebum under androgen influence, and Cutibacterium acnes (formerly Propionibacterium), an anaerobic Gram-positive rod, drive acne. C. acnes breaks down sebum triglycerides into irritant free fatty acids and triggers inflammation through TLR2. Treat with topical retinoids and benzoyl peroxide, antibiotics for inflammatory disease, and isotretinoin for severe disease.\n\nWhy not?A. Staphylococcus epidermidis is a skin commensal and is not the acne organism.\nB. Correct.\nC. Streptococcus pyogenes causes impetigo and cellulitis.\nD. Pseudomonas causes hot-tub folliculitis.",
+      "text": "Follicular hyperkeratinization, excess sebum under androgen influence, and Cutibacterium acnes (formerly Propionibacterium), an anaerobic Gram-positive rod, drive acne. C. acnes breaks down sebum triglycerides into irritant free fatty acids and triggers inflammation through TLR2. Treat with topical retinoids and benzoyl peroxide, antibiotics for inflammatory disease, and isotretinoin for severe disease. Other options: A) Staphylococcus epidermidis is a skin commensal and is not the acne organism. C) Streptococcus pyogenes causes impetigo and cellulitis. D) Pseudomonas causes hot-tub folliculitis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3367,7 +3367,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Rosacea)\nCentral facial flushing, persistent erythema, telangiectasia and papules and pustules without comedones, worsened by heat, alcohol and spicy food, is rosacea. Neurovascular dysregulation, innate immune activation (cathelicidin) and Demodex mites contribute. Phymatous changes (rhinophyma) occur in men. Treat with topical metronidazole or ivermectin and oral doxycycline.\n\nWhy not?A. Acne vulgaris has comedones.\nB. Correct.\nC. SLE has a malar rash that spares the nasolabial folds and does not feature pustules.\nD. Perioral dermatitis centers around the mouth, often after topical steroids.",
+      "text": "Central facial flushing, persistent erythema, telangiectasia and papules and pustules without comedones, worsened by heat, alcohol and spicy food, is rosacea. Neurovascular dysregulation, innate immune activation (cathelicidin) and Demodex mites contribute. Phymatous changes (rhinophyma) occur in men. Treat with topical metronidazole or ivermectin and oral doxycycline. Other options: A) Acne vulgaris has comedones. C) SLE has a malar rash that spares the nasolabial folds and does not feature pustules. D) Perioral dermatitis centers around the mouth, often after topical steroids.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3389,7 +3389,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Staphylococcal exfoliative toxins)\nStaphylococcus aureus strains producing exfoliative toxins A and B cause bullous impetigo and the generalized form, staphylococcal scalded skin syndrome. The toxins are serine proteases that cleave desmoglein 1 in the stratum granulosum, so the epidermis splits superficially, with no mucosal involvement. Treat with anti-staphylococcal antibiotics. Honey-colored crust is nonbullous impetigo, caused by S. aureus or group A streptococcus.\n\nWhy not?A. Correct.\nB. TSST-1 is a superantigen causing toxic shock syndrome.\nC. Alpha-hemolysin is a pore-forming toxin, not an epidermal protease.\nD. Panton-Valentine leukocidin is linked to necrotizing skin and lung infections.",
+      "text": "Staphylococcus aureus strains producing exfoliative toxins A and B cause bullous impetigo and the generalized form, staphylococcal scalded skin syndrome. The toxins are serine proteases that cleave desmoglein 1 in the stratum granulosum, so the epidermis splits superficially, with no mucosal involvement. Treat with anti-staphylococcal antibiotics. Honey-colored crust is nonbullous impetigo, caused by S. aureus or group A streptococcus. Other options: B) TSST-1 is a superantigen causing toxic shock syndrome. C) Alpha-hemolysin is a pore-forming toxin, not an epidermal protease. D) Panton-Valentine leukocidin is linked to necrotizing skin and lung infections.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3411,7 +3411,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Tinea cruris)\nA 10% KOH preparation dissolves keratinocytes but not the fungal wall, revealing branching, septate hyphae in dermatophyte infection (Trichophyton rubrum, Epidermophyton floccosum). Tinea cruris shows an annular plaque with central clearing and an active scaly edge in the groin, sparing the scrotum. Treat with topical terbinafine or azoles. Candida shows pseudohyphae and budding yeast, and scrotal involvement.\n\nWhy not?A. Pseudohyphae and budding yeast indicate Candida.\nB. Correct.\nC. Multinucleated giant cells with viral inclusions are seen on Tzanck smear of herpesvirus lesions.\nD. Encapsulated yeast with an India ink halo is Cryptococcus.",
+      "text": "A 10% KOH preparation dissolves keratinocytes but not the fungal wall, revealing branching, septate hyphae in dermatophyte infection (Trichophyton rubrum, Epidermophyton floccosum). Tinea cruris shows an annular plaque with central clearing and an active scaly edge in the groin, sparing the scrotum. Treat with topical terbinafine or azoles. Candida shows pseudohyphae and budding yeast, and scrotal involvement. Other options: A) Pseudohyphae and budding yeast indicate Candida. C) Multinucleated giant cells with viral inclusions are seen on Tzanck smear of herpesvirus lesions. D) Encapsulated yeast with an India ink halo is Cryptococcus.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3433,7 +3433,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Tinea versicolor)\nHypopigmented macules on the trunk with spaghetti-and-meatballs (short hyphae with round yeasts) on KOH and golden-yellow Wood's lamp fluorescence indicate Malassezia furfur. The yeast makes azelaic acid, which inhibits melanocyte tyrosinase, so lesions fail to tan. It flourishes in warm, humid skin and oily areas. Treat with selenium sulfide, topical azoles or oral fluconazole; pigment returns slowly after cure.\n\nWhy not?A. Trichophyton tonsurans is a dermatophyte causing scalp ringworm with endothrix invasion.\nB. Correct.\nC. Epidermophyton floccosum causes tinea cruris and pedis, with club-shaped macroconidia.\nD. Sporothrix schenckii is dimorphic and causes lymphocutaneous nodules.",
+      "text": "Hypopigmented macules on the trunk with spaghetti-and-meatballs (short hyphae with round yeasts) on KOH and golden-yellow Wood's lamp fluorescence indicate Malassezia furfur. The yeast makes azelaic acid, which inhibits melanocyte tyrosinase, so lesions fail to tan. It flourishes in warm, humid skin and oily areas. Treat with selenium sulfide, topical azoles or oral fluconazole; pigment returns slowly after cure. Other options: A) Trichophyton tonsurans is a dermatophyte causing scalp ringworm with endothrix invasion. C) Epidermophyton floccosum causes tinea cruris and pedis, with club-shaped macroconidia. D) Sporothrix schenckii is dimorphic and causes lymphocutaneous nodules.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3455,7 +3455,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Cellulitis)\nCellulitis is a spreading infection of the dermis and subcutis that is caused mainly by group A Streptococcus (S. pyogenes) and Staphylococcus aureus, entering through breaks such as tinea pedis or leg ulcers in diabetes. Streptococci tend to cause erysipelas, a more superficial infection with a raised, sharply demarcated border. Treat with an anti-streptococcal beta-lactam, adding MRSA cover for purulent disease or risk factors.\n\nWhy not?A. Correct.\nB. Pseudomonas causes hot-tub folliculitis and infections in neutropenia or diabetic foot with puncture wounds.\nC. Clostridium perfringens causes gas gangrene, with crepitus and severe pain.\nD. Escherichia coli is an uncommon cause, mostly in immunosuppressed or diabetic wounds.",
+      "text": "Cellulitis is a spreading infection of the dermis and subcutis that is caused mainly by group A Streptococcus (S. pyogenes) and Staphylococcus aureus, entering through breaks such as tinea pedis or leg ulcers in diabetes. Streptococci tend to cause erysipelas, a more superficial infection with a raised, sharply demarcated border. Treat with an anti-streptococcal beta-lactam, adding MRSA cover for purulent disease or risk factors. Other options: B) Pseudomonas causes hot-tub folliculitis and infections in neutropenia or diabetic foot with puncture wounds. C) Clostridium perfringens causes gas gangrene, with crepitus and severe pain. D) Escherichia coli is an uncommon cause, mostly in immunosuppressed or diabetic wounds.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3477,7 +3477,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Acanthosis nigricans)\nVelvety brown plaques in the axillae and neck folds with papillomatosis and hyperkeratosis are acanthosis nigricans. Hyperinsulinemia in insulin resistance activates IGF-1 receptors on keratinocytes and fibroblasts, driving proliferation. It is a skin marker for obesity, PCOS and type 2 diabetes. Sudden onset, extensive or mucosal disease in an older adult suggests an internal malignancy, most often gastric adenocarcinoma, so evaluate when it is not typical.\n\nWhy not?A. Hypothyroidism causes dry skin and myxedema, not these plaques.\nB. Correct.\nC. Adrenal insufficiency causes diffuse hyperpigmentation from raised ACTH, mainly on pressure points and mucosa.\nD. Niacin deficiency (pellagra) causes photosensitive dermatitis, diarrhea and dementia.",
+      "text": "Velvety brown plaques in the axillae and neck folds with papillomatosis and hyperkeratosis are acanthosis nigricans. Hyperinsulinemia in insulin resistance activates IGF-1 receptors on keratinocytes and fibroblasts, driving proliferation. It is a skin marker for obesity, PCOS and type 2 diabetes. Sudden onset, extensive or mucosal disease in an older adult suggests an internal malignancy, most often gastric adenocarcinoma, so evaluate when it is not typical. Other options: A) Hypothyroidism causes dry skin and myxedema, not these plaques. C) Adrenal insufficiency causes diffuse hyperpigmentation from raised ACTH, mainly on pressure points and mucosa. D) Niacin deficiency (pellagra) causes photosensitive dermatitis, diarrhea and dementia.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3499,7 +3499,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Erythema nodosum with sarcoidosis)\nPainful shin nodules with septal panniculitis and no vasculitis are erythema nodosum, a hypersensitivity response to a trigger. Bilateral hilar adenopathy with fever and arthralgias makes the trigger sarcoidosis, and the combination is Lofgren syndrome, which usually resolves spontaneously. Other triggers are streptococcal infection, tuberculosis, inflammatory bowel disease, pregnancy and drugs. Treat with NSAIDs and treat the cause.\n\nWhy not?A. Correct.\nB. Erythema induratum of Bazin is lobular panniculitis on the calves, associated with tuberculosis.\nC. Polyarteritis nodosa is a medium-vessel vasculitis with visceral involvement.\nD. Superficial thrombophlebitis follows a palpable vein cord.",
+      "text": "Painful shin nodules with septal panniculitis and no vasculitis are erythema nodosum, a hypersensitivity response to a trigger. Bilateral hilar adenopathy with fever and arthralgias makes the trigger sarcoidosis, and the combination is Lofgren syndrome, which usually resolves spontaneously. Other triggers are streptococcal infection, tuberculosis, inflammatory bowel disease, pregnancy and drugs. Treat with NSAIDs and treat the cause. Other options: B) Erythema induratum of Bazin is lobular panniculitis on the calves, associated with tuberculosis. C) Polyarteritis nodosa is a medium-vessel vasculitis with visceral involvement. D) Superficial thrombophlebitis follows a palpable vein cord.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3521,7 +3521,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Pyoderma gangrenosum)\nA rapidly enlarging painful ulcer with a violaceous undermined border, arising from a pustule or hemorrhagic bulla, with pathergy and ulcerative colitis is pyoderma gangrenosum. It is a neutrophilic dermatosis, so it is a diagnosis of exclusion after infection is ruled out. It is also linked to Crohn disease, rheumatoid arthritis and myeloid disorders. Treat with steroids, cyclosporine or biologics, and avoid surgery or debridement, which worsens it.\n\nWhy not?A. Ecthyma gangrenosum is Pseudomonas sepsis in neutropenia, with a black eschar.\nB. Correct.\nC. Necrotizing fasciitis has severe pain out of proportion, systemic toxicity and rapid spread, and needs surgery.\nD. Sweet syndrome has tender plaques with fever and neutrophilia, without ulceration.",
+      "text": "A rapidly enlarging painful ulcer with a violaceous undermined border, arising from a pustule or hemorrhagic bulla, with pathergy and ulcerative colitis is pyoderma gangrenosum. It is a neutrophilic dermatosis, so it is a diagnosis of exclusion after infection is ruled out. It is also linked to Crohn disease, rheumatoid arthritis and myeloid disorders. Treat with steroids, cyclosporine or biologics, and avoid surgery or debridement, which worsens it. Other options: A) Ecthyma gangrenosum is Pseudomonas sepsis in neutropenia, with a black eschar. C) Necrotizing fasciitis has severe pain out of proportion, systemic toxicity and rapid spread, and needs surgery. D) Sweet syndrome has tender plaques with fever and neutrophilia, without ulceration.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3543,7 +3543,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Alopecia areata)\nAlopecia areata is a T-cell mediated autoimmune attack on anagen hair follicles after loss of follicular immune privilege. It produces round, non-scarring patches with exclamation mark hairs at the border, and nail pitting can accompany it. It is associated with atopy, thyroid disease and vitiligo. Treat with intralesional steroids, and JAK inhibitors (baricitinib) in extensive disease.\n\nWhy not?A. Correct.\nB. DHT-mediated miniaturization is androgenetic alopecia, a patterned thinning.\nC. Tinea capitis has scaling and broken hairs, and KOH is positive.\nD. Telogen effluvium is diffuse shedding 2 to 3 months after a stressor.",
+      "text": "Alopecia areata is a T-cell mediated autoimmune attack on anagen hair follicles after loss of follicular immune privilege. It produces round, non-scarring patches with exclamation mark hairs at the border, and nail pitting can accompany it. It is associated with atopy, thyroid disease and vitiligo. Treat with intralesional steroids, and JAK inhibitors (baricitinib) in extensive disease. Other options: B) DHT-mediated miniaturization is androgenetic alopecia, a patterned thinning. C) Tinea capitis has scaling and broken hairs, and KOH is positive. D) Telogen effluvium is diffuse shedding 2 to 3 months after a stressor.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3565,7 +3565,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Pemphigus vulgaris histology)\nAntibodies against desmoglein 3 (and 1) break the keratinocyte adhesion bridges, so cells round up and separate (acantholysis) just above the basal layer. The basal cells remain attached to the basement membrane like a row of tombstones. The blister roof is thin, so bullae are flaccid and erode, and the Nikolsky sign is positive. DIF shows net-like IgG, and treatment is steroids and rituximab.\n\nWhy not?A. A subepidermal blister with eosinophils is bullous pemphigoid.\nB. Correct.\nC. Microabscesses at the dermal papillae tips are dermatitis herpetiformis.\nD. Full-thickness necrosis with sparse inflammation is toxic epidermal necrolysis.",
+      "text": "Antibodies against desmoglein 3 (and 1) break the keratinocyte adhesion bridges, so cells round up and separate (acantholysis) just above the basal layer. The basal cells remain attached to the basement membrane like a row of tombstones. The blister roof is thin, so bullae are flaccid and erode, and the Nikolsky sign is positive. DIF shows net-like IgG, and treatment is steroids and rituximab. Other options: A) A subepidermal blister with eosinophils is bullous pemphigoid. C) Microabscesses at the dermal papillae tips are dermatitis herpetiformis. D) Full-thickness necrosis with sparse inflammation is toxic epidermal necrolysis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3587,7 +3587,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Bullous pemphigoid)\nTense bullae in an older adult without mucosal involvement, a negative Nikolsky sign and linear IgG and C3 along the basement membrane zone (anti-BP180 and BP230 in hemidesmosomes) are bullous pemphigoid. The split is subepidermal, so the roof is full-thickness and blisters stay tense. Treat with topical or oral steroids; certain drugs, including DPP-4 inhibitors, trigger it.\n\nWhy not?A. Pemphigus vulgaris has flaccid blisters, mucosal erosions and net-like IgG.\nB. Correct.\nC. Epidermolysis bullosa acquisita targets type VII collagen and has a different DIF pattern (u-serrated).\nD. Dermatitis herpetiformis has granular IgA in the dermal papillae.",
+      "text": "Tense bullae in an older adult without mucosal involvement, a negative Nikolsky sign and linear IgG and C3 along the basement membrane zone (anti-BP180 and BP230 in hemidesmosomes) are bullous pemphigoid. The split is subepidermal, so the roof is full-thickness and blisters stay tense. Treat with topical or oral steroids; certain drugs, including DPP-4 inhibitors, trigger it. Other options: A) Pemphigus vulgaris has flaccid blisters, mucosal erosions and net-like IgG. C) Epidermolysis bullosa acquisita targets type VII collagen and has a different DIF pattern (u-serrated). D) Dermatitis herpetiformis has granular IgA in the dermal papillae.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3609,7 +3609,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Dermatitis herpetiformis)\nIntensely pruritic grouped vesicles on extensor surfaces with granular IgA in the dermal papillae are dermatitis herpetiformis. It is the skin expression of gluten sensitivity, and the great majority have gluten-sensitive enteropathy on biopsy even if bowel symptoms are absent. IgA reacts with epidermal transglutaminase. A gluten-free diet and dapsone (check G6PD) treat it, and risk of small bowel lymphoma is raised.\n\nWhy not?A. Crohn disease is associated with other skin conditions such as pyoderma and erythema nodosum.\nB. Correct.\nC. Ulcerative colitis is associated with pyoderma gangrenosum.\nD. Whipple disease is a small bowel infection with Tropheryma whipplei.",
+      "text": "Intensely pruritic grouped vesicles on extensor surfaces with granular IgA in the dermal papillae are dermatitis herpetiformis. It is the skin expression of gluten sensitivity, and the great majority have gluten-sensitive enteropathy on biopsy even if bowel symptoms are absent. IgA reacts with epidermal transglutaminase. A gluten-free diet and dapsone (check G6PD) treat it, and risk of small bowel lymphoma is raised. Other options: A) Crohn disease is associated with other skin conditions such as pyoderma and erythema nodosum. C) Ulcerative colitis is associated with pyoderma gangrenosum. D) Whipple disease is a small bowel infection with Tropheryma whipplei.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3631,7 +3631,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Behcet syndrome)\nRecurrent oral and genital ulcers, uveitis and pathergy form Behcet syndrome, a variable-vessel vasculitis that is more common along the old Silk Road and linked to HLA-B51. Complications include retinal vasculitis causing blindness, venous thrombosis and neurologic disease. Treat with colchicine, steroids, azathioprine and TNF inhibitors.\n\nWhy not?A. Granulomatosis with polyangiitis affects the upper airway, lungs and kidneys, with c-ANCA.\nB. Correct.\nC. Henoch-Schonlein purpura has palpable purpura, arthralgia, abdominal pain and nephritis in children.\nD. Buerger disease affects distal arteries of male smokers.",
+      "text": "Recurrent oral and genital ulcers, uveitis and pathergy form Behcet syndrome, a variable-vessel vasculitis that is more common along the old Silk Road and linked to HLA-B51. Complications include retinal vasculitis causing blindness, venous thrombosis and neurologic disease. Treat with colchicine, steroids, azathioprine and TNF inhibitors. Other options: A) Granulomatosis with polyangiitis affects the upper airway, lungs and kidneys, with c-ANCA. C) Henoch-Schonlein purpura has palpable purpura, arthralgia, abdominal pain and nephritis in children. D) Buerger disease affects distal arteries of male smokers.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3653,7 +3653,7 @@
     ],
     "correctAnswer": null,
     "rationale": {
-      "text": "Answer and whyKey: None (Morbilliform drug eruption (type IV not listed))\nA benign maculopapular eruption appearing 7 to 10 days after starting an antibiotic, without fever, mucosal involvement or facial edema, is a delayed drug exanthem. It is mediated by drug-specific T cells, which is a type IV (delayed) hypersensitivity reaction. None of the four options is type IV. Type I causes urticaria or anaphylaxis within minutes to hours, type II is antibody-mediated cell destruction (hemolysis, thrombocytopenia) and type III is immune complex disease (serum sickness, vasculitis). This item needs correcting before use.\n\nWhy not?A. Type I causes urticaria and anaphylaxis within an hour, with IgE.\nB. Type II is antibody-mediated cytotoxicity, as in drug-induced hemolysis.\nC. Type III is immune-complex disease such as serum sickness, with fever and arthralgia 1 to 2 weeks after exposure.\nD. Non-immunologic histamine release causes immediate flushing and pruritus from opioids or vancomycin.",
+      "text": "Answer and whyKey: None (Morbilliform drug eruption (type IV not listed)) A benign maculopapular eruption appearing 7 to 10 days after starting an antibiotic, without fever, mucosal involvement or facial edema, is a delayed drug exanthem. It is mediated by drug-specific T cells, which is a type IV (delayed) hypersensitivity reaction. None of the four options is type IV. Type I causes urticaria or anaphylaxis within minutes to hours, type II is antibody-mediated cell destruction (hemolysis, thrombocytopenia) and type III is immune complex disease (serum sickness, vasculitis). This item needs correcting before use. Other options: A) Type I causes urticaria and anaphylaxis within an hour, with IgE. B) Type II is antibody-mediated cytotoxicity, as in drug-induced hemolysis. C) Type III is immune-complex disease such as serum sickness, with fever and arthralgia 1 to 2 weeks after exposure. D) Non-immunologic histamine release causes immediate flushing and pruritus from opioids or vancomycin.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3675,7 +3675,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (AGEP)\nHundreds of tiny sterile nonfollicular pustules on edematous erythema in the flexures, with fever and neutrophilia, beginning 1 to 4 days after starting an antibiotic, are acute generalized exanthematous pustulosis. Drug-specific T cells release IL-8 and attract neutrophils. It resolves within about two weeks of stopping the drug, with desquamation. Pustular psoriasis is the main look-alike.\n\nWhy not?A. DRESS appears 2 to 8 weeks after the drug, with eosinophilia and organ involvement.\nB. Correct.\nC. Stevens-Johnson syndrome has mucosal erosions and dusky targets.\nD. Erythema multiforme major has target lesions, not pustules.",
+      "text": "Hundreds of tiny sterile nonfollicular pustules on edematous erythema in the flexures, with fever and neutrophilia, beginning 1 to 4 days after starting an antibiotic, are acute generalized exanthematous pustulosis. Drug-specific T cells release IL-8 and attract neutrophils. It resolves within about two weeks of stopping the drug, with desquamation. Pustular psoriasis is the main look-alike. Other options: A) DRESS appears 2 to 8 weeks after the drug, with eosinophilia and organ involvement. C) Stevens-Johnson syndrome has mucosal erosions and dusky targets. D) Erythema multiforme major has target lesions, not pustules.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3697,7 +3697,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (DRESS)\nFever, a widespread rash with facial edema, lymphadenopathy, hepatitis, eosinophilia and atypical lymphocytes 2 to 8 weeks after carbamazepine, allopurinol or similar drugs is DRESS. Drug-specific T cells with reactivation of herpesviruses (HHV-6) drive it. Stop the drug and treat with systemic steroids; relapses and autoimmune sequelae can follow.\n\nWhy not?A. Correct.\nB. AGEP has pustules within days.\nC. TEN has epidermal detachment over 30% and mucosal loss.\nD. Serum sickness has fever, rash and arthralgia 1 to 2 weeks after exposure, without eosinophilia and hepatitis.",
+      "text": "Fever, a widespread rash with facial edema, lymphadenopathy, hepatitis, eosinophilia and atypical lymphocytes 2 to 8 weeks after carbamazepine, allopurinol or similar drugs is DRESS. Drug-specific T cells with reactivation of herpesviruses (HHV-6) drive it. Stop the drug and treat with systemic steroids; relapses and autoimmune sequelae can follow. Other options: B) AGEP has pustules within days. C) TEN has epidermal detachment over 30% and mucosal loss. D) Serum sickness has fever, rash and arthralgia 1 to 2 weeks after exposure, without eosinophilia and hepatitis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3719,7 +3719,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Toxic epidermal necrolysis)\nAllopurinol (HLA-B*58:01) is a classic trigger. Painful conjunctivitis, positive Nikolsky sign and detachment of 42% of the body surface with full-thickness necrosis is toxic epidermal necrolysis (over 30%). Cytotoxic T cells and granulysin kill keratinocytes. Stop the drug and give supportive burn-unit care, with attention to eyes, fluids and infection.\n\nWhy not?A. SJS has detachment under 10%.\nB. Correct.\nC. Overlap syndrome has detachment of 10 to 30%.\nD. Staphylococcal scalded skin has superficial splits without mucosal disease, mostly in infants.",
+      "text": "Allopurinol (HLA-B*58:01) is a classic trigger. Painful conjunctivitis, positive Nikolsky sign and detachment of 42% of the body surface with full-thickness necrosis is toxic epidermal necrolysis (over 30%). Cytotoxic T cells and granulysin kill keratinocytes. Stop the drug and give supportive burn-unit care, with attention to eyes, fluids and infection. Other options: A) SJS has detachment under 10%. C) Overlap syndrome has detachment of 10 to 30%. D) Staphylococcal scalded skin has superficial splits without mucosal disease, mostly in infants.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3741,7 +3741,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (SCORTEN)\nSCORTEN scores seven risk factors, one point each, measured in the first 24 hours: age over 40, heart rate over 120, cancer or hematologic malignancy, body surface area detached over 10%, serum urea above 28 mg/dL, glucose above 252 mg/dL and bicarbonate below 20 mEq/L. Predicted mortality rises from about 3% at 0 to 1 points to over 90% at 5 or more. The stem says TBSA over 30%, but the real SCORTEN threshold is over 10%.\n\nWhy not?A. APACHE II is a general ICU illness severity score.\nB. Correct.\nC. SOFA tracks organ failure in sepsis.\nD. Rockall predicts outcome in upper gastrointestinal bleeding.",
+      "text": "SCORTEN scores seven risk factors, one point each, measured in the first 24 hours: age over 40, heart rate over 120, cancer or hematologic malignancy, body surface area detached over 10%, serum urea above 28 mg/dL, glucose above 252 mg/dL and bicarbonate below 20 mEq/L. Predicted mortality rises from about 3% at 0 to 1 points to over 90% at 5 or more. The stem says TBSA over 30%, but the real SCORTEN threshold is over 10%. Other options: A) APACHE II is a general ICU illness severity score. C) SOFA tracks organ failure in sepsis. D) Rockall predicts outcome in upper gastrointestinal bleeding.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3763,7 +3763,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Skin dimpling in breast cancer)\nCooper ligaments are fibrous bands that run from the deep fascia through the breast to the dermis. Invasive cancer provokes desmoplasia, which shortens these ligaments and pulls the skin inward, producing dimpling. Nipple retraction results from fibrosis of the lactiferous ducts, and fixation to the muscle is checked by contracting the pectoralis. Dermal lymphatic invasion causes peau d'orange.\n\nWhy not?A. Lactiferous duct involvement causes nipple retraction, not skin dimpling.\nB. Correct.\nC. Pectoral fascia invasion causes fixation to the chest wall.\nD. Camper fascia is a superficial abdominal fascia, not breast ligament.",
+      "text": "Cooper ligaments are fibrous bands that run from the deep fascia through the breast to the dermis. Invasive cancer provokes desmoplasia, which shortens these ligaments and pulls the skin inward, producing dimpling. Nipple retraction results from fibrosis of the lactiferous ducts, and fixation to the muscle is checked by contracting the pectoralis. Dermal lymphatic invasion causes peau d'orange. Other options: A) Lactiferous duct involvement causes nipple retraction, not skin dimpling. C) Pectoral fascia invasion causes fixation to the chest wall. D) Camper fascia is a superficial abdominal fascia, not breast ligament.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3785,7 +3785,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Fibroadenoma)\nA mobile, firm, rubbery, painless, well-circumscribed mass in a young woman with a smooth oval hypoechoic mass and biopsy showing stromal and epithelial proliferation is fibroadenoma. It is the most common benign breast tumor and responds to estrogen (growth in pregnancy). Management is observation, with excision for rapid growth or size over 3 cm. Phyllodes tumors are larger with leaf-like clefts and cellular stroma.\n\nWhy not?A. Correct.\nB. Phyllodes tumor grows rapidly and has a more cellular stroma.\nC. Intraductal papilloma causes bloody nipple discharge.\nD. Invasive ductal carcinoma is hard, irregular and fixed.",
+      "text": "A mobile, firm, rubbery, painless, well-circumscribed mass in a young woman with a smooth oval hypoechoic mass and biopsy showing stromal and epithelial proliferation is fibroadenoma. It is the most common benign breast tumor and responds to estrogen (growth in pregnancy). Management is observation, with excision for rapid growth or size over 3 cm. Phyllodes tumors are larger with leaf-like clefts and cellular stroma. Other options: B) Phyllodes tumor grows rapidly and has a more cellular stroma. C) Intraductal papilloma causes bloody nipple discharge. D) Invasive ductal carcinoma is hard, irregular and fixed.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3807,7 +3807,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Bloody nipple discharge)\nSpontaneous, unilateral, single-duct bloody discharge without a mass is most often caused by a solitary intraductal papilloma, a fibrovascular tumor inside a large duct near the nipple. Work up with imaging and duct excision, as intraductal carcinoma (DCIS) is the key concern. Duct ectasia gives thick multiduct discharge, and fibrocystic change gives bilateral clear or green discharge.\n\nWhy not?A. Duct ectasia causes sticky greenish discharge from several ducts.\nB. Correct.\nC. Fibrocystic changes cause cyclical pain and cysts.\nD. Fat necrosis presents as a firm mass after trauma.",
+      "text": "Spontaneous, unilateral, single-duct bloody discharge without a mass is most often caused by a solitary intraductal papilloma, a fibrovascular tumor inside a large duct near the nipple. Work up with imaging and duct excision, as intraductal carcinoma (DCIS) is the key concern. Duct ectasia gives thick multiduct discharge, and fibrocystic change gives bilateral clear or green discharge. Other options: A) Duct ectasia causes sticky greenish discharge from several ducts. C) Fibrocystic changes cause cyclical pain and cysts. D) Fat necrosis presents as a firm mass after trauma.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3829,7 +3829,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Mammary duct ectasia)\nDilated subareolar ducts filled with thick secretion and lipid-laden macrophages, with periductal inflammation and calcifications, in a multiparous older woman with cheesy bilateral discharge and nipple retraction is mammary duct ectasia (plasma cell mastitis). The inflammation can be granulomatous and mimic carcinoma through retraction. Granulomatous mastitis typically affects younger, parous women with a painful mass and abscesses. Treat with symptom care and duct excision if recurrent.\n\nWhy not?A. Intraductal papilloma has bloody single-duct discharge.\nB. Correct.\nC. Granulomatous mastitis presents with a firm tender mass and lobulocentric granulomas in younger women.\nD. Paget disease is an eczematous nipple lesion with intraepidermal malignant cells.",
+      "text": "Dilated subareolar ducts filled with thick secretion and lipid-laden macrophages, with periductal inflammation and calcifications, in a multiparous older woman with cheesy bilateral discharge and nipple retraction is mammary duct ectasia (plasma cell mastitis). The inflammation can be granulomatous and mimic carcinoma through retraction. Granulomatous mastitis typically affects younger, parous women with a painful mass and abscesses. Treat with symptom care and duct excision if recurrent. Other options: A) Intraductal papilloma has bloody single-duct discharge. C) Granulomatous mastitis presents with a firm tender mass and lobulocentric granulomas in younger women. D) Paget disease is an eczematous nipple lesion with intraepidermal malignant cells.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3851,7 +3851,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (Fat necrosis of the breast)\nTrauma (seatbelt injury, surgery) can damage fat, which forms a firm, painful mass that can mimic cancer on imaging. Histology shows foamy macrophages, multinucleated giant cells, lipid vacuoles and later fibrosis with dystrophic calcification. It needs no treatment beyond observation, but biopsy excludes carcinoma when imaging is suspicious.\n\nWhy not?A. Correct.\nB. Fibrocystic change shows cysts, adenosis and fibrosis without a traumatic history.\nC. Invasive lobular carcinoma shows single-file cells.\nD. Mastitis shows neutrophils and abscess, usually with lactation.",
+      "text": "Trauma (seatbelt injury, surgery) can damage fat, which forms a firm, painful mass that can mimic cancer on imaging. Histology shows foamy macrophages, multinucleated giant cells, lipid vacuoles and later fibrosis with dystrophic calcification. It needs no treatment beyond observation, but biopsy excludes carcinoma when imaging is suspicious. Other options: B) Fibrocystic change shows cysts, adenosis and fibrosis without a traumatic history. C) Invasive lobular carcinoma shows single-file cells. D) Mastitis shows neutrophils and abscess, usually with lactation.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3873,7 +3873,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Benign breast changes and cancer risk)\nCyclic bilateral mastalgia with nodularity and simple cysts is fibrocystic change. Nonproliferative changes (simple cysts, apocrine metaplasia, mild hyperplasia, fibrosis) carry no increased risk of carcinoma. Proliferative disease without atypia (sclerosing adenosis, usual ductal hyperplasia, complex fibroadenoma, papilloma) raises risk slightly (about 1.5 to 2 times). Atypical ductal or lobular hyperplasia raises risk about 4 to 5 times.\n\nWhy not?A. Sclerosing adenosis is proliferative disease without atypia, with a small increase in risk.\nB. Correct. Simple cysts and apocrine metaplasia are nonproliferative.\nC. Atypical ductal hyperplasia raises risk about 4 to 5 times.\nD. Atypical lobular hyperplasia raises risk about 4 to 5 times.",
+      "text": "Cyclic bilateral mastalgia with nodularity and simple cysts is fibrocystic change. Nonproliferative changes (simple cysts, apocrine metaplasia, mild hyperplasia, fibrosis) carry no increased risk of carcinoma. Proliferative disease without atypia (sclerosing adenosis, usual ductal hyperplasia, complex fibroadenoma, papilloma) raises risk slightly (about 1.5 to 2 times). Atypical ductal or lobular hyperplasia raises risk about 4 to 5 times. Other options: A) Sclerosing adenosis is proliferative disease without atypia, with a small increase in risk. C) Atypical ductal hyperplasia raises risk about 4 to 5 times. D) Atypical lobular hyperplasia raises risk about 4 to 5 times.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3895,7 +3895,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Radial scar)\nA radial scar (complex sclerosing lesion) has a central fibroelastotic core with radiating ducts and tubules, and looks stellate on mammography, so it mimics carcinoma. The key distinction on histology is that benign tubules keep a two-layer lining (inner epithelium and outer myoepithelial cells), while invasive carcinoma lacks the myoepithelial layer. Immunostains for p63, calponin or SMMHC show the myoepithelium. It carries a small increase in cancer risk and is usually excised.\n\nWhy not?A. Absence of the myoepithelial layer indicates invasive carcinoma.\nB. Correct.\nC. High mitotic rate and necrosis point to malignancy.\nD. Monomorphic single-file invasion describes lobular carcinoma.",
+      "text": "A radial scar (complex sclerosing lesion) has a central fibroelastotic core with radiating ducts and tubules, and looks stellate on mammography, so it mimics carcinoma. The key distinction on histology is that benign tubules keep a two-layer lining (inner epithelium and outer myoepithelial cells), while invasive carcinoma lacks the myoepithelial layer. Immunostains for p63, calponin or SMMHC show the myoepithelium. It carries a small increase in cancer risk and is usually excised. Other options: A) Absence of the myoepithelial layer indicates invasive carcinoma. C) High mitotic rate and necrosis point to malignancy. D) Monomorphic single-file invasion describes lobular carcinoma.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3917,7 +3917,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (DCIS)\nClustered pleomorphic microcalcifications without a mass, with malignant ductal cells filling the lumen and the basement membrane intact, is ductal carcinoma in situ. Necrosis in the center (comedo type) calcifies. It is non-invasive, but can progress to invasive ductal carcinoma if untreated. Treat with lumpectomy and radiation, or mastectomy, with endocrine therapy if ER positive.\n\nWhy not?A. Lobular carcinoma in situ is usually an incidental finding without calcifications and is a risk marker.\nB. Correct.\nC. Invasive ductal carcinoma breaks through the basement membrane.\nD. Sclerosing adenosis is benign.",
+      "text": "Clustered pleomorphic microcalcifications without a mass, with malignant ductal cells filling the lumen and the basement membrane intact, is ductal carcinoma in situ. Necrosis in the center (comedo type) calcifies. It is non-invasive, but can progress to invasive ductal carcinoma if untreated. Treat with lumpectomy and radiation, or mastectomy, with endocrine therapy if ER positive. Other options: A) Lobular carcinoma in situ is usually an incidental finding without calcifications and is a risk marker. C) Invasive ductal carcinoma breaks through the basement membrane. D) Sclerosing adenosis is benign.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3939,7 +3939,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Invasive ductal carcinoma)\nInvasive ductal carcinoma, not otherwise specified, is the most common breast cancer (about 75%). Malignant cords and nests in a desmoplastic stroma produce the hard, fixed mass. It spreads to axillary nodes, and to bone, lung, liver and brain. Prognosis depends on size, nodal status, grade and receptor status (ER, PR, HER2). Special types such as lobular, mucinous, medullary and tubular carcinoma are less common.\n\nWhy not?A. Invasive lobular carcinoma is the second most common, at about 10%.\nB. Correct.\nC. Medullary carcinoma is rare and often BRCA1 associated.\nD. Mucinous carcinoma is rare and has a better prognosis.",
+      "text": "Invasive ductal carcinoma, not otherwise specified, is the most common breast cancer (about 75%). Malignant cords and nests in a desmoplastic stroma produce the hard, fixed mass. It spreads to axillary nodes, and to bone, lung, liver and brain. Prognosis depends on size, nodal status, grade and receptor status (ER, PR, HER2). Special types such as lobular, mucinous, medullary and tubular carcinoma are less common. Other options: A) Invasive lobular carcinoma is the second most common, at about 10%. C) Medullary carcinoma is rare and often BRCA1 associated. D) Mucinous carcinoma is rare and has a better prognosis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3961,7 +3961,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Invasive lobular carcinoma)\nDyscohesive cells in single files with E-cadherin loss (CDH1 mutation or methylation) are invasive lobular carcinoma. Without E-cadherin the cells do not hold together, so they infiltrate diffusely with ill-defined thickening and are often missed on mammography. It is often multifocal, bilateral and ER positive, and spreads to unusual sites such as the peritoneum, GI tract and ovary.\n\nWhy not?A. Invasive ductal carcinoma keeps E-cadherin and forms nests and glands.\nB. Correct.\nC. Tubular carcinoma forms well-formed angulated glands.\nD. Metaplastic carcinoma has squamous or spindle cell elements.",
+      "text": "Dyscohesive cells in single files with E-cadherin loss (CDH1 mutation or methylation) are invasive lobular carcinoma. Without E-cadherin the cells do not hold together, so they infiltrate diffusely with ill-defined thickening and are often missed on mammography. It is often multifocal, bilateral and ER positive, and spreads to unusual sites such as the peritoneum, GI tract and ovary. Other options: A) Invasive ductal carcinoma keeps E-cadherin and forms nests and glands. C) Tubular carcinoma forms well-formed angulated glands. D) Metaplastic carcinoma has squamous or spindle cell elements.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -3983,7 +3983,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Inflammatory breast carcinoma)\nRapid erythema, swelling and peau d'orange of the breast over weeks, with tumor emboli in dermal lymphatics, is inflammatory breast carcinoma (T4d). Lymphatic obstruction causes the edema. It is aggressive and often lacks a discrete mass. It is distinguished from mastitis by no response to antibiotics and by the biopsy. Treat with neoadjuvant chemotherapy, then mastectomy and radiation.\n\nWhy not?A. Acute bacterial mastitis occurs in lactation and improves with antibiotics.\nB. Correct.\nC. Paget disease is a nipple lesion with intraepidermal malignant cells.\nD. Duct ectasia causes retraction and discharge, not rapid swelling.",
+      "text": "Rapid erythema, swelling and peau d'orange of the breast over weeks, with tumor emboli in dermal lymphatics, is inflammatory breast carcinoma (T4d). Lymphatic obstruction causes the edema. It is aggressive and often lacks a discrete mass. It is distinguished from mastitis by no response to antibiotics and by the biopsy. Treat with neoadjuvant chemotherapy, then mastectomy and radiation. Other options: A) Acute bacterial mastitis occurs in lactation and improves with antibiotics. C) Paget disease is a nipple lesion with intraepidermal malignant cells. D) Duct ectasia causes retraction and discharge, not rapid swelling.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4005,7 +4005,7 @@
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "Answer and whyKey: D (Triple-negative breast cancer)\nER-negative, PR-negative and HER2-negative (score 0) defines triple-negative breast cancer, which commonly arises in BRCA1 carriers and corresponds to the basal-like subtype. It is often high grade, with early recurrence and visceral spread. It does not respond to endocrine or HER2-directed treatment, so chemotherapy is the mainstay, with immunotherapy or PARP inhibitors for selected patients.\n\nWhy not?A. Luminal A is ER positive and HER2 negative with low proliferation.\nB. Luminal B is ER positive with higher proliferation, with or without HER2.\nC. HER2-enriched is HER2 positive and ER negative.\nD. Correct.",
+      "text": "ER-negative, PR-negative and HER2-negative (score 0) defines triple-negative breast cancer, which commonly arises in BRCA1 carriers and corresponds to the basal-like subtype. It is often high grade, with early recurrence and visceral spread. It does not respond to endocrine or HER2-directed treatment, so chemotherapy is the mainstay, with immunotherapy or PARP inhibitors for selected patients. Other options: A) Luminal A is ER positive and HER2 negative with low proliferation. B) Luminal B is ER positive with higher proliferation, with or without HER2. C) HER2-enriched is HER2 positive and ER negative.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4027,7 +4027,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Male breast cancer risk)\nBRCA2 mutations carry the greatest relative risk for male breast cancer, with a lifetime risk of about 6 to 8%, far more than BRCA1 (around 1%). Other risks are Klinefelter syndrome, estrogen excess (liver disease, obesity) and radiation. Male cancers are usually ER positive, and an eccentric subareolar mass with nipple retraction is the classic presentation. Gynecomastia, in contrast, is a symmetrical central tender enlargement.\n\nWhy not?A. BRCA1 mutations carry a smaller increase in men.\nB. Correct.\nC. TP53 mutations (Li-Fraumeni) raise risk but less than BRCA2.\nD. CHEK2 raises risk modestly.",
+      "text": "BRCA2 mutations carry the greatest relative risk for male breast cancer, with a lifetime risk of about 6 to 8%, far more than BRCA1 (around 1%). Other risks are Klinefelter syndrome, estrogen excess (liver disease, obesity) and radiation. Male cancers are usually ER positive, and an eccentric subareolar mass with nipple retraction is the classic presentation. Gynecomastia, in contrast, is a symmetrical central tender enlargement. Other options: A) BRCA1 mutations carry a smaller increase in men. C) TP53 mutations (Li-Fraumeni) raise risk but less than BRCA2. D) CHEK2 raises risk modestly.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4049,7 +4049,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Answer and whyKey: C (Lobar consolidation)\nRusty sputum and fever suggest pneumococcal lobar pneumonia, in which alveoli fill with exudate. Solid lung conducts sound better, so tactile fremitus and vocal resonance increase, percussion is dull and breath sounds are bronchial. Pleural effusion and pneumothorax separate the lung from the chest wall, and atelectasis reduces breath sounds if the bronchus is blocked.\n\nWhy not?A. Pleural effusion gives dullness with decreased fremitus and breath sounds.\nB. Pneumothorax gives hyperresonance and absent breath sounds.\nC. Correct.\nD. Atelectasis with a plugged bronchus gives decreased fremitus and diminished sounds.",
+      "text": "Rusty sputum and fever suggest pneumococcal lobar pneumonia, in which alveoli fill with exudate. Solid lung conducts sound better, so tactile fremitus and vocal resonance increase, percussion is dull and breath sounds are bronchial. Pleural effusion and pneumothorax separate the lung from the chest wall, and atelectasis reduces breath sounds if the bronchus is blocked. Other options: A) Pleural effusion gives dullness with decreased fremitus and breath sounds. B) Pneumothorax gives hyperresonance and absent breath sounds. D) Atelectasis with a plugged bronchus gives decreased fremitus and diminished sounds.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4071,7 +4071,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Squamous cell carcinoma of the lung)\nA central hilar mass in a heavy smoker with keratin pearls, intercellular bridges and p40 and p63 positivity is squamous cell carcinoma. It arises from metaplastic bronchial epithelium and can cavitate. It secretes PTHrP, causing hypercalcemia. Adenocarcinoma is peripheral and TTF-1 positive; small cell cancer is neuroendocrine marker positive.\n\nWhy not?A. Adenocarcinoma is peripheral and TTF-1 and Napsin A positive.\nB. Correct.\nC. Small cell carcinoma shows small blue cells with chromogranin and synaptophysin.\nD. Large cell carcinoma lacks differentiation markers.",
+      "text": "A central hilar mass in a heavy smoker with keratin pearls, intercellular bridges and p40 and p63 positivity is squamous cell carcinoma. It arises from metaplastic bronchial epithelium and can cavitate. It secretes PTHrP, causing hypercalcemia. Adenocarcinoma is peripheral and TTF-1 positive; small cell cancer is neuroendocrine marker positive. Other options: A) Adenocarcinoma is peripheral and TTF-1 and Napsin A positive. C) Small cell carcinoma shows small blue cells with chromogranin and synaptophysin. D) Large cell carcinoma lacks differentiation markers.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4093,7 +4093,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (EGFR in lung adenocarcinoma)\nMucin-producing acinar and papillary adenocarcinoma with TTF-1 and Napsin A positivity in a female non-smoker is where EGFR mutations (exon 19 deletion, L858R) are most frequent, particularly in Asian women, and they respond to EGFR inhibitors. Across all patients in Western series KRAS mutations are the most common (about 25 to 30%), but they occur mainly in smokers and have no early targeted therapy. ALK rearrangements occur in young non-smokers, at a few percent. BRAF V600E is uncommon.\n\nWhy not?A. Correct for a non-smoking woman.\nB. KRAS is the most common mutation overall, but in smokers.\nC. ALK translocations are less common (about 5%).\nD. BRAF V600E is found in about 2%.",
+      "text": "Mucin-producing acinar and papillary adenocarcinoma with TTF-1 and Napsin A positivity in a female non-smoker is where EGFR mutations (exon 19 deletion, L858R) are most frequent, particularly in Asian women, and they respond to EGFR inhibitors. Across all patients in Western series KRAS mutations are the most common (about 25 to 30%), but they occur mainly in smokers and have no early targeted therapy. ALK rearrangements occur in young non-smokers, at a few percent. BRAF V600E is uncommon. Other options: B) KRAS is the most common mutation overall, but in smokers. C) ALK translocations are less common (about 5%). D) BRAF V600E is found in about 2%.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4115,7 +4115,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Small cell lung carcinoma)\nSmall round blue cells with scant cytoplasm, salt-and-pepper chromatin, nuclear molding and chromogranin and synaptophysin positivity are small cell lung carcinoma, a neuroendocrine tumor from Kulchitsky cells that is strongly linked to smoking, arises centrally and spreads early. It is chemoradiation sensitive and causes paraneoplastic syndromes (SIADH, ectopic ACTH, Lambert-Eaton).\n\nWhy not?A. Squamous carcinoma has keratin and intercellular bridges.\nB. Correct.\nC. Carcinoid shows uniform cells with low mitoses and is more indolent.\nD. Adenocarcinoma shows glands and mucin.",
+      "text": "Small round blue cells with scant cytoplasm, salt-and-pepper chromatin, nuclear molding and chromogranin and synaptophysin positivity are small cell lung carcinoma, a neuroendocrine tumor from Kulchitsky cells that is strongly linked to smoking, arises centrally and spreads early. It is chemoradiation sensitive and causes paraneoplastic syndromes (SIADH, ectopic ACTH, Lambert-Eaton). Other options: A) Squamous carcinoma has keratin and intercellular bridges. C) Carcinoid shows uniform cells with low mitoses and is more indolent. D) Adenocarcinoma shows glands and mucin.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4137,7 +4137,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (SIADH)\nHyponatremia with low serum osmolality, inappropriately high urine osmolality (above 100) and euvolemia is SIADH, which small cell lung carcinoma causes by ectopic ADH secretion. Confusion comes from brain cell swelling. Treat with fluid restriction, hypertonic saline for severe symptoms with slow correction (no more than 8 mEq/L per day) to avoid osmotic demyelination, and tolvaptan if needed.\n\nWhy not?A. Ectopic ACTH causes hypokalemic alkalosis and Cushing features.\nB. Correct.\nC. Hypercalcemia of malignancy causes polyuria and constipation.\nD. Carcinoid syndrome causes flushing and diarrhea.",
+      "text": "Hyponatremia with low serum osmolality, inappropriately high urine osmolality (above 100) and euvolemia is SIADH, which small cell lung carcinoma causes by ectopic ADH secretion. Confusion comes from brain cell swelling. Treat with fluid restriction, hypertonic saline for severe symptoms with slow correction (no more than 8 mEq/L per day) to avoid osmotic demyelination, and tolvaptan if needed. Other options: A) Ectopic ACTH causes hypokalemic alkalosis and Cushing features. C) Hypercalcemia of malignancy causes polyuria and constipation. D) Carcinoid syndrome causes flushing and diarrhea.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4159,7 +4159,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Answer and whyKey: A (PTHrP hypercalcemia)\nHypercalcemia with suppressed PTH in squamous cell carcinoma is caused by tumor secretion of PTH-related protein, which acts on the PTH receptor to resorb bone and retain calcium. Symptoms: confusion, constipation, polyuria and dehydration. Treat with saline, zoledronic acid or denosumab, and calcitonin for rapid effect. Lymphomas can raise calcium through calcitriol.\n\nWhy not?A. Correct.\nB. Calcitonin lowers calcium and is secreted by medullary thyroid cancer.\nC. 1,25-dihydroxyvitamin D is made by granulomas and lymphomas, with PTH suppressed but not in squamous cancer.\nD. Erythropoietin causes polycythemia (renal cell and liver cancers).",
+      "text": "Hypercalcemia with suppressed PTH in squamous cell carcinoma is caused by tumor secretion of PTH-related protein, which acts on the PTH receptor to resorb bone and retain calcium. Symptoms: confusion, constipation, polyuria and dehydration. Treat with saline, zoledronic acid or denosumab, and calcitonin for rapid effect. Lymphomas can raise calcium through calcitriol. Other options: B) Calcitonin lowers calcium and is secreted by medullary thyroid cancer. C) 1,25-dihydroxyvitamin D is made by granulomas and lymphomas, with PTH suppressed but not in squamous cancer. D) Erythropoietin causes polycythemia (renal cell and liver cancers).",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4181,7 +4181,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Pancoast tumor)\nAn apical (superior sulcus) lung mass invading the cervical sympathetic chain and the lower brachial plexus gives Horner syndrome (ptosis, miosis, anhidrosis) and C8-T1 shoulder and arm pain, which is Pancoast syndrome. Most are squamous or adenocarcinoma. Treat with chemoradiation, then surgery if resectable.\n\nWhy not?A. SVC syndrome gives facial edema and venous distension.\nB. Correct.\nC. Thoracic outlet syndrome gives arm symptoms without Horner syndrome or an apical mass.\nD. Carotid dissection gives painful Horner syndrome without brachial plexus pain or an apical mass.",
+      "text": "An apical (superior sulcus) lung mass invading the cervical sympathetic chain and the lower brachial plexus gives Horner syndrome (ptosis, miosis, anhidrosis) and C8-T1 shoulder and arm pain, which is Pancoast syndrome. Most are squamous or adenocarcinoma. Treat with chemoradiation, then surgery if resectable. Other options: A) SVC syndrome gives facial edema and venous distension. C) Thoracic outlet syndrome gives arm symptoms without Horner syndrome or an apical mass. D) Carotid dissection gives painful Horner syndrome without brachial plexus pain or an apical mass.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4203,7 +4203,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (SVC syndrome)\nFacial and neck swelling, orthopnea and dilated chest wall veins in a lung cancer patient is SVC syndrome, with obstruction of the thin-walled SVC by a right-sided mass (small cell, squamous), lymphoma or a catheter thrombus. Pemberton sign, facial plethora on arm elevation, supports it. Treat with oxygen, steroids and radiation or chemotherapy (small cell is sensitive), with stenting for rapid relief.\n\nWhy not?A. Subclavian thrombosis causes unilateral arm swelling.\nB. Correct.\nC. Cardiac tamponade has Beck triad and pulsus paradoxus.\nD. Pulmonary embolism does not cause venous congestion of the head.",
+      "text": "Facial and neck swelling, orthopnea and dilated chest wall veins in a lung cancer patient is SVC syndrome, with obstruction of the thin-walled SVC by a right-sided mass (small cell, squamous), lymphoma or a catheter thrombus. Pemberton sign, facial plethora on arm elevation, supports it. Treat with oxygen, steroids and radiation or chemotherapy (small cell is sensitive), with stenting for rapid relief. Other options: A) Subclavian thrombosis causes unilateral arm swelling. C) Cardiac tamponade has Beck triad and pulsus paradoxus. D) Pulmonary embolism does not cause venous congestion of the head.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4225,7 +4225,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Lambert-Eaton myasthenic syndrome)\nAntibodies against presynaptic P/Q-type voltage-gated calcium channels reduce acetylcholine release. Proximal leg weakness that improves briefly after repeated contraction (facilitation) is the hallmark, with depressed reflexes and dry mouth. It is a paraneoplastic syndrome of small cell carcinoma, and high-frequency repetitive stimulation shows an incremental response. Treat with 3,4-diaminopyridine and the tumor. Myasthenia gravis weakens with repetition.\n\nWhy not?A. Myasthenia gravis targets postsynaptic AChR, with fatigable weakness and ocular signs.\nB. Correct.\nC. Polymyositis has high CK and no improvement with exercise.\nD. Guillain-Barre is an ascending demyelinating neuropathy.",
+      "text": "Antibodies against presynaptic P/Q-type voltage-gated calcium channels reduce acetylcholine release. Proximal leg weakness that improves briefly after repeated contraction (facilitation) is the hallmark, with depressed reflexes and dry mouth. It is a paraneoplastic syndrome of small cell carcinoma, and high-frequency repetitive stimulation shows an incremental response. Treat with 3,4-diaminopyridine and the tumor. Myasthenia gravis weakens with repetition. Other options: A) Myasthenia gravis targets postsynaptic AChR, with fatigable weakness and ocular signs. C) Polymyositis has high CK and no improvement with exercise. D) Guillain-Barre is an ascending demyelinating neuropathy.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4247,7 +4247,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Malignant mesothelioma)\nShipyard and insulation work causes asbestos exposure, with a latency of 20 to 40 years before mesothelioma. Nodular pleural thickening with effusion, and tumor cells positive for calretinin and WT-1, confirm it. Asbestos also causes plaques, asbestosis and lung cancer. Silica, beryllium and coal dust cause other pneumoconioses without a link to mesothelioma.\n\nWhy not?A. Silica causes silicosis and increases TB risk.\nB. Correct.\nC. Beryllium causes granulomatous berylliosis.\nD. Coal dust causes anthracosis and progressive massive fibrosis.",
+      "text": "Shipyard and insulation work causes asbestos exposure, with a latency of 20 to 40 years before mesothelioma. Nodular pleural thickening with effusion, and tumor cells positive for calretinin and WT-1, confirm it. Asbestos also causes plaques, asbestosis and lung cancer. Silica, beryllium and coal dust cause other pneumoconioses without a link to mesothelioma. Other options: A) Silica causes silicosis and increases TB risk. C) Beryllium causes granulomatous berylliosis. D) Coal dust causes anthracosis and progressive massive fibrosis.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4269,7 +4269,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Answer and whyKey: C (N2 nodal stage)\nIn TNM 8th edition, N0 is no nodal disease, N1 is ipsilateral peribronchial or hilar nodes, N2 is ipsilateral mediastinal or subcarinal nodes, and N3 is contralateral mediastinal or hilar or any supraclavicular nodes. N2 disease is stage IIIA or higher, and treatment is usually chemoradiation with or without immunotherapy, with surgery for selected patients. N3 is unresectable.\n\nWhy not?A. N0 means no regional nodes.\nB. N1 is ipsilateral peribronchial or hilar.\nC. Correct.\nD. N3 is contralateral or supraclavicular.",
+      "text": "In TNM 8th edition, N0 is no nodal disease, N1 is ipsilateral peribronchial or hilar nodes, N2 is ipsilateral mediastinal or subcarinal nodes, and N3 is contralateral mediastinal or hilar or any supraclavicular nodes. N2 disease is stage IIIA or higher, and treatment is usually chemoradiation with or without immunotherapy, with surgery for selected patients. N3 is unresectable. Other options: A) N0 means no regional nodes. B) N1 is ipsilateral peribronchial or hilar. D) N3 is contralateral or supraclavicular.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
@@ -4291,7 +4291,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Answer and whyKey: B (Predicted postoperative FEV1)\nppo-FEV1 estimates lung function after resection by scaling the preoperative FEV1 by the proportion of functioning lung that remains. The traditional safe cutoff is above 40% of predicted (and above 0.8 L). Current ERS/ESTS and ACCP guidelines are more nuanced: above 60% (with DLCO above 60%) is low risk, 30 to 60% needs exercise testing, and below 30% is high risk. This patient, at 52%, would need exercise testing under current guidance. The keyed answer reflects the older 40% rule.\n\nWhy not?A. 20% is too low and would risk respiratory failure.\nB. Correct under the traditional 40% rule (current guidance uses 30% and 60% bands).\nC. 70% is stricter than any standard cutoff.\nD. 85% would exclude almost every patient.",
+      "text": "ppo-FEV1 estimates lung function after resection by scaling the preoperative FEV1 by the proportion of functioning lung that remains. The traditional safe cutoff is above 40% of predicted (and above 0.8 L). Current ERS/ESTS and ACCP guidelines are more nuanced: above 60% (with DLCO above 60%) is low risk, 30 to 60% needs exercise testing, and below 30% is high risk. This patient, at 52%, would need exercise testing under current guidance. The keyed answer reflects the older 40% rule. Other options: A) 20% is too low and would risk respiratory failure. C) 70% is stricter than any standard cutoff. D) 85% would exclude almost every patient.",
       "images": []
     },
     "source": "MD206 Exam 2: Second Shifting Examination",
