@@ -6298,5 +6298,2105 @@
     "tags": [
       "Week 5"
     ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-001",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which intestinal apical membrane transporter is responsible for absorbing non-heme ferrous iron (Fe2+) into enterocytes, and which systemic peptide hormone downregulates its basolateral exporter ferroportin during inflammatory states?",
+    "questionImage": null,
+    "options": [
+      "DMT1; Hepcidin",
+      "Ferroportin; Transferrin",
+      "Transferrin; Ferritin",
+      "HFE protein; Apoferritin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: DMT1; Hepcidin. DMT1 (Divalent Metal Transporter 1) absorbs luminal Fe2+ across the apical membrane. Hepcidin, an acute-phase reactant produced by the liver, binds ferroportin on the basolateral membrane, inducing its internalization and lysosomal degradation to block iron export.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-002",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A 42-year-old female with heavy menstrual bleeding presents with severe microcytic hypochromic anemia (Hb 6.2 g/dL). Oral ferrous sulfate causes intolerable epigastric pain and constipation. Which intravenous iron formulation carries the highest historical risk of severe anaphylactic reactions, requiring a test dose prior to full infusion?",
+    "questionImage": null,
+    "options": [
+      "Iron dextran",
+      "Ferric carboxymaltose",
+      "Ferumoxytol",
+      "Iron sucrose"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Iron dextran. High-molecular-weight Iron Dextran carries a significant risk of dextran-induced anaphylactic hypersensitivity reactions and mandates a test dose prior to administration.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-003",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A 4-year-old child accidentally ingests a full bottle of his mother's prenatal iron supplements. He presents with severe hemorrhagic gastroenteritis, abdominal pain, and metabolic acidosis. Which specific iron-chelating agent is indicated for acute parenteral decontamination?",
+    "questionImage": null,
+    "options": [
+      "Deferasirox",
+      "Penicillamine",
+      "Deferiprone",
+      "Deferoxamine"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Deferoxamine. Deferoxamine is an intravenous/subcutaneous iron chelator indicated for acute iron poisoning and systemic iron overload. Deferasirox and Deferiprone are oral chelators used in chronic overload.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-004",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A 65-year-old strict vegan presents with fatigue, paresthesias in a stocking-glove distribution, ataxia, and loss of vibratory/position sense. Peripheral blood smear reveals hypersegmented neutrophils and macrocytes (MCV 112 fL). Impaired activity of which enzyme accounts for the neurological degeneration?",
+    "questionImage": null,
+    "options": [
+      "Dihydrofolate reductase",
+      "Thymidylate synthase",
+      "Methionine synthase",
+      "Uroporphyrinogen decarboxylase"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Methionine synthase. Vitamin B12 is a co-factor for Methionine Synthase and Methylmalonyl-CoA Mutase. Accumulation of methylmalonic acid leads to myelin sheath disruption and Subacute Combined Degeneration (SCD).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-005",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "In a patient with uncorrected Vitamin B12 deficiency, administration of high-dose Folic Acid corrects hematologic megaloblastosis but fails to prevent which dangerous complication?",
+    "questionImage": null,
+    "options": [
+      "Hepatic failure",
+      "Coronary vasospasm",
+      "Hemolytic crisis",
+      "Subacute combined degeneration"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Subacute combined degeneration. Folate bypasses the 'methylfolate trap' to regenerate THF for DNA synthesis, hematologically correcting megaloblastic anemia while irreversible neurological damage (SCD) continues to progress.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-006",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which metabolic form of folate is administered as 'rescue therapy' to bypass dihydrofolate reductase (DHFR) inhibition and rescue normal host tissues following high-dose Methotrexate cancer chemotherapy?",
+    "questionImage": null,
+    "options": [
+      "Methyltetrahydrofolate",
+      "Folinic acid",
+      "Sulfadiazine",
+      "Pteroylglutamic acid"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Folinic acid. Leucovorin (Folinic Acid / 5-formyl-THF) bypasses DHFR, entering the tetrahydrofolate pool downstream of Methotrexate blockade to protect healthy host bone marrow and mucosal cells.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-007",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Epoetin alfa is indicated for anemia of chronic kidney disease. According to FDA black box warnings, targeting a hemoglobin level above which threshold significantly increases the risk of fatal cardiovascular events, stroke, and venous thromboembolism?",
+    "questionImage": null,
+    "options": [
+      "15.0 g/dL",
+      "11.0 g/dL",
+      "9.0 g/dL",
+      "13.5 g/dL"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: 11.0 g/dL. FDA warnings mandate targeting hemoglobin levels between 10–11 g/dL (not exceeding 11 g/dL) with ESAs due to heightened risks of stroke, MI, vascular access thrombosis, and mortality.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-008",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A patient undergoing chemotherapy receives Filgrastim (G-CSF) to accelerate neutrophil recovery. Which common adverse effect should the patient be warned about?",
+    "questionImage": null,
+    "options": [
+      "Capillary leak syndrome",
+      "Severe deep bone pain",
+      "Pulmonary fibrosis",
+      "Peripheral neuropathy"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Severe deep bone pain. Filgrastim (G-CSF) stimulates granulocyte proliferation in the marrow cavity, causing bone pain in up to 30% of patients. Sargramostim (GM-CSF) causes capillary leak syndrome at higher doses.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-009",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which small-molecule oral Thrombopoietin (TPO) receptor agonist binds the transmembrane domain of the TPO receptor to increase platelet counts in chronic immune thrombocytopenia (ITP) and hepatitis C-related thrombocytopenia?",
+    "questionImage": null,
+    "options": [
+      "Filgrastim",
+      "Eltrombopag",
+      "Oprelvekin",
+      "Romiplostim"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Eltrombopag. Eltrombopag is an oral non-peptide TPO receptor agonist that interacts with the transmembrane region of c-Mpl. Romiplostim is a peptibody injected subcutaneously.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-010",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Unfractionated Heparin (UFH) produces rapid anticoagulation by binding to Antithrombin III (ATIII). Which blood coagulation factors are primarily inactivated by the UFH-ATIII complex, and which lab assay monitors its effect?",
+    "questionImage": null,
+    "options": [
+      "Factors IIa and Xa; monitored by aPTT",
+      "Protein C and S; monitored by Thrombin Time",
+      "Factors VIIa and IXa; monitored by PT/INR",
+      "Factor XIIIa; monitored by Bleeding Time"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Factors IIa and Xa; monitored by aPTT. UFH-ATIII complex inactivates Thrombin (Factor IIa) and Factor Xa in a 1:1 ratio. Its anticoagulant activity is monitored using activated partial thromboplastin time (aPTT).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-011",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Compared to Unfractionated Heparin, Low-Molecular-Weight Heparin (Enoxaparin) exhibits which distinct pharmacokinetic and pharmacodynamic property?",
+    "questionImage": null,
+    "options": [
+      "Hepatic clearance, no renal dependence",
+      "Higher anti-IIa than anti-Xa activity",
+      "Unpredictable response needing aPTT",
+      "Selective anti-Xa activity, renal clearance"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Selective anti-Xa activity, renal clearance. LMWH preferentially inactivates Factor Xa over Factor IIa, has high subcutaneous bioavailability, a longer half-life, and is eliminated renally (requiring dose reduction in renal failure).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-012",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A patient receiving intravenous heparin for acute DVT develops severe retroperitoneal bleeding. What is the specific antidote for reversing Unfractionated Heparin, and what is its dosing neutralization ratio?",
+    "questionImage": null,
+    "options": [
+      "Protamine sulfate; 1 mg per 100 units",
+      "Vitamin K1; 1 mg per 100 units",
+      "Protamine sulfate; 1 mg per 10 units",
+      "Idarucizumab; 5 g IV"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Protamine sulfate; 1 mg per 100 units. Protamine sulfate is a positively charged basic protein that ionically neutralizes negatively charged acidic heparin (1 mg protamine neutralizes ~100 units of UFH).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-013",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Five days after starting heparin, a patient's platelet count drops from 250,000/µL to 80,000/µL, and he develops a new arterial thrombosis. What is the diagnosis, and what is the immediate management strategy?",
+    "questionImage": null,
+    "options": [
+      "ITP; double the heparin dose",
+      "HIT; stop heparin, start argatroban",
+      "Warfarin necrosis; give vitamin K",
+      "DIC; give platelets, continue heparin"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: HIT; stop heparin, start argatroban. HIT Type II is caused by IgG antibodies against Heparin-PF4 complexes, causing platelet activation and thrombosis. Treatment requires immediate cessation of heparin and initiation of a non-heparin DTI (Argatroban, Bivalirudin).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-014",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Warfarin exerts its anticoagulant effect by inhibiting which enzyme, preventing the gamma-carboxylation of glutamic acid residues on Factors II, VII, IX, X, and Proteins C and S?",
+    "questionImage": null,
+    "options": [
+      "Phosphodiesterase-3",
+      "Thrombin",
+      "Vitamin K epoxide reductase",
+      "Cyclooxygenase-1"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Vitamin K epoxide reductase. Warfarin competitively inhibits VKORC1, blocking the reduction of oxidized Vitamin K epoxide back to active reduced Vitamin K hydroquinone.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-015",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A chronic atrial fibrillation patient on Warfarin presents with a major gastrointestinal bleed and an INR of 8.5. Which rapid reversal strategy provides immediate systemic replenishment of functional clotting factors?",
+    "questionImage": null,
+    "options": [
+      "4F-PCC plus IV vitamin K",
+      "Recombinant factor VIII",
+      "Protamine sulfate IV",
+      "Oral vitamin K alone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: 4F-PCC plus IV vitamin K. 4F-PCC provides rapid replenishment of Factors II, VII, IX, X, while IV Vitamin K1 stimulates sustained hepatic synthesis of new functional factors.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-016",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which oral Direct Thrombin Inhibitor (DTI) directly binds the active site of free and clot-bound Thrombin (Factor IIa), and what is its specific humanized mAb fragment reversal agent?",
+    "questionImage": null,
+    "options": [
+      "Apixaban; Protamine",
+      "Rivaroxaban; Andexanet alfa",
+      "Argatroban; Vitamin K1",
+      "Dabigatran etexilate; Idarucizumab"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Dabigatran etexilate; Idarucizumab. Dabigatran is a direct oral thrombin inhibitor. Idarucizumab (Praxbind) is a humanized Fab fragment that binds dabigatran with 350-fold higher affinity than thrombin for rapid reversal.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-017",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which direct oral Factor Xa inhibitor does NOT require routine coagulation monitoring, and what recombinant modified decoy Factor Xa protein acts as its universal antidote?",
+    "questionImage": null,
+    "options": [
+      "Warfarin; 4F-PCC",
+      "Fondaparinux; Protamine",
+      "Apixaban; Andexanet alfa",
+      "Dabigatran; Idarucizumab"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Apixaban; Andexanet alfa. Rivaroxaban and Apixaban directly inhibit Factor Xa. Andexanet alfa is a recombinant inactive Factor Xa decoy protein that sequesters Factor Xa inhibitors.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-018",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Aspirin produces irreversible inhibition of platelet Cyclooxygenase-1 (COX-1) by transferring an acetyl group to a specific serine residue. How long does this antiplatelet effect persist post-ingestion?",
+    "questionImage": null,
+    "options": [
+      "24 hours",
+      "30 days",
+      "7 to 10 days",
+      "6 to 8 hours"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: 7 to 10 days. Because platelets lack nuclei and cannot synthesize new COX-1 protein, Aspirin's antiplatelet action lasts for the entire lifespan of the circulatory platelet (7 to 10 days).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-019",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A patient with acute coronary syndrome undergoes stent placement. He is prescribed Clopidogrel. Genetic polymorphism in which hepatic Cytochrome P450 enzyme reduces conversion of this prodrug into its active metabolite?",
+    "questionImage": null,
+    "options": [
+      "CYP1A2",
+      "CYP3A4",
+      "CYP2D6",
+      "CYP2C19"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: CYP2C19. Clopidogrel is a prodrug requiring bioactivation by CYP2C19. Poor metabolizers (CYP2C19*2 or *3 alleles) have diminished active metabolite levels and higher ischemic event rates.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-020",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which class of parenteral antiplatelet agents blocks the final common pathway of platelet aggregation by preventing Fibrinogen binding to activated platelets?",
+    "questionImage": null,
+    "options": [
+      "Glycoprotein IIb/IIIa inhibitors",
+      "PDE-3 inhibitors",
+      "PAR-1 antagonists",
+      "P2Y12 antagonists"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Glycoprotein IIb/IIIa inhibitors. GP IIb/IIIa receptor antagonists (Abciximab, Eptifibatide, Tirofiban) directly block fibrinogen bridging between activated platelets, suppressing aggregation.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-021",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "A 68-year-old male with intermittent claudication receives Cilostazol. What is its dual mechanism of action?",
+    "questionImage": null,
+    "options": [
+      "ADP activation; vasoconstriction",
+      "COX-1 inhibition; venoconstriction",
+      "Thrombin blockade; lipid lowering",
+      "PDE-3 inhibition; vasodilation"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: PDE-3 inhibition; vasodilation. Cilostazol inhibits Phosphodiesterase-3 (PDE-3), elevating cAMP in platelets (inhibiting aggregation) and vascular smooth muscle (inducing arterial vasodilation).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-022",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Alteplase (recombinant tissue plasminogen activator / tPA) converts plasminogen to plasmin to degrade fibrin clots. What is its major fibrin-selective property compared to Streptokinase?",
+    "questionImage": null,
+    "options": [
+      "Causes a systemic lytic state",
+      "Causes serum sickness",
+      "Inactivates thrombin directly",
+      "Binds fibrin-bound plasminogen"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Binds fibrin-bound plasminogen. Alteplase is fibrin-selective, preferentially activating plasminogen bound to fibrin within a thrombus, minimizing systemic fibrinogen breakdown compared to Streptokinase.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-023",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which competitive antifibrinolytic agent binds to lysine binding sites on plasminogen, preventing its activation and binding to fibrin, used to treat acute surgical bleeding?",
+    "questionImage": null,
+    "options": [
+      "Idarucizumab",
+      "Tranexamic acid",
+      "Protamine sulfate",
+      "Phytonadione"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Tranexamic acid. Tranexamic acid (TXA) and Aminocaproic acid competitively block lysine binding sites on plasminogen, preventing plasmin conversion and stabilizing fibrin clots.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-024",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What is the primary mechanism by which Hydroxyurea reduces painful vaso-occlusive crises and mortality in patients with Sickle Cell Disease?",
+    "questionImage": null,
+    "options": [
+      "Activates EPO receptors",
+      "Blocks HbS polymerization",
+      "Raises fetal hemoglobin",
+      "Chelates intracellular iron"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Raises fetal hemoglobin. Hydroxyurea inhibits ribonucleotide reductase, altering gene expression to increase production of Fetal Hemoglobin (HbF, alpha2-gamma2), which inhibits HbS polymerization.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-025",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Desmopressin (DDAVP) is administered prior to minor dental surgery in patients with mild Hemophilia A or Type 1 von Willebrand Disease. What is its primary therapeutic mechanism?",
+    "questionImage": null,
+    "options": [
+      "Hepatic factor IX synthesis",
+      "Factor Xa blockade",
+      "PAI-1 inhibition",
+      "V2 release of factor VIII and vWF"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: V2 release of factor VIII and vWF. DDAVP binds V2 endothelial receptors, triggering exocytosis of Weibel-Palade bodies and releasing endogenously stored Factor VIII and von Willebrand Factor into plasma.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-026",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Percutaneous absorption across the rate-limiting stratum corneum varies drastically by anatomical site. Relative to the forearm baseline (1x), which anatomical area exhibits the highest relative drug absorption rate (up to 42x)?",
+    "questionImage": null,
+    "options": [
+      "Scalp",
+      "Scrotum",
+      "Palm of hand",
+      "Plantar arch"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Scrotum. The scrotum exhibits maximal percutaneous absorption (42x baseline), followed by the vulva (9x), forehead (6x), scalp (3.5x), palm (0.83x), and plantar arch (0.14x).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-027",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which topical dermatologic vehicle provides maximum occlusion and hydration, making it ideal for chronic, dry, lichenified lesions, but is contraindicated in intertriginous or oozing areas?",
+    "questionImage": null,
+    "options": [
+      "Ointment",
+      "Gel",
+      "Lotion",
+      "Tincture"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Ointment. Ointments (<20% water) provide maximum hydration and occlusion, suitable for dry, lichenified skin. Lotions and gels are preferred for wet, exudative, or hairy areas.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-028",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Topical retinoids (Tretinoin, Adapalene, Tazarotene) treat acne vulgaris by binding nuclear Retinoic Acid Receptors (RARs). What is their primary therapeutic effect on comedones?",
+    "questionImage": null,
+    "options": [
+      "Normalizes keratinization, expels comedones",
+      "Oxidizes C. acnes cell walls directly",
+      "Inhibits 5-alpha-reductase type 1",
+      "Constricts dermal arterioles locally"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Normalizes keratinization, expels comedones. Topical retinoids bind nuclear RARs to normalize keratinization, decrease cell cohesion, and accelerate turnover, accelerating comedone expulsion and preventing microcomedo formation.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-029",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Why should Tretinoin cream NOT be applied simultaneously in the same morning application with Benzoyl Peroxide gel?",
+    "questionImage": null,
+    "options": [
+      "Combination stains skin permanently",
+      "Tretinoin raises benzoyl peroxide absorption",
+      "Tretinoin inactivates benzoyl peroxide",
+      "Benzoyl peroxide oxidizes tretinoin"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Benzoyl peroxide oxidizes tretinoin. Benzoyl peroxide is a potent oxidizing agent that degrades photolabile tretinoin; they should be applied at separate times (e.g., Benzoyl Peroxide in the morning, Tretinoin at bedtime).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-030",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Under the mandatory FDA iPLEDGE REMS safety program for oral Isotretinoin, female patients of childbearing potential must comply with which strict teratogenicity prevention requirements?",
+    "questionImage": null,
+    "options": [
+      "Total abstinence from vitamins",
+      "Daily serum triglyceride monitoring",
+      "Two tests, dual contraception, monthly testing",
+      "One test, barrier contraception only"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Two tests, dual contraception, monthly testing. iPLEDGE mandates 2 negative pregnancy tests prior to initiation, use of 2 effective contraceptive methods starting 1 month before through 1 month after therapy, and monthly pregnancy tests.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-031",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which lab anomaly during oral Isotretinoin therapy mandates immediate clinical concern due to the risk of triggering acute fatal hemorrhagic pancreatitis?",
+    "questionImage": null,
+    "options": [
+      "Hypoglycemia",
+      "Hyperkalemia",
+      "Severe hypertriglyceridemia",
+      "Raised creatine kinase"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Severe hypertriglyceridemia. Isotretinoin causes marked hypertriglyceridemia. Triglyceride levels above 800–1000 mg/dL significantly increase the risk of acute necrotizing pancreatitis.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-032",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Co-administration of oral Isotretinoin with oral Tetracyclines (e.g., Doxycycline) is strictly contraindicated due to additive risk of which neurological disorder?",
+    "questionImage": null,
+    "options": [
+      "Peripheral sensorimotor neuropathy",
+      "Acute dystonic reaction",
+      "Serotonin Syndrome",
+      "Pseudotumor Cerebri"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Pseudotumor Cerebri. Both systemic retinoids and tetracyclines increase intracranial pressure; their combination synergistically increases the risk of Pseudotumor Cerebri (headache, papilledema, vision loss).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-033",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What unique pharmacological property makes Benzoyl Peroxide an essential component of topical combination acne regimens containing clindamycin or erythromycin?",
+    "questionImage": null,
+    "options": [
+      "Suppresses TNF-alpha",
+      "Inhibits sebum synthesis",
+      "Blocks H1 receptors",
+      "Bactericidal, no resistance"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Bactericidal, no resistance. Benzoyl peroxide releases free oxygen radicals that kill C. acnes without inducing bacterial resistance, preventing resistant strains when co-applied with topical antibiotics.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-034",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Sequential topical application of Topical Dapsone gel followed by Benzoyl Peroxide gel causes which characteristic benign cutaneous reaction?",
+    "questionImage": null,
+    "options": [
+      "Acute necrotizing vasculitis",
+      "Transient yellow-orange staining",
+      "Permanent vitiligo-like depigmentation",
+      "Severe contact urticaria"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Transient yellow-orange staining. Applying Dapsone gel and Benzoyl Peroxide together causes a temporary yellow to orange discoloration of the skin, hair, and clothing.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-035",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which topical corticosteroid formulation represents a Class I (Superpotent) agent reserved for hyperkeratotic plaques on palms and soles, limited to <14 days of continuous use?",
+    "questionImage": null,
+    "options": [
+      "Hydrocortisone 1% cream",
+      "Clobetasol propionate 0.05% ointment",
+      "Desonide 0.05% cream",
+      "Triamcinolone acetonide 0.1% lotion"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Clobetasol propionate 0.05% ointment. Clobetasol propionate 0.05% and Halobetasol 0.05% are Class I superpotent steroids. Hydrocortisone is Class VII (mild potency) suitable for facial and intertriginous areas.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-036",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Prolonged application of high-potency topical corticosteroids to thin facial or intertriginous skin produces which signature local cutaneous adverse effect?",
+    "questionImage": null,
+    "options": [
+      "Xerosis, lichenification",
+      "Hyperpigmentation, hyperplasia",
+      "Atrophy, striae, telangiectasia",
+      "Alopecia totalis"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Atrophy, striae, telangiectasia. Topical steroid toxicity includes skin atrophy ('cigarette paper' skin), striae, telangiectasias, purpura, perioral dermatitis, and steroid rosacea.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-037",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What is the maximum recommended weekly application limit for the topical Vitamin D3 analog Calcipotriene (0.005%) to prevent systemic hypercalcemia and hypercalciuria?",
+    "questionImage": null,
+    "options": [
+      "15 grams/week",
+      "100 grams/week",
+      "500 grams/week",
+      "50 grams/week"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: 100 grams/week. To prevent excessive systemic absorption leading to hypercalcemia and hypercalciuria, Calcipotriene application must not exceed 100 grams per week.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-038",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Oral Acitretin for severe psoriasis carries a 3-year post-treatment pregnancy prohibition. Concomitant ingestion of alcohol (ethanol) during therapy causes transesterification of acitretin into which ultra-long half-life compound?",
+    "questionImage": null,
+    "options": [
+      "Cholecalciferol",
+      "Etretinate",
+      "Tazarotene",
+      "Isotretinoin"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Etretinate. Alcohol triggers transesterification of Acitretin into Etretinate, which has a prolonged half-life (>80 days) and stores in fat for years, mandating strict alcohol avoidance during and 2 months post-rx.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-039",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Topical Calcineurin Inhibitors (Tacrolimus, Pimecrolimus) are valuable steroid-sparing agents for facial atopic dermatitis because they completely lack which corticosteroid toxicity?",
+    "questionImage": null,
+    "options": [
+      "Local burning",
+      "Secondary infection",
+      "Malignancy warning",
+      "Cutaneous atrophy"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Cutaneous atrophy. Tacrolimus and Pimecrolimus do not affect collagen synthesis and do NOT cause skin atrophy, striae, or telangiectasias, making them safe for facial and flexural skin.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-040",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Prior to initiating systemic TNF-alpha inhibitors (Adalimumab, Infliximab, Etanercept) for severe plaque psoriasis, all patients must undergo screening for which latent infection?",
+    "questionImage": null,
+    "options": [
+      "Cutaneous Candidiasis",
+      "Human Papillomavirus",
+      "Epstein-Barr Virus",
+      "Latent Tuberculosis"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Latent Tuberculosis. TNF-alpha is essential for granuloma maintenance. TNF-alpha inhibitors carry a Black Box warning for reactivation of latent TB and fungal/opportunistic infections.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-041",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which IL-17 receptor monoclonal antibody (Brodalumab) carries a specific REMS Black Box warning for which severe psychiatric risk?",
+    "questionImage": null,
+    "options": [
+      "Anorexia nervosa",
+      "Acute psychosis",
+      "Tardive dyskinesia",
+      "Suicidal ideation"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Suicidal ideation. Brodalumab (Siliq) carries a Black Box warning for suicidal ideation and behavior, requiring enrollment in a restricted REMS program.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-042",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Podophyllum resin (25%) applied for anogenital condyloma acuminata must be washed off thoroughly after 1–4 hours to prevent systemic absorption causing metaphase arrest and which severe toxicity?",
+    "questionImage": null,
+    "options": [
+      "Fulminant hepatic necrosis",
+      "Severe thyrotoxic storm",
+      "Neurotoxicity and marrow suppression",
+      "Acute renal papillary necrosis"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Neurotoxicity and marrow suppression. Podophyllum resin binds tubulin and arrests mitosis in metaphase. Systemic absorption causes fatal neurotoxicity, bone marrow suppression, and fetal death (contraindicated in pregnancy).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-043",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which ectoparasiticide used for scabies carries an FDA Black Box warning for neurotoxicity and fatal seizures, and is strictly contraindicated in patients weighing under 50 kg?",
+    "questionImage": null,
+    "options": [
+      "Spinosad 0.9%",
+      "Malathion 0.5%",
+      "Lindane 1%",
+      "Permethrin 5%"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Lindane 1%. Lindane (gamma-hexachlorocyclohexane) concentrates in CNS tissue and causes fatal neurotoxicity/seizures. Contraindicated in premature infants, seizure disorders, and patients <50 kg.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-044",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Malathion 0.5% lotion for head lice inactivates louse acetylcholinesterase. What safety warning must be given to patients regarding its vehicle composition?",
+    "questionImage": null,
+    "options": [
+      "Permanent hair staining",
+      "Severe photosensitivity",
+      "Flammable vehicle; avoid heat",
+      "Systemic hypertension"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Flammable vehicle; avoid heat. Malathion lotion contains 78% isopropyl alcohol and terpineol, making it volatile and highly flammable; avoid exposure to open flames, electric hair dryers, or curling irons.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-045",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which topical depigmenting agent competitively inhibits Tyrosinase to reversibly lighten melasma, whereas Monobenzone causes irreversible melanocyte destruction?",
+    "questionImage": null,
+    "options": [
+      "Minoxidil",
+      "Eflornithine",
+      "Hydroquinone",
+      "Methoxsalen"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Hydroquinone. Hydroquinone competitively inhibits tyrosinase, blocking melanin synthesis reversibly. Monobenzone causes permanent melanocyte destruction and irreversible vitiligo-like depigmentation.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-046",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Finasteride treats androgenetic alopecia by inhibiting Type II 5-alpha-reductase, blocking conversion of Testosterone to Dihydrotestosterone (DHT). What safety warning applies to women of childbearing potential?",
+    "questionImage": null,
+    "options": [
+      "Causes severe hirsutism in women",
+      "Induces endometrial carcinoma",
+      "Causes acute ovarian failure in women",
+      "Pregnant women: avoid crushed tablets"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Pregnant women: avoid crushed tablets. Blocking DHT synthesis in pregnant women handling broken finasteride tablets impairs male fetal external genital development, producing hypospadias and pseudohermaphroditism.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-047",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "In the Triple Response of Lewis following intradermal histamine injection, which vascular phenomenon produces the central 'red spot' and which produces the localized 'wheal'?",
+    "questionImage": null,
+    "options": [
+      "Red spot: histamine crystals; wheal: lymphedema",
+      "Red spot: muscle spasm; wheal: capillary thrombosis",
+      "Red spot: axon reflex; wheal: arteriolar constriction",
+      "Red spot: NO vasodilation; wheal: venular leakage"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Red spot: NO vasodilation; wheal: venular leakage. The Red spot is direct H1-mediated endothelial NO vasodilation. The Flare is axon reflex neuropeptide release. The Wheal is postcapillary venular endothelial contraction creating intracellular gaps.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-048",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "First-generation H1-antihistamines (Diphenhydramine, Promethazine, Hydroxyzine) produce significant sedation and anticholinergic side effects primarily due to which physicochemical properties?",
+    "questionImage": null,
+    "options": [
+      "Selective binding to H4 receptors",
+      "Complete resistance to liver metabolism",
+      "Lipophobic, actively effluxed from CNS",
+      "Lipophilic, crosses BBB, blocks muscarinic receptors"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Lipophilic, crosses BBB, blocks muscarinic receptors. 1st-gen H1 blockers are lipophilic, uncharged at physiologic pH, readily cross the BBB to block central H1 receptors (sedation), and block muscarinic M3 receptors (dry mouth, urinary retention).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-049",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Why are second-generation H1-antihistamines (Loratadine, Fexofenadine, Cetirizine) non-sedating compared to first-generation agents?",
+    "questionImage": null,
+    "options": [
+      "Selective central alpha-2 stimulation",
+      "Polar, ionized, P-glycoprotein substrates",
+      "No binding at H1 receptors",
+      "Rapid renal excretion within minutes"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Polar, ionized, P-glycoprotein substrates. 2nd-gen H1 blockers are less lipophilic, highly protein-bound, ionized at pH 7.4, and actively pumped out of the CNS by P-glycoprotein ATP-dependent efflux pumps.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-050",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which second-generation H1-antihistamine is excreted predominantly unchanged in feces (80%) and urine, undergoing minimal hepatic CYP metabolism and eliminating major drug-drug interaction risks?",
+    "questionImage": null,
+    "options": [
+      "Hydroxyzine",
+      "Loratadine",
+      "Fexofenadine",
+      "Promethazine"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Fexofenadine. Fexofenadine (active metabolite of terfenadine) is not significantly metabolized by hepatic CYP enzymes and is excreted unchanged (80% in feces, 10% in urine).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-051",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "In the dual-phase asthmatic response, which cellular events characterize the Early Phase versus the Late Phase following allergen re-exposure?",
+    "questionImage": null,
+    "options": [
+      "Early: mast cell release; late: eosinophil, Th2 influx",
+      "Early: macrophage loss; late: muscle atrophy",
+      "Early: neutrophil collagenolysis; late: IgA secretion",
+      "Early: fibroblast growth; late: mast cell apoptosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Early: mast cell release; late: eosinophil, Th2 influx. Early phase (minutes) is mast cell degranulation (histamine, CysLTs, PGD2). Late phase (4-8 hours) is eosinophil, Th2, and ILC2 recruitment driving mucosal edema and hyperreactivity.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-052",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Albuterol (SABA) binds beta-2 adrenergic receptors on bronchial smooth muscle. What intracellular signaling cascade mediates bronchodilation, and what is its most common dose-limiting muscle side effect?",
+    "questionImage": null,
+    "options": [
+      "Gi, decreased cAMP; rhabdomyolysis",
+      "Gq, increased IP3; muscle rigidity",
+      "Gs, increased cAMP; skeletal tremor",
+      "Tyrosine kinase, MAPK; fasciculations"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Gs, increased cAMP; skeletal tremor. b2 agonists stimulate Gs, activating adenylate cyclase to elevate cAMP and activate PKA (smooth muscle relaxation). Direct b2 stimulation of skeletal muscle causes fine muscle tremor.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-053",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Ipratropium bromide (SAMA) produces bronchodilation by blocking muscarinic M3 receptors. What structural feature prevents its significant systemic absorption and central nervous system toxicity?",
+    "questionImage": null,
+    "options": [
+      "High oral bioavailability",
+      "Highly lipophilic aromatic ring",
+      "Rapid BBB active transport",
+      "Quaternary ammonium amine structure"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Quaternary ammonium amine structure. Ipratropium is a synthetic quaternary ammonium compound. Being permanently charged, it is poorly absorbed into the systemic circulation and does not cross the BBB.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-054",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Inhaled Corticosteroids (Fluticasone, Budesonide) are first-line controllers for persistent asthma. What local adverse effect is minimized by using a volumetric spacer and rinsing the mouth post-inhalation?",
+    "questionImage": null,
+    "options": [
+      "Osteoporosis",
+      "Oral thrush",
+      "Adrenal suppression",
+      "Cataracts"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Oral thrush. Local deposition of ICS in the pharynx causes local immunosuppression (Oropharyngeal Candidiasis) and vocal cord myopathy (Dysphonia). Mouth rinsing and spacers reduce local deposit.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-055",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What critical FDA Black Box Warning applies to Long-Acting beta-2 Agonists (LABA: Salmeterol, Formoterol) when prescribed for Asthma?",
+    "questionImage": null,
+    "options": [
+      "LABAs cause pulmonary fibrosis",
+      "LABAs cause renal failure",
+      "LABA alone raises asthma death risk",
+      "LABAs raise angiosarcoma risk"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: LABA alone raises asthma death risk. LABA monotherapy in asthma masks underlying airway inflammation while desensitizing b2 receptors, increasing asthma-related deaths. LABAs MUST always be combined with an ICS.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-056",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Montelukast blocks CysLT1 leukotriene receptors, making it effective in Aspirin-Exacerbated Respiratory Disease (AERD). What FDA Black Box Warning was added to Montelukast in 2020?",
+    "questionImage": null,
+    "options": [
+      "Acute liver failure",
+      "Neuropsychiatric events",
+      "Aplastic anemia",
+      "Cardiac arrest"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Neuropsychiatric events. Montelukast carries a Black Box warning for serious neuropsychiatric events, including dream abnormalities, depression, sleep disturbances, and suicidal thoughts/actions.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-057",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Zileuton inhibits 5-Lipoxygenase (5-LOX), preventing leukotriene synthesis. What laboratory monitoring is mandatory during Zileuton therapy due to its signature organ toxicity?",
+    "questionImage": null,
+    "options": [
+      "Serum Transaminases",
+      "Serum Creatinine",
+      "Platelet count",
+      "Serum Amylase"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Serum Transaminases. Zileuton causes significant hepatotoxicity (elevated ALT/AST) in 4-5% of patients; baseline and periodic monitoring of liver transaminases is required.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-058",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Theophylline has a narrow therapeutic range (5–15 mcg/mL). Co-administration of which antibiotic class inhibits CYP1A2, elevating serum theophylline to toxic levels (>20 mcg/mL) and triggering seizures and arrhythmias?",
+    "questionImage": null,
+    "options": [
+      "Aminoglycosides",
+      "Penicillins",
+      "Fluoroquinolones",
+      "Glycopeptides"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Fluoroquinolones. Ciprofloxacin and Erythromycin inhibit hepatic CYP1A2 and CYP3A4, inhibiting theophylline metabolism and causing toxic accumulation (cardiac arrhythmias, intractable seizures).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-059",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Omalizumab is a humanized IgG1 monoclonal antibody indicated for severe refractory allergic asthma. What is its exact molecular target?",
+    "questionImage": null,
+    "options": [
+      "TNF-alpha receptors",
+      "Free circulating IgE",
+      "H1 receptors",
+      "IL-5 receptor on eosinophils"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Free circulating IgE. Omalizumab selectively binds free IgE in blood, preventing IgE from cross-linking Fc-epsilon-RI receptors on mast cells and basophils, suppressing allergic degranulation.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-060",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which targeted monoclonal antibodies bind IL-5 (Mepolizumab, Reslizumab) or the IL-5 receptor alpha-subunit (Benralizumab) to treat severe eosinophilic asthma?",
+    "questionImage": null,
+    "options": [
+      "Mepolizumab, Reslizumab, Benralizumab",
+      "Omalizumab, Dupilumab, Secukinumab",
+      "Adalimumab, Infliximab, Etanercept",
+      "Rituximab, Tocilizumab, Ustekinumab"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Mepolizumab, Reslizumab, Benralizumab. Mepolizumab and Reslizumab neutralize IL-5 ligand, while Benralizumab binds IL-5Ralpha to induce antibody-dependent cell-mediated cytotoxicity (ADCC) of eosinophils.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-061",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which pharmacologic class represents the single most effective first-line therapy for controlling all symptoms of Allergic Rhinitis (rhinorrhea, sneezing, itching, nasal congestion)?",
+    "questionImage": null,
+    "options": [
+      "Intranasal Corticosteroids",
+      "Oral Beta-2 Agonists",
+      "Leukotriene Modifiers",
+      "Oral H1 Antihistamines"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Intranasal Corticosteroids. Intranasal corticosteroids (INCS) are the most effective single maintenance monotherapy for allergic rhinitis, suppressing all mucosal inflammatory cytokines.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-062",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Topical nasal decongestants (Oxymetazoline, Phenylephrine) produce rapid vasoconstriction via alpha-1 adrenergic receptors. Why must their continuous use be strictly limited to 3 to 5 days?",
+    "questionImage": null,
+    "options": [
+      "Severe systemic hypotension risk",
+      "Systemic hyperkalemia risk",
+      "Nasal septum perforation",
+      "Receptor down-regulation, rebound congestion"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Receptor down-regulation, rebound congestion. Using topical alpha-agonists beyond 3-5 days leads to receptor desensitization and ischemic rebound hyperemia, creating drug-dependent Rhinitis Medicamentosa.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-063",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What fundamental cellular difference distinguishes the chronic mucosal inflammation seen in COPD from that seen in Asthma?",
+    "questionImage": null,
+    "options": [
+      "COPD eosinophilic, Th2; asthma neutrophilic, CD8+",
+      "COPD has no inflammatory infiltrate",
+      "COPD IgE-mediated; asthma IgG-mediated",
+      "COPD neutrophilic, CD8+; asthma eosinophilic, Th2"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: COPD neutrophilic, CD8+; asthma eosinophilic, Th2. COPD inflammation is predominantly neutrophilic, macrophagic, and CD8+ cytotoxic T-cell driven (stimulated by cigarette smoke). Asthma is eosinophilic and CD4+ Th2 driven.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-064",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Why are Inhaled Corticosteroids significantly less effective in suppressing inflammation in COPD compared to Asthma?",
+    "questionImage": null,
+    "options": [
+      "Smoke oxidants inactivate HDAC2",
+      "Steroids expand neutrophils",
+      "No glucocorticoid receptors",
+      "Steroids cannot enter airway cells"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Smoke oxidants inactivate HDAC2. Cigarette smoke-induced oxidative stress desensitizes HDAC2, preventing corticosteroids from repressing inflammatory NF-kB gene transcription in COPD.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-065",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which drug class serves as the primary first-line maintenance bronchodilator of choice in Chronic Obstructive Pulmonary Disease (COPD)?",
+    "questionImage": null,
+    "options": [
+      "Oral Methylxanthines",
+      "Short-Acting b2 Agonists monotherapy",
+      "Long-Acting Muscarinic Antagonists",
+      "Anti-IgE Monoclonal Antibodies"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Long-Acting Muscarinic Antagonists. LAMAs (e.g., Tiotropium, Umeclidinium) are the cornerstone of COPD management, superior to LABAs in reducing exacerbation rates and improving lung function.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-066",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Unlike in Asthma, LABA monotherapy (e.g., Indacaterol, Vilanterol) is permissible and approved in COPD for which clinical reason?",
+    "questionImage": null,
+    "options": [
+      "Effective, no asthma mortality warning",
+      "COPD lacks beta-2 receptors",
+      "LABAs cure COPD inflammation",
+      "LABAs are anti-inflammatory in COPD"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Effective, no asthma mortality warning. In COPD, LABAs can be used as monotherapy or combined with LAMAs without the black box warning associated with asthma monotherapy.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-067",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Roflumilast is an oral selective PDE-4 inhibitor indicated for severe COPD with chronic bronchitis. What signature adverse effects must be monitored during treatment?",
+    "questionImage": null,
+    "options": [
+      "Pulmonary fibrosis and ototoxicity",
+      "Hyperkalemia and gynecomastia",
+      "Weight loss, diarrhea, psychiatric events",
+      "Urinary retention and dry mouth"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Weight loss, diarrhea, psychiatric events. Roflumilast elevates intracellular cAMP to reduce neutrophilic inflammation. Key adverse effects include weight loss, severe diarrhea, nausea, depression, and anxiety.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-068",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Dextromethorphan suppresses central cough by acting as an agonist at sigma-1 receptors and antagonist at NMDA receptors. What FDA warning applies to over-the-counter cough medications in young children?",
+    "questionImage": null,
+    "options": [
+      "Causes renal failure in toddlers",
+      "Avoid under 6 years: toxicity risk",
+      "Requires concurrent aspirin",
+      "Must always be given with milk"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Avoid under 6 years: toxicity risk. FDA warnings recommend against OTC cough/cold preparations in children under 6 due to risk of accidental overdose, respiratory depression, and death.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-069",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which central opioid antitussives suppress the medullary cough center at doses lower than those required for analgesia?",
+    "questionImage": null,
+    "options": [
+      "Meperidine and Fentanyl",
+      "Codeine and Hydrocodone",
+      "Methadone and Buprenorphine",
+      "Naloxone and Naltrexone"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Codeine and Hydrocodone. Codeine and Hydrocodone act on central opioid receptors in the medullary cough center to suppress cough at sub-analgesic doses.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-070",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Benzonatate acts as a peripheral antitussive by anesthetizing stretch receptors in the lungs and pleura. What structural derivative is Benzonatate, and what hypersensitivity warning applies?",
+    "questionImage": null,
+    "options": [
+      "Penicillin derivative; anaphylaxis",
+      "Morphine derivative; respiratory depression",
+      "Diphenhydramine derivative; anticholinergic toxidrome",
+      "Tetracaine derivative; PABA cross-reactivity"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Tetracaine derivative; PABA cross-reactivity. Benzonatate is chemically related to tetracaine (a PABA ester local anesthetic). Chewing capsules causes oral mucosa anesthesia, choking, and severe allergic reactions.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-071",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "N-Acetylcysteine (NAC) acts as a mucolytic by providing free sulfhydryl groups to break disulfide bonds in mucin. What additional critical systemic role does oral/IV NAC play in acute toxicology?",
+    "questionImage": null,
+    "options": [
+      "Digoxin antidote",
+      "Acetaminophen antidote",
+      "Heparin antidote",
+      "Organophosphate antidote"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Acetaminophen antidote. NAC replenishes hepatic glutathione stores and acts as a glutathione substitute to detoxify NAPQI, the toxic metabolite in acetaminophen poisoning.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-072",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Dornase Alfa (recombinant human DNase) is an inhaled mucolytic that cleaves extracellular DNA in purulent sputum. For which specific genetic pulmonary disease is Dornase Alfa indicated?",
+    "questionImage": null,
+    "options": [
+      "Idiopathic Pulmonary Fibrosis",
+      "Cystic Fibrosis",
+      "Alpha-1 Antitrypsin Deficiency",
+      "Bronchial Asthma"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Cystic Fibrosis. Dornase alfa enzymatically digests DNA released by degenerating neutrophils in purulent secretions of Cystic Fibrosis patients, reducing mucous viscosity. Ineffective in COPD/asthma.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-073",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What is the primary mechanism of action of the expectorant Guaifenesin?",
+    "questionImage": null,
+    "options": [
+      "Anesthetizes stretch receptors",
+      "Hydrates secretions, eases clearance",
+      "Cleaves mucin disulfide bonds",
+      "Blocks central NMDA receptors"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Hydrates secretions, eases clearance. Guaifenesin increases hydration and volume of respiratory tract secretions, reducing mucus adhesiveness to facilitate expectoration.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-074",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "According to GOLD guidelines, Triple Therapy (ICS + LABA + LAMA) is indicated in COPD patients meeting which specific clinical criteria?",
+    "questionImage": null,
+    "options": [
+      "Eosinophils 300 or more, frequent exacerbations",
+      "Asymptomatic smoker without symptoms",
+      "First diagnosis of mild dyspnea",
+      "Acute asthma attack in the ED"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Eosinophils 300 or more, frequent exacerbations. Triple therapy (ICS/LABA/LAMA) provides maximum reduction in exacerbations in COPD patients with severe symptoms, frequent exacerbations, and elevated blood eosinophils (>=300/uL).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-075",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "In the Emergency Department management of acute severe asthma (Status Asthmaticus), what is the correct sequence of step-wise pharmacologic escalation?",
+    "questionImage": null,
+    "options": [
+      "Montelukast, IV theophylline, inhaled ICS",
+      "SC epinephrine, antihistamine, intubation",
+      "O2, SABA/SAMA, IV steroid, IV magnesium",
+      "IV omalizumab, sedation, aspirin"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: O2, SABA/SAMA, IV steroid, IV magnesium. Status Asthmaticus ED escalation: High-flow O2, frequent nebulized SABA (Albuterol) + SAMA (Ipratropium), early systemic glucocorticoids (IV Methylprednisolone), and IV Magnesium Sulfate for severe refractory cases.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-076",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Match the ionic current responsible for each action potential phase in non-pacemaker ventricular myocytes: Phase 0, Phase 2, Phase 3.",
+    "questionImage": null,
+    "options": [
+      "0: K+ out; 2: Na+ in; 3: Ca2+ in",
+      "0: Na+ in; 2: Ca2+ in; 3: K+ out",
+      "0: If current; 2: INa; 3: ICa-L",
+      "0: Ca2+ in; 2: K+ out; 3: Na+ in"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: 0: Na+ in; 2: Ca2+ in; 3: K+ out. Phase 0 rapid depolarization is fast inward INa. Phase 2 plateau is inward L-type ICa balanced by outward IK. Phase 3 repolarization is delayed rectifier outward IKr.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-077",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Class IA antiarrhythmics (Quinidine, Procainamide, Disopyramide) block INa and IKr, prolonging APD and QTc. Which Class IA agent causes Drug-Induced Lupus Erythematosus (DILE) in slow acetylators?",
+    "questionImage": null,
+    "options": [
+      "Lidocaine",
+      "Procainamide",
+      "Disopyramide",
+      "Quinidine"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Procainamide. Procainamide causes anti-histone antibody-positive Drug-Induced Lupus Erythematosus (DILE) in up to 30% of patients, especially slow hepatic acetylators.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-078",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Class IB antiarrhythmics (Lidocaine, Mexiletine) have fast dissociation kinetics. Why is Lidocaine selectively effective in ischemic ventricular arrhythmias but ineffective in atrial fibrillation?",
+    "questionImage": null,
+    "options": [
+      "Selectively blocks atrial K+ channels",
+      "Is inactivated by atrial enzymes",
+      "Binds depolarized Na+ channels; atria too brief",
+      "Stimulates SA node beta-1 receptors"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Binds depolarized Na+ channels; atria too brief. Lidocaine binds inactivated Na+ channels in depolarized, ischemic myocytes (ventricles). Short atrial action potentials provide insufficient time for lidocaine binding.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-079",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Why are Class IC antiarrhythmics (Flecainide, Propafenone) strictly contraindicated in patients with structural heart disease or prior myocardial infarction according to the CAST trial?",
+    "questionImage": null,
+    "options": [
+      "Conduction slowing causes lethal VT",
+      "Triggers acute ischemic stroke",
+      "Causes massive pulmonary embolism",
+      "Causes severe hepatic cirrhosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Conduction slowing causes lethal VT. The Cardiac Arrhythmia Suppression Trial (CAST) showed Flecainide increased lethal ventricular proarrhythmias and mortality in post-MI patients with structural heart disease.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-080",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Class II antiarrhythmics (Beta-blockers: Metoprolol, Esmolol) slow AV nodal conduction by suppressing sympathetic cAMP. Which ultra-short-acting IV beta-1 selective blocker has an elimination half-life of ~9 minutes?",
+    "questionImage": null,
+    "options": [
+      "Metoprolol",
+      "Esmolol",
+      "Propranolol",
+      "Carvedilol"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: Esmolol. Esmolol is an ultra-short-acting beta-1 selective blocker metabolized by red blood cell esterases (half-life ~9 min), ideal for intraoperative or acute supraventricular tachycardias.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-081",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Class III antiarrhythmics (Amiodarone, Sotalol, Dofetilide) act predominantly by blocking which delayed rectifier potassium current, thereby prolonging the Action Potential Duration (APD) and QTc interval?",
+    "questionImage": null,
+    "options": [
+      "IKr",
+      "INa",
+      "If",
+      "ICa-L"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: IKr. Class III antiarrhythmics block outward IKr delayed rectifier potassium channels, delaying cardiac repolarization and prolonging APD and ERP.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-082",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Amiodarone exhibits properties of all four Vaughan Williams classes. Despite causing marked QTc prolongation, why does Amiodarone carry a uniquely LOW incidence of Torsades de Pointes?",
+    "questionImage": null,
+    "options": [
+      "Rapid renal excretion within 1 hour",
+      "Selective beta-1 stimulation",
+      "Speeds ventricular conduction tenfold",
+      "Uniform repolarization blocks EADs"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Uniform repolarization blocks EADs. Amiodarone's combined blockade of Na+, Ca2+, and beta-receptors homogenizes ventricular repolarization, suppressing EADs and making Torsades de Pointes extremely rare (<1%).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-083",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Adenosine is the drug of choice for acute termination of Paroxysmal Supraventricular Tachycardia (PSVT). What is its cellular mechanism of action, and what competitive antagonists block its effect?",
+    "questionImage": null,
+    "options": [
+      "A1 activation, K+ efflux; blocked by methylxanthines",
+      "Na+ channel opening; blocked by digoxin",
+      "Beta-1 stimulation; blocked by atropine",
+      "M2 blockade; blocked by esmolol"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: A1 activation, K+ efflux; blocked by methylxanthines. Adenosine activates A1 receptors, opening IK-Ado channels to hyperpolarize the AV node and suppress cAMP. Methylxanthines (Theophylline, Caffeine) competitively block A1 receptors.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-084",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which intravenous agent is the first-line drug of choice for terminating Torsades de Pointes polymorphic ventricular tachycardia?",
+    "questionImage": null,
+    "options": [
+      "Amiodarone",
+      "Digoxin",
+      "Magnesium Sulfate",
+      "Procainamide"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Magnesium Sulfate. IV Magnesium Sulfate is the immediate treatment of choice for Torsades de Pointes, suppressing early afterdepolarizations (EADs) regardless of serum magnesium levels.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-085",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Nitroglycerin releases Nitric Oxide (NO) via bioactivation by aldehyde dehydrogenase-2 (ALDH2). What intracellular signaling molecule increases, and what hemodynamic parameter is predominantly reduced?",
+    "questionImage": null,
+    "options": [
+      "Cyclic GMP up; preload falls",
+      "Cyclic AMP up; arterial constriction",
+      "Calcium up; inotropy rises",
+      "IP3 up; heart rate rises"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Cyclic GMP up; preload falls. NO stimulates soluble guanylyl cyclase, increasing cGMP. At therapeutic doses, nitrates induce venodilation, lowering venous return, LV end-diastolic pressure, and myocardial wall tension (preload).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-086",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Continuous exposure to organic nitrates results in pharmacodynamic tolerance. How is nitrate tolerance prevented in clinical practice?",
+    "questionImage": null,
+    "options": [
+      "Doubling dose every 12 hours",
+      "IV fluid boluses",
+      "High-dose vitamin C",
+      "Daily nitrate-free interval"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Daily nitrate-free interval. Nitrate tolerance is caused by ALDH2 inactivation and tissue sulfhydryl depletion. Providing a daily 8-12 hour nitrate-free interval restores tissue vascular responsiveness.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-087",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Co-administration of Nitroglycerin with Sildenafil (PDE-5 inhibitor) is strictly contraindicated due to the risk of triggering which severe complication?",
+    "questionImage": null,
+    "options": [
+      "Severe hypertension, cerebral hemorrhage",
+      "Massive pulmonary edema",
+      "Refractory hypotension, sudden death",
+      "Hyperkalemic arrest"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Refractory hypotension, sudden death. Nitrates increase cGMP synthesis while PDE-5 inhibitors block cGMP degradation. Combined cGMP accumulation causes massive synergistic vasodilation and fatal refractory hypotension.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-088",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "What is the unique anti-ischemic mechanism of Ranolazine for chronic stable angina?",
+    "questionImage": null,
+    "options": [
+      "HMG-CoA reductase inhibition",
+      "Arteriolar vasodilation",
+      "Late sodium current inhibition",
+      "Beta-1 adrenergic blockade"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Late sodium current inhibition. Ranolazine inhibits late INa in ischemic myocytes, preventing Na+ overload from driving reverse Na+/Ca2+ exchange. This lowers intracellular Ca2+ and diastolic wall stress without affecting HR or BP.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-089",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "ACE Inhibitors (Enalapril, Lisinopril) inhibit Angiotensin II synthesis and bradykinin degradation. Which adverse effects stem from elevated Bradykinin, and why are ACE inhibitors contraindicated in pregnancy?",
+    "questionImage": null,
+    "options": [
+      "Cough, angioedema; fetal renal dysgenesis",
+      "Ototoxicity; fetal septal defects",
+      "Hyperglycemia, gout; maternal hepatotoxicity",
+      "Diarrhea; fetal limb defects"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Cough, angioedema; fetal renal dysgenesis. Bradykinin accumulation causes dry cough and life-threatening angioedema. ACE inhibitors are fetotoxic in 2nd/3rd trimesters, causing fetal renal dysgenesis, oligohydramnios, and skull hypoplasia.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-090",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Hydralazine is a direct arteriolar dilator used in severe pregnancy-induced hypertension. What signature adverse effect occurs in slow hepatic acetylators receiving high-dose therapy?",
+    "questionImage": null,
+    "options": [
+      "Pulmonary fibrosis",
+      "Ototoxicity",
+      "Pseudotumor cerebri",
+      "Drug-induced lupus"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Drug-induced lupus. Hydralazine (like Procainamide) causes anti-histone antibody-positive Drug-Induced Lupus Erythematosus (DILE), particularly in slow hepatic N-acetyltransferase acetylators.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-091",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Sodium Nitroprusside is a balanced arterial/venous vasodilator used in hypertensive emergencies. Prolonged infusions (>48 hours) risk toxicity from which metabolic byproducts, and what antidotes are administered?",
+    "questionImage": null,
+    "options": [
+      "Cyanide; thiosulfate or hydroxocobalamin",
+      "Methanol; fomepizole or ethanol",
+      "Iron; deferoxamine infusion",
+      "NAPQI; N-acetylcysteine infusion"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Cyanide; thiosulfate or hydroxocobalamin. Nitroprusside releases 5 cyanide ions per molecule. Prolonged use causes cyanide/thiocyanate accumulation (metabolic acidosis, coma). Treated with Sodium Thiosulfate or Hydroxocobalamin.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-092",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Loop Diuretics (Furosemide, Bumetanide) block the NKCC2 cotransporter in the thick ascending limb. What is their characteristic effect on urinary Calcium excretion compared to Thiazide diuretics?",
+    "questionImage": null,
+    "options": [
+      "Neither changes calcium excretion",
+      "Loops cause hypercalcemia; thiazides hypocalcemia",
+      "Loops raise Ca2+ excretion; thiazides lower it",
+      "Both cause hypercalcemia"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: Loops raise Ca2+ excretion; thiazides lower it. Loop diuretics abolish the lumen-positive potential, inhibiting paracellular Ca2+ and Mg2+ reabsorption ('Loops Lose Calcium'). Thiazides enhance distal renal Ca2+ reabsorption.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-093",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Thiazide diuretics (Hydrochlorothiazide, Chlorthalidone) block the NCC cotransporter in the distal convoluted tubule. What characteristic metabolic triad of adverse effects is associated with thiazides?",
+    "questionImage": null,
+    "options": [
+      "Hypouricemia, Hypoglycemia, and Hypocalcemia",
+      "Rhabdomyolysis, Ototoxicity, and Agranulocytosis",
+      "Hyperkalemia, Metabolic Acidosis, and Hyponatremia",
+      "Hyperuricemia, Hyperglycemia, and Hypercalcemia"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Summary: Hyperuricemia, Hyperglycemia, and Hypercalcemia. Thiazide metabolic adverse effects: Hyperuricemia (competes with uric acid secretion), Hyperglycemia (inhibits insulin release), Hypercalcemia, and Hypokalemic metabolic alkalosis.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-094",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Spironolactone blocks mineralocorticoid receptors to reduce mortality in HFrEF. What endocrine adverse effect occurs with Spironolactone but is avoided by the selective antagonist Eplerenone?",
+    "questionImage": null,
+    "options": [
+      "Gynecomastia and impotence",
+      "Hypopituitarism",
+      "Thyroid storm",
+      "Cushing syndrome"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Gynecomastia and impotence. Spironolactone binds androgen and progesterone receptors non-selectively, causing gynecomastia, breast tenderness, and impotence. Eplerenone is mineralocorticoid-selective.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-095",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Sacubitril/Valsartan (ARNI) combines a Neprilysin inhibitor with an ARB. What mandatory safety protocol must be observed when transitioning a patient from an ACE Inhibitor to Sacubitril/Valsartan?",
+    "questionImage": null,
+    "options": [
+      "Immediate high-dose potassium",
+      "Atropine pre-treatment",
+      "36-hour ACE inhibitor washout",
+      "Six-month taper"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Summary: 36-hour ACE inhibitor washout. Both ACE inhibitors and Neprilysin inhibitors prevent bradykinin degradation. Co-administration or overlapping within 36 hours causes massive bradykinin accumulation and angioedema.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-096",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Which three evidence-based Beta-Blockers are approved to reduce mortality in HFrEF, and when must they be initiated?",
+    "questionImage": null,
+    "options": [
+      "Carvedilol, metoprolol succinate, bisoprolol; start when stable",
+      "Labetalol, nebivolol, timolol; start after transplant",
+      "Atenolol, propranolol, esmolol; start in shock",
+      "Nadolol, pindolol, acebutolol; start if K+ over 6"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Carvedilol, metoprolol succinate, bisoprolol; start when stable. Only Carvedilol, Metoprolol Succinate (ER), and Bisoprolol have proven HFrEF survival benefit. They MUST be initiated when the patient is stable and non-congested, at low starting doses.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-097",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "SGLT2 Inhibitors (Dapagliflozin, Empagliflozin) reduce cardiovascular mortality and heart failure hospitalizations across which spectrum of ejection fractions?",
+    "questionImage": null,
+    "options": [
+      "Acute pulmonary edema only",
+      "All EF ranges",
+      "LVEF above 70% only",
+      "HFrEF with type 1 diabetes only"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: All EF ranges. Dapagliflozin and Empagliflozin reduce CV death and HF hospitalizations across HFrEF, HFmrEF, and HFpEF regardless of diabetic status (DAPA-HF, EMPEROR-Reduced, EMPEROR-Preserved).",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-098",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Digoxin inhibits myocardial Na+/K+-ATPase. What serum therapeutic target range applies in heart failure, what electrolyte imbalance precipitates digitalis toxicity, and what is the pathognomonic visual symptom?",
+    "questionImage": null,
+    "options": [
+      "10-15 ng/mL; hyponatremia; nystagmus",
+      "0.5-0.9 ng/mL; hypokalemia; yellow-green halos",
+      "3.0-5.0 ng/mL; hyperkalemia; blindness",
+      "0.1-0.2 ng/mL; hypercalcemia; ptosis"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Summary: 0.5-0.9 ng/mL; hypokalemia; yellow-green halos. Target digoxin concentration in HFrEF is 0.5–0.9 ng/mL. Hypokalemia enhances digoxin binding to Na+/K+-ATPase. Toxicity presents with arrhythmias, GI distress, and yellow-green halos.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-099",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "Ivabradine reduces heart failure hospitalizations by blocking SA node If funny channels. What baseline cardiac status is required before initiating Ivabradine?",
+    "questionImage": null,
+    "options": [
+      "Sinus rhythm, rate 70 or more on beta-blocker",
+      "Complete heart block present",
+      "Atrial fibrillation with rate under 50",
+      "Ventricular tachycardia present"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Sinus rhythm, rate 70 or more on beta-blocker. Ivabradine acts specifically on SA node If channels. It requires sinus rhythm and resting HR >= 70 bpm despite optimal beta-blocker dosing to reduce hospitalizations.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
+  },
+  {
+    "id": "MD207-2NDSHIFT-100",
+    "subject": "Pharmacology",
+    "topic": "2nd shifting exam",
+    "question": "In Acute Decompensated Heart Failure with cardiogenic shock ('Cold and Wet'), why is the PDE-3 inhibitor Milrinone preferred over Dobutamine in patients receiving chronic Beta-Blocker therapy?",
+    "questionImage": null,
+    "options": [
+      "Inhibits PDE-3, bypassing beta-receptors",
+      "Stimulates alpha-1 receptors strongly",
+      "Given orally as a single dose",
+      "Blocks hepatic aldosterone synthesis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Summary: Inhibits PDE-3, bypassing beta-receptors. Dobutamine relies on b1 receptor activation, which is blunted by chronic beta-blocker therapy. Milrinone inhibits intracellular PDE-3 directly, elevating cAMP independently of beta-receptors.",
+      "images": []
+    },
+    "tags": [
+      "2nd shifting exam"
+    ]
   }
 ]
