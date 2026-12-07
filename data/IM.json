@@ -4298,5 +4298,2205 @@
     "tags": [
       "2nd Shifting"
     ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-001",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 24-year-old female presents with a 3-month history of fatigue, cold intolerance, and pica (craving ice). Physical examination reveals conjunctival pallor and koilonychia. Laboratory evaluation demonstrates: Hgb 8.5 g/dL, MCV 68 fL, Ferritin 8 ng/mL (low), Total Iron Binding Capacity (TIBC) 450 µg/dL (elevated), and Serum Iron 22 µg/dL (low). What is the primary underlying pathophysiologic mechanism of her anemia?",
+    "questionImage": null,
+    "options": [
+      "Stem cell destruction",
+      "Impaired DNA synthesis",
+      "Hepcidin-driven iron trapping",
+      "Depleted iron stores"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Iron deficiency anemia is characterized by depleted systemic iron stores (low serum ferritin <15 ng/mL, high TIBC, low serum iron, low transferrin saturation <15%). Depleted iron impairs heme synthesis, resulting in microcytic hypochromic red blood cells (MCV <80 fL) with clinical signs of tissue iron deficiency such as pica and koilonychia (spoon nails). Why the other options are incorrect: A: describes aplastic anemia B: describes megaloblastic anemia (B12/folate deficiency) C: describes anemia of chronic disease",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-002",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old male with long-standing rheumatoid arthritis presents with progressive fatigue. Laboratory studies show: Hgb 10.2 g/dL, MCV 84 fL, Serum Iron 30 µg/dL (low), TIBC 210 µg/dL (low), and Serum Ferritin 380 ng/mL (elevated). Which cytokine-mediated acute-phase reactant is directly responsible for suppressing intestinal iron absorption and macrophage iron release in this condition?",
+    "questionImage": null,
+    "options": [
+      "Erythropoietin",
+      "Tumor Necrosis Factor-alpha (TNF-α)",
+      "Hepcidin",
+      "Interleukin-1 (IL-1)"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Hepcidin is a liver-synthesized acute-phase reactant induced by inflammatory cytokines (primarily IL-6). Hepcidin binds to and internalizes ferroportin (the sole cellular iron exporter) on enterocytes and macrophages, trapping iron within cells and producing the low serum iron / high ferritin pattern of Anemia of Chronic Disease (ACD). Why the other options are incorrect: D: , (C), and (D) do not directly degrade ferroportin",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-003",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 30-year-old male of Mediterranean descent undergoes routine employment screening. He is asymptomatic. Peripheral blood count shows: Hgb 11.5 g/dL, RBC count 6.2 × 10¹²/L (elevated relative to degree of anemia), and MCV 62 fL. Peripheral blood smear reveals target cells and microcytic hypochromic red cells. Hemoglobin electrophoresis demonstrates elevated HbA_2 (4.8%). What is the definitive diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Alpha-thalassemia trait",
+      "Sideroblastic anemia",
+      "Iron deficiency anemia",
+      "Beta-thalassemia minor"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Beta-thalassemia minor (trait) presents with mild microcytic anemia (MCV <70 fL), disproportionately elevated RBC count (>5.5 × 10¹²/L), target cells, and elevated HbA_2 (>3.5%) on hemoglobin electrophoresis due to decreased β-globin chain synthesis. Why the other options are incorrect: A: has normal HbA_2 B: shows ringed sideroblasts C: has low ferritin and normal HbA_2",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-004",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old chronic alcoholic male presents with severe weakness and numbness in his lower extremities. Physical examination shows pallor, loss of vibration and proprioception in both feet, and a positive Romberg sign. Complete blood count shows Hgb 7.1 g/dL, MCV 118 fL, and WBC 2.8 × 10³/µL. Peripheral blood smear displays macro-ovalocytes and hypersegmented neutrophils (>5 lobes). Serum methylmalonic acid (MMA) and homocysteine are both significantly elevated. What is the underlying etiology?",
+    "questionImage": null,
+    "options": [
+      "Pyridoxine (Vitamin B6) deficiency",
+      "Lead poisoning",
+      "Folate deficiency",
+      "Vitamin B12 (Cobalamin) deficiency"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Vitamin B12 (cobalamin) deficiency impairs DNA synthesis, causing megaloblastic macrocytic anemia (MCV >100 fL) with hypersegmented neutrophils (>5 lobes) and subacute combined degeneration of the spinal cord (dorsal column demyelination causing loss of proprioception/vibration and Romberg sign). Both methylmalonic acid (MMA) and homocysteine are elevated in B12 deficiency (whereas only homocysteine is elevated in folate deficiency). Why the other options are incorrect: A: causes sideroblastic microcytic anemia B: causes microcytic anemia with basophilic stippling C: has normal MMA levels and no neurological dorsal column deficits",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-005",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 19-year-old college student presents with acute fever, fatigue, and jaundice following treatment with trimethoprim-sulfamethoxazole for a urinary tract infection. Physical examination demonstrates scleral icterus and splenomegaly. Laboratory findings: Hgb 7.8 g/dL, Reticulocyte count 8.5%, elevated unconjugated bilirubin, and low haptoglobin. Peripheral blood smear reveals Heinz bodies and bite cells. What is the primary biochemical defect?",
+    "questionImage": null,
+    "options": [
+      "Glutamic acid to valine mutation at codon 6 of the beta-globin gene",
+      "Ankyrin or spectrin membrane defect",
+      "Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency",
+      "Pyruvate kinase deficiency"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "G6PD deficiency is an X-linked recessive enzymatic defect impairing NADPH generation, exposing RBCs to oxidative stress from sulfa drugs or infection. Oxidized denatured hemoglobin precipitates as Heinz bodies, which are excised by splenic macrophages creating \"bite cells\" and triggering acute intravascular/extravascular hemolysis. Why the other options are incorrect: A: defines Sickle Cell Anemia B: causes hereditary spherocytosis D: lacks Heinz bodies",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-006",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 45-year-old female presents with severe fatigue, petechiae on her lower legs, and recurrent epistaxis over the past two weeks. Complete blood count shows pancytopenia: Hgb 6.2 g/dL, WBC 1.2 × 10³/µL, Neutrophils 0.3 × 10³/µL, and Platelets 12 × 10³/µL. Reticulocyte count is 0.1%. Bone marrow core biopsy demonstrates a markedly hypocellular, acellular marrow composed almost entirely of fat cells and stromal tissue without dysplastic or malignant cells. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Primary Myelofibrosis",
+      "Myelodysplastic Syndrome (MDS)",
+      "Aplastic Anemia",
+      "Acute Myelogenous Leukemia (AML)"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Aplastic anemia is bone marrow failure caused by autoimmune T-cell destruction of hematopoietic stem cells, presenting as pancytopenia (anemia, neutropenic infections, thrombocytopenic bleeding) with a severely hypocellular, fatty bone marrow on core biopsy. Why the other options are incorrect: A: demonstrates marrow fibrosis B: shows hypercellular marrow with dysplastic maturation D: shows >20% blasts",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-007",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 35-year-old female presents with fatigue and jaundice. Direct Antiglobulin Test (Coombs test) is strongly positive for IgG at 37°C. Peripheral blood smear reveals numerous spherocytes without central pallor. What is the first-line pharmacotherapy for this condition?",
+    "questionImage": null,
+    "options": [
+      "Splenectomy",
+      "Corticosteroids",
+      "Plasma exchange",
+      "Rituximab"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Warm Autoimmune Hemolytic Anemia (AIHA) is driven by IgG autoantibodies targeting RBC surface antigens at 37°C, leading to partial extravascular phagocytosis in the spleen and spherocyte formation (positive Direct Coombs test). First-line therapy is high-dose corticosteroids (e.g., prednisone). Why the other options are incorrect: A: is reserved for steroid-refractory warm AIHA C: is first-line for TTP D: is for cold agglutinin disease or refractory AIHA",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-008",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 68-year-old male presents with severe low back pain and weakness. Routine urinalysis shows proteinuria, but dipstick is negative for albumin. Serum protein electrophoresis (SPEP) reveals a dense monoclonal gamma-globulin peak (M-spike). X-rays demonstrate multiple punched-out lytic lesions in the cranium and lumbar spine. Bone marrow biopsy shows >25% plasma cells. Which mechanism accounts for his osteolytic bone destruction?",
+    "questionImage": null,
+    "options": [
+      "PTHrP-driven osteoblast growth",
+      "RANK-L release by myeloma cells",
+      "Amyloid deposition in periosteum",
+      "Invasion by lymphoblasts"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Multiple Myeloma malignant plasma cells secrete RANK-Ligand (RANK-L) and inhibit osteoprotegerin (OPG), causing marked osteoclast activation and osteolytic bone destruction (punched-out lytic lesions, bone pain, hypercalcemia, pathologic fractures). Why the other options are incorrect: A: is false as osteoblasts are suppressed D: and (D) do not drive RANK-L osteoclast destruction",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-009",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 52-year-old male presents with severe fatigue, early satiety, and left upper quadrant abdominal discomfort. Physical examination reveals massive splenomegaly extending 10 cm below the left costal margin. CBC demonstrates WBC 145 × 10³/µL with a complete spectrum of granulocytic precursors (myelocytes, metamyelocytes, myeloblasts 2%) and basophilia. Cytogenetic testing reveals t(9;22)(q34;q11) translocation. Which oncogenic fusion protein is generated by this mutation?",
+    "questionImage": null,
+    "options": [
+      "BCR-ABL1",
+      "C-MYC",
+      "BCL2",
+      "PML-RARA"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Chronic Myelogenous Leukemia (CML) is defined by the Philadelphia chromosome t(9;22)(q34;q11), fusing BCR to ABL1. The resulting BCR-ABL1 constitutive tyrosine kinase drives massive granulocytic proliferation, basophilia, and splenomegaly. Why the other options are incorrect: B: is for Burkitt lymphoma t(8;14) C: is for Follicular lymphoma t(14;18) D: is pathognomonic for APL t(15;17)",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-010",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old male presents with headache, dizziness, blurry vision, and intense generalized pruritus after taking a hot shower. Physical examination shows facial plethora and splenomegaly. Laboratory findings: Hgb 19.2 g/dL, Hematocrit 58%, WBC 14.5 × 10³/µL, and Platelets 520 × 10³/µL. Serum erythropoietin (EPO) level is suppressed. What somatic mutation is found in >95% of patients with this disorder?",
+    "questionImage": null,
+    "options": [
+      "BRAF V600E mutation",
+      "NPM1 mutation",
+      "JAK2 V617F mutation",
+      "FLT3-ITD mutation"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Polycythemia Vera (PV) is a chronic myeloproliferative neoplasm driven by the gain-of-function JAK2 V617F somatic mutation (>95% of cases), rendering hematopoietic progenitors erythropoietin-independent. This produces pan-myelosis, hyperviscosity, low serum EPO, and aquatic pruritus (due to mast cell degranulation). Why the other options are incorrect: D: , (C), and (D) are not associated with PV",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-011",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 6-year-old boy presents with fever, bone pain, and widespread petechiae. Physical examination reveals generalized painless lymphadenopathy and hepatosplenomegaly. Complete blood count shows Hgb 7.0 g/dL, Platelets 20 × 10³/µL, and WBC 45 × 10³/µL with 75% lymphoblasts. Flow cytometry shows CD10+, CD19+, and TdT+ immatures. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Hodgkin lymphoma",
+      "CLL",
+      "Pre-B cell ALL",
+      "AML"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Pre B-cell Acute Lymphoblastic Leukemia (ALL) is the most common childhood leukemia, presenting with bone marrow failure (pancytopenia, petechiae), bone pain, hepatosplenomegaly, lymphadenopathy, and >20% lymphoblasts expressing CD10 (CALLA), CD19, and nuclear TdT. Why the other options are incorrect: A: lacks circulating lymphoblasts B: affects older adults D: blasts are myeloperoxidase/CD33+",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-012",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 70-year-old asymptomatic male has an incidental finding of leukocytosis on routine CBC: WBC 38 × 10³/µL with 85% mature-appearing lymphocytes. Peripheral blood smear displays numerous \"smudge cells\" (basket cells). Flow cytometry shows a monoclonal B-cell population expressing CD5, CD19, and CD23. What is the expected disease course and management strategy for this patient?",
+    "questionImage": null,
+    "options": [
+      "Watch-and-wait observation",
+      "Urgent marrow transplantation",
+      "Emergent leukapheresis",
+      "Immediate induction chemotherapy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Chronic Lymphocytic Leukemia (CLL) is a monoclonal neoplasm of mature-appearing CD5+ CD19+ CD23+ B-cells presenting with marked lymphocytosis and fragile \"smudge cells\". Asymptomatic early-stage CLL follows an indolent course and is managed with observation (\"watch and wait\"). Why the other options are incorrect: D: , (C), and (D) cause unnecessary toxicity in asymptomatic indolent CLL",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-013",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 28-year-old male presents with painless swelling in his left cervical lymph node. Node biopsy reveals a polymorphous inflammatory background interspersed with binucleated giant cells containing prominent eosinophilic inclusion-like nucleoli (\"owl-eye\" appearance) expressing CD15 and CD30. What is the cell of origin for this classic Reed-Sternberg cell?",
+    "questionImage": null,
+    "options": [
+      "T-helper cell",
+      "Macrophage",
+      "Germinal center B cell",
+      "Natural killer cell"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Reed-Sternberg cells in Hodgkin Lymphoma are giant, binucleated, crippled germinal center B-lymphocytes that have lost immunoglobulin gene expression and express CD15 and CD30. Why the other options are incorrect: A: , (C), and (D) are not the origin of Reed-Sternberg cells",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-014",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 72-year-old female presents with persistent macrocytic anemia and neutropenia. Bone marrow biopsy reveals a hypercellular marrow with dysplastic erythroid and granulocytic maturation, ringed sideroblasts, and 4% blasts. Cytogenetic analysis reveals an isolated deletion of the long arm of chromosome 5 [del(5q)]. What is the primary clinical classification of this disorder?",
+    "questionImage": null,
+    "options": [
+      "Aplastic Anemia",
+      "Myelodysplastic Syndrome (MDS)",
+      "Acute Myelogenous Leukemia (AML)",
+      "Chronic Myelomonocytic Leukemia (CMML)"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Myelodysplastic Syndromes (MDS) are clonal myeloid stem cell disorders characterized by ineffective hematopoiesis, peripheral cytopenias, hypercellular bone marrow with dysplastic lineages, and risk of AML transformation. Isolated del(5q) defines a distinct favorable MDS subtype. Why the other options are incorrect: A: has empty hypocellular marrow C: requires >20% blasts D: has persistent monocytosis >1 × 10³/µL",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-015",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 26-year-old female presents with scattered petechiae over her lower extremities and easy bruising for 5 days following a viral upper respiratory infection. She has no history of joint swelling or deep tissue bleeding. Laboratory studies: Hgb 13.5 g/dL, WBC 6.8 × 10³/µL, Platelets 14 × 10³/µL, PT 11.5 sec (normal), and aPTT 28 sec (normal). Peripheral blood smear shows large platelets without schistocytes. What is the pathophysiology of Immune Thrombocytopenia (ITP)?",
+    "questionImage": null,
+    "options": [
+      "Factor VIII deficiency",
+      "Anti-GPIIb/IIIa autoantibodies",
+      "Tissue factor release",
+      "ADAMTS13 deficiency"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Immune Thrombocytopenia (ITP) is an autoimmune disorder where anti-GPIIb/IIIa autoantibodies opsonize platelets, leading to premature clearance by splenic macrophages. Isolated severe thrombocytopenia presents with mucocutaneous bleeding (petechiae, purpura) while PT, aPTT, and coagulation factors remain normal. Why the other options are incorrect: A: causes Hemophilia A C: causes DIC D: causes TTP",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-016",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 32-year-old female presents to the emergency department with confusion, low-grade fever, purpura, and abdominal pain. Laboratory evaluation reveals: Hgb 7.2 g/dL, Platelets 9 × 10³/µL, Creatinine 2.4 mg/dL, PT and aPTT normal. Peripheral blood smear displays abundant schistocytes (fragmented red cells) and helmet cells. What enzyme deficiency causes this thrombotic microangiopathy?",
+    "questionImage": null,
+    "options": [
+      "Protein C deficiency",
+      "Factor XIII deficiency",
+      "ADAMTS13 deficiency",
+      "Antithrombin III deficiency"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Thrombotic Thrombocytopenic Purpura (TTP) is caused by a severe deficiency of ADAMTS13 (<10%), the metalloproteinase that cleaves ultralarge von Willebrand Factor (vWF) multimers. Uncleaved vWF multimers induce systemic microvascular platelet thrombosis, causing microangiopathic hemolytic anemia (schistocytes), thrombocytopenia, renal dysfunction, fever, and neurological deficits. Why the other options are incorrect: B: , (C), and (D) do not cleave vWF multimers",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-017",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 12-year-old boy presents with severe pain, swelling, and hemarthrosis of his left knee following minor trauma during a soccer game. He has a maternal uncle with a bleeding disorder. Laboratory testing shows: PT 11.8 sec (normal), aPTT 68 sec (prolonged), and Platelet count 240 × 10³/µL. Mixing study with normal plasma corrects the aPTT to normal. Specific factor assay demonstrates 2% Factor VIII activity. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Hemophilia A",
+      "Factor XI deficiency",
+      "von Willebrand Disease Type 1",
+      "Hemophilia B (Christmas Disease)"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Hemophilia A is an X-linked recessive bleeding disorder caused by Factor VIII deficiency, presenting with deep tissue hematomas, delayed surgical bleeding, and recurrent hemarthroses. Coagulation profile reveals isolated prolonged aPTT that corrects on 1:1 mixing study, with normal PT and normal platelets. Why the other options are incorrect: B: is Factor XI deficiency C: features abnormal platelet adhesion/ristocetin cofactor test D: is Factor IX deficiency",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-018",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 22-year-old female presents with frequent epistaxis, heavy menstrual bleeding (menorrhagia), and mucosal bleeding after dental cleanings. Family history is positive for bleeding in her mother and aunt. Laboratory values: Platelet count 210 × 10³/µL, PT 12.0 sec, aPTT 38 sec (slightly prolonged), Bleeding time elevated, and Ristocetin cofactor activity markedly decreased. What is the primary function of the deficient protein?",
+    "questionImage": null,
+    "options": [
+      "Inactivation of activated protein C",
+      "Platelet adhesion and factor VIII carrier",
+      "Fibrin strand cross-linking",
+      "Fibrinogen cleavage to fibrin"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "von Willebrand Factor (vWF) mediates primary hemostasis by bridging platelet GPIb receptors to injured subendothelial collagen and serves as the protective carrier protein for plasma Factor VIII (explaining the mild aPTT prolongation). Deficient vWF causes mucosal bleeding, menorrhagia, and decreased ristocetin-induced platelet agglutination. Why the other options are incorrect: A: describes Protein S C: describes Factor XIII D: describes thrombin",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-019",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 48-year-old male with acute promyelocytic leukemia (APL) develops oozing from peripheral IV lines, hematuria, and widespread ecchymoses. Laboratory evaluation confirms: Platelets 22 × 10³/µL, PT 24 sec (prolonged), aPTT 58 sec (prolonged), Fibrinogen 75 mg/dL (markedly low), and D-dimer >20 µg/mL (markedly elevated). What process drives this condition?",
+    "questionImage": null,
+    "options": [
+      "Primary hyperfibrinolysis alone",
+      "Megakaryocyte autoimmune destruction",
+      "Isolated factor IX deficiency",
+      "Systemic coagulation and fibrinolysis"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Disseminated Intravascular Coagulation (DIC) is an acute consumptive coagulopathy triggered by systemic tissue factor release (e.g., APL promyelocytic granules). Uncontrolled thrombin generation leads to microvascular thrombosis, consumption of clotting factors and platelets (prolonged PT, prolonged aPTT, thrombocytopenia, low fibrinogen), and secondary hyperfibrinolysis (markedly elevated D-dimer). Why the other options are incorrect: C: , (C), and (D) do not capture the systemic activation of both coagulation and fibrinolysis",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-020",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 60-year-old male with end-stage cirrhosis secondary to chronic hepatitis C presents with hematemesis. Laboratory workup reveals PT/INR 2.2 and aPTT 48 sec. Which coagulation factor remains at normal or elevated levels in liver failure because it is synthesized by endothelial cells rather than hepatocytes?",
+    "questionImage": null,
+    "options": [
+      "Factor VIII",
+      "Factor X",
+      "Factor VII",
+      "Factor II (Prothrombin)"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Factor VIII is synthesized primarily by sinusoidal endothelial cells throughout the body (and vascular endothelium), not by hepatocytes. In end-stage liver failure, all hepatocyte-synthesized factors (II, V, VII, IX, X, XI) are depressed, while Factor VIII levels remain normal or elevated. Why the other options are incorrect: D: , (B), and (D) are strictly synthesized by liver hepatocytes. --- Module 13: Musculoskeletal & Articular System (Items 21–40)",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-021",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 42-year-old female complains of bilateral hand pain and stiffness. On examination, there is painful restriction of both active and passive range of motion across her PIP and MCP joints bilaterally, accompanied by diffuse joint bogginess and warmth. What anatomical compartment is primarily involved?",
+    "questionImage": null,
+    "options": [
+      "Periarticular bursa",
+      "Joint capsule and synovium",
+      "Enthesis insertion site",
+      "Flexor tendon sheath"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Articular disease involves structures inside the joint capsule (synovium, cartilage, capsular ligaments). It characteristically presents with diffuse swelling, bogginess, and restriction of both active and passive range of motion due to pain or mechanical stiffness. Why the other options are incorrect: D: , (C), and (D) represent extra-articular structures where passive ROM is typically preserved",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-022",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 55-year-old male presents with right shoulder pain following repetitive overhead lifting. Physical examination reveals localized point tenderness over the greater tuberosity and subacromial space. Active shoulder abduction is restricted and painful between 60° and 120°, but passive range of motion is full and completely painless. What clinical category best describes this finding?",
+    "questionImage": null,
+    "options": [
+      "Inflammatory polyarthritis",
+      "Septic monoarthritis",
+      "Intra-articular disease",
+      "Extra-articular disease"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Extra-articular pathology (tendinitis, bursitis) involves focal tenderness in periarticular tissues. Because muscle contraction stresses tendons/bursae, active range of motion is restricted and painful, whereas passive range of motion is full and pain-free (as the joint capsule itself is uninvolved). Why the other options are incorrect: B: and (D) are articular diseases C: limits passive ROM",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-023",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old male presents with right knee pain that worsens late in the afternoon after walking and improves with rest. He reports brief morning stiffness lasting 10 minutes upon waking. Examination shows bony enlargement and coarse crepitus on passive flexion, without palpable warmth or erythema. What duration of morning stiffness classically differentiates non-inflammatory (degenerative) joint disease from inflammatory arthritis?",
+    "questionImage": null,
+    "options": [
+      "Under 30 min versus over 60 min",
+      "Over 120 min versus under 10 min",
+      "Absent in inflammatory arthritis",
+      "No diagnostic value"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "According to Bates and McGee, morning stiffness duration is a key diagnostic discriminator: non-inflammatory joint disease (e.g., Osteoarthritis) produces brief morning gel phenomena lasting <30 minutes, whereas inflammatory arthritis (e.g., RA) causes prolonged morning stiffness lasting >60 minutes. Why the other options are incorrect: B: , (C), and (D) state incorrect or inverted clinical thresholds",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-024",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "Arthrocentesis of a swollen, warm right knee yields yellow, translucent fluid with a WBC count of 12,500/µL with 65% PMNs, normal glucose, and high viscosity. How is this synovial fluid classified?",
+    "questionImage": null,
+    "options": [
+      "Class II (Non-inflammatory)",
+      "Class III (Inflammatory)",
+      "Class I (Normal)",
+      "Class IV (Septic)"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Synovial fluid classification: * Class I (Normal/Non-inflammatory): WBC <200/µL * Class II (Non-inflammatory/OA): WBC 200–2,000/µL * Class III (Inflammatory/Gout/RA): WBC 2,000–50,000/µL with >50% PMNs * Class IV (Septic): WBC >50,000/µL with >75–90% PMNs. A WBC count of 12,500/µL falls squarely into Class III Inflammatory. Why the other options are incorrect: C: , (B), and (D) do not match the WBC count range",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-025",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 28-year-old male presents with acute onset of fever (38.9°C) and an exquisitely painful, swollen right knee. Arthrocentesis produces opaque, purulent fluid with a WBC count of 88,000/µL with 92% PMNs. Gram stain reveals intracellular Gram-negative diplococci. What is the immediate priority management?",
+    "questionImage": null,
+    "options": [
+      "Allopurinol and colchicine",
+      "Joint drainage and IV antibiotics",
+      "Intra-articular corticosteroid",
+      "Outpatient NSAID course"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "A monoarticular fluid WBC count of 88,000/µL (>50,000/µL) with >90% neutrophils and Gram-negative diplococci confirms septic arthritis (gonococcal/bacterial). Septic arthritis is an orthopaedic emergency requiring immediate parenteral antibiotics and joint aspiration/drainage to prevent irreversible cartilage necrosis. Why the other options are incorrect: A: , (C), and (D) delay life-saving septic joint drainage",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-026",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 70-year-old female presents with chronic bilateral knee pain. Physical examination shows bilateral varus deformity, bony margin enlargement, joint line tenderness, and coarse crepitus. According to McGee, which physical exam finding possesses the highest positive likelihood ratio (LR+) for knee osteoarthritis?",
+    "questionImage": null,
+    "options": [
+      "Presence of patellar ballottement",
+      "Palpable joint warmth",
+      "Bony enlargement (LR+ = 11.8)",
+      "Morning stiffness >60 minutes"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "According to McGee's Evidence-Based Physical Diagnosis, bony margin enlargement has the highest positive likelihood ratio (LR+ = 11.8) for knee osteoarthritis among individual physical exam findings. Why the other options are incorrect: A: has LR+ = 2.5 B: has LR+ = 0.3$ (warmth argues against OA) D: argues for inflammatory arthritis",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-027",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old female presents with bony swellings over her distal interphalangeal (DIP) and proximal interphalangeal (PIP) joints of both hands. Metacarpophalangeal (MCP) joints are completely spared. What are the osteophytic enlargements at the DIP joints called?",
+    "questionImage": null,
+    "options": [
+      "Heberden nodes",
+      "Rheumatoid nodules",
+      "Bouchard nodes",
+      "Tophi"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "In hand osteoarthritis, osteophytic bony enlargements at the distal interphalangeal (DIP) joints are called Heberden nodes, whereas osteophytes at the proximal interphalangeal (PIP) joints are called Bouchard nodes. The MCP joints are characteristically spared in primary OA. Why the other options are incorrect: B: are non-bony inflammatory subcutaneous nodules C: defines PIP nodes D: are urate crystal deposits",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-028",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 38-year-old female presents with widespread body aches, fatigue, unrefreshing sleep, and cognitive clouding for 8 months. Physical examination shows no joint swelling, erythema, or synovitis, but reveals diffuse exquisite tenderness over 14 of 18 specific anatomical tender points upon 4 kg digital pressure. Laboratory studies including ESR, CRP, ANA, and RF are completely normal. What is the underlying pathophysiologic mechanism?",
+    "questionImage": null,
+    "options": [
+      "Urate crystal deposition",
+      "Autoimmune synovial pannus",
+      "Inflammatory myositis",
+      "Central pain sensitization"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Fibromyalgia is a non-articular, non-inflammatory pain disorder characterized by central pain sensitization (amplified central nociceptive signaling), widespread musculoskeletal pain, unrefreshing sleep, and tenderness across ≥ 11 of 18 standard tender points without joint synovitis or elevated inflammatory markers. Why the other options are incorrect: A: causes gout B: causes RA C: causes myositis with elevated CK",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-029",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 54-year-old male wakes up in the middle of the night with excruciating pain, redness, and severe swelling of his left first metatarsophalangeal (MTP) joint (podagra). Synovial fluid aspiration under polarized light microscopy demonstrates needle-shaped crystals with strong negative birefringence (yellow parallel to the compensator axis). What is the composition of these crystals?",
+    "questionImage": null,
+    "options": [
+      "Monosodium urate (MSU)",
+      "Cholesterol",
+      "Calcium pyrophosphate dihydrate (CPPD)",
+      "Basic calcium phosphate"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Acute gouty arthritis (podagra in 80% of first flares at the 1st MTP) is caused by monosodium urate (MSU) crystal deposition triggering NLRP3 inflammasome activation in neutrophils. Polarized light microscopy confirms needle-shaped, strongly negatively birefringent MSU crystals (yellow parallel to the red compensator axis). Why the other options are incorrect: B: is seen in chronic bursal cysts C: defines CPPD (rhomboid, positively birefringent) D: causes apatite disease",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-030",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 72-year-old male presents with acute pain and swelling in his right knee. Knee X-ray shows linear chondrocalcinosis within the articular cartilage. Arthrocentesis demonstrates rhomboid-shaped crystals with weak positive birefringence (blue parallel to the compensator axis). What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Septic arthritis",
+      "Osteoarthritis",
+      "CPPD (pseudogout)",
+      "Acute gout"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Calcium Pyrophosphate Deposition Disease (CPPD / Pseudogout) presents as acute monoarthritis (most commonly in the knee) characterized by radiographic chondrocalcinosis and rhomboid-shaped, weakly positively birefringent crystals (blue parallel to the compensator axis). Why the other options are incorrect: A: shows bacteria B: lacks rhomboid crystals D: crystals are needle-shaped and negatively birefringent",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-031",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A clinician performs a physical examination on a patient's knee to evaluate for a minor joint effusion (4–8 mL). The clinician milks the suprapatellar pouch downward, strokes the medial joint space upward, and taps the lateral aspect while watching the medial joint line. A visible fluid wave reforms on the medial aspect. What is this maneuver called?",
+    "questionImage": null,
+    "options": [
+      "Bulge sign",
+      "Patellar ballottement test",
+      "Lachman test",
+      "Balloon sign"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "The bulge sign is the most sensitive test for detecting minor knee effusions (4–8 mL). Milking fluid from the suprapatellar pouch downward and stroking the medial side forces fluid into the lateral recess; tapping the lateral aspect forces a visible fluid wave back across the medial joint line (LR+ = 2.6$). Why the other options are incorrect: B: detects large floating patella effusions C: tests anterior cruciate ligament stability D: detects major effusions",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-032",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "To assess a large, tense knee joint effusion, the examiner places the thumb and index finger of one hand over the medial and lateral margins of the patella and compresses the suprapatellar pouch with the other hand. Fluid is felt pushing the resting fingers outward. What is the mechanism of this positive sign?",
+    "questionImage": null,
+    "options": [
+      "Popliteal artery compression",
+      "Subcutaneous fat displacement",
+      "Medial collateral ligament stretch",
+      "Fluid shifting between compartments"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "The balloon sign detects major, tense knee effusions. Compressing the suprapatellar pouch against the femur increases hydraulic pressure within the distended capsule, transmitting a palpable fluid wave outward against the resting fingers placed over the medial and lateral joint lines. Why the other options are incorrect: B: , (C), and (D) do not describe hydraulic capsular fluid wave transmission",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-033",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old male with long-standing, poorly controlled hyperuricemia presents with firm, knobby, painless swellings over his olecranon bursae, Achilles tendons, and ear helices. One lesion on the finger has unroofed, discharging white chalk-like material. What is the histopathologic feature of a gouty tophus?",
+    "questionImage": null,
+    "options": [
+      "Non-caseating granuloma",
+      "Urate core with giant cell granuloma",
+      "Synovial hyperplasia with lymphocytes",
+      "Subchondral avascular necrosis"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "A gouty tophus is a chronic deposit of monosodium urate crystals in periarticular tissues, bursae, or cartilage, surrounded by a chronic foreign-body granulomatous inflammatory reaction composed of histiocytes, lymphocytes, and multinucleated giant cells. Why the other options are incorrect: A: describes tuberculosis C: describes RA synovium D: describes osteonecrosis",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-034",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 48-year-old male presenting with acute right knee pain and fever is evaluated. Which diagnostic test is mandatory to definitively rule out septic arthritis before initiating immunosuppressive or urate-lowering therapy?",
+    "questionImage": null,
+    "options": [
+      "Serum uric acid level",
+      "Arthrocentesis with culture",
+      "MRI of the knee",
+      "Plain knee radiograph"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Red Flag rule: Any patient presenting with an acute, warm, monoarticular arthritis must undergo urgent diagnostic arthrocentesis with synovial fluid Gram stain, culture, cell count, and crystal analysis to definitively rule out septic arthritis before starting steroids or allopurinol. Why the other options are incorrect: A: serum uric acid can be normal during acute gout flares D: and (D) cannot rule out active bacterial infection",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-035",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 50-year-old female with osteoarthritis of the knee undergoes physical examination. The examiner palpates a painful, boggy swelling in the posteromedial aspect of the popliteal fossa. What is the anatomic origin of this popliteal (Baker's) cyst?",
+    "questionImage": null,
+    "options": [
+      "Popliteal artery aneurysm",
+      "Cruciate ligament herniation",
+      "Prepatellar bursa inflammation",
+      "Gastrocnemius bursa distension"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "A popliteal (Baker's) cyst is a distension of the gastrocnemius-semimembranosus bursa located in the posteromedial popliteal fossa, arising from chronic knee joint effusion and intra-articular pressure secondary to osteoarthritis or rheumatoid arthritis. Why the other options are incorrect: B: , (C), and (D) represent incorrect anatomic bursae or structures",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-036",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 30-year-old female presents with symmetric polyarthritis involving her PIP, MCP, and wrist joints for 8 weeks, accompanied by morning stiffness lasting 90 minutes. Physical examination reveals a \"swan-neck\" deformity on her right 3rd digit. What anatomical tendon defect produces a swan-neck deformity?",
+    "questionImage": null,
+    "options": [
+      "Flexor profundus rupture",
+      "MCP flexion deformity",
+      "PIP hyperextension with DIP flexion",
+      "Extensor avulsion (mallet finger)"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "A swan-neck deformity in rheumatoid arthritis consists of hyperextension of the PIP joint accompanied by flexion of the DIP joint, resulting from lateral band displacement dorsally and volar plate laxity. Why the other options are incorrect: A: causes loss of DIP flexion B: is a simple flexor contracture D: is mallet finger",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-037",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "During hand examination of a patient with suspected de Quervain stenosing tenosynovitis, the examiner asks the patient to make a fist over her folded thumb and gently flexes the wrist in an ulnar direction, eliciting severe pain over the radial styloid. What is this maneuver called?",
+    "questionImage": null,
+    "options": [
+      "Tinel sign",
+      "Finkelstein test",
+      "Phalen test",
+      "Allen test"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "The Finkelstein test evaluates for de Quervain stenosing tenosynovitis of the abductor pollicis longus and extensor pollicis brevis tendons. Enclosing the thumb in a fist and flexing the wrist in an ulnar direction reproduces sharp pain over the radial styloid. Why the other options are incorrect: C: and (C) assess Median nerve compression in Carpal Tunnel Syndrome D: assesses radial/ulnar artery patency",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-038",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 52-year-old male presents with pain over the palmar aspect of his left 4th digit. When he flexes his hand into a fist and then opens it, the 4th finger catches and snaps audibly before extending. Palpation demonstrates a nodule and tenderness over the palmar metacarpal head. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Trigger finger",
+      "Ganglion cyst",
+      "Heberden node",
+      "Dupuytren contracture"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Trigger digit (stenosing flexor tenosynovitis) is caused by nodular thickening of the flexor tendon or narrowing of the first annular (A1) pulley at the palmar metacarpal head, causing painful snapping or catching during active finger flexion and extension. Why the other options are incorrect: B: is a cystic wall mass C: is a DIP osteophyte D: is palmar fascial nodular thickening causing fixed flexion",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-039",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "Laboratory evaluation of skeletal chemistry in a 68-year-old female with diffuse bone pain reveals: Serum Calcium 11.8 mg/dL (elevated), Phosphorus 2.0 mg/dL (low), and Intact Parathyroid Hormone (PTH) 145 pg/mL (significantly elevated). Bone densitometry confirms severe cortical bone resorption. What is the underlying endocrine disorder?",
+    "questionImage": null,
+    "options": [
+      "Primary hyperparathyroidism",
+      "Vitamin D toxicity",
+      "PTHrP hypercalcemia",
+      "Secondary hyperparathyroidism"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Primary hyperparathyroidism (most commonly a solitary parathyroid adenoma) produces uninhibited PTH secretion, causing hypercalcemia, hypophosphatemia, and accelerated osteoclast-mediated bone resorption. Why the other options are incorrect: B: suppresses PTH C: features suppressed PTH with elevated PTHrP D: features elevated PTH with low or normal calcium and hyperphosphatemia",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-040",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 60-year-old male with chronic knee pain undergoes knee radiography. The X-ray demonstrates asymmetric joint space narrowing, subchondral sclerosis, osteophyte formation, and subchondral cysts. Which disease process do these radiographic cardinal signs establish?",
+    "questionImage": null,
+    "options": [
+      "Ankylosing spondylitis",
+      "Osteoarthritis",
+      "Gouty arthritis",
+      "Rheumatoid arthritis"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "The four cardinal radiographic features of Osteoarthritis (Degenerative Joint Disease) are: (1) asymmetric joint space narrowing, (2) subchondral bone sclerosis (eburnation), (3) marginal osteophyte formation, and (4) subchondral pseudocysts. Why the other options are incorrect: A: shows sacroiliitis and bamboo spine. --- Module 14: Integumentary System (Items 41–60) C: shows punched-out \"rat-bite\" erosions D: shows marginal erosions and periarticular osteopenia",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-041",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "During a physical examination of a 22-year-old male, the clinician observes a flat, circumscribed change in skin color measuring 0.5 cm in diameter on his arm. The lesion cannot be palpated with eyes closed. What is the correct primary lesion terminology?",
+    "questionImage": null,
+    "options": [
+      "Plaque",
+      "Papule",
+      "Patch",
+      "Macule"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "According to Bates, a macule is a flat, non-palpable skin lesion with circumscribed color change measuring <1.0 cm in diameter. Why the other options are incorrect: A: plaque is a raised lesion >1.0 cm B: papule is a raised lesion <1.0 cm C: patch is a flat lesion >1.0 cm",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-042",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 45-year-old female presents with a raised, solid, palpable skin lesion measuring 2.5 cm in diameter on her anterior thigh. The surface is flat-topped and rough. What is the primary skin lesion classification?",
+    "questionImage": null,
+    "options": [
+      "Papule",
+      "Plaque",
+      "Nodule",
+      "Wheal"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "A plaque is a raised, palpable, solid skin lesion measuring >1.0 cm in diameter, often formed by the confluence of smaller papules. Why the other options are incorrect: A: papule is <1.0 cm C: nodule is a deep spherical lesion D: wheal is transient edema",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-043",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 28-year-old male presents with a linear array of small, fluid-filled raised lesions measuring 3 mm in diameter on his forearm following exposure to poison ivy. What primary skin lesion term applies?",
+    "questionImage": null,
+    "options": [
+      "Pustule",
+      "Macule",
+      "Bulla",
+      "Vesicle"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "A vesicle is a small, raised, fluid-filled skin lesion measuring <1.0 cm (or <0.5 cm) containing clear serous fluid. Why the other options are incorrect: A: pustule contains purulent fluid B: macule is flat C: bulla is fluid-filled >1.0 cm",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-044",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old male presents with a large, fluid-filled blister measuring 3.0 cm in diameter on his lower leg. The fluid is clear. What primary lesion term describes a fluid-filled lesion >1.0 cm?",
+    "questionImage": null,
+    "options": [
+      "Pustule",
+      "Vesicle",
+      "Cyst",
+      "Bulla"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "A bulla is a fluid-filled raised skin lesion measuring >1.0 cm in diameter containing serous or transudative fluid. Why the other options are incorrect: A: pustule contains pus B: vesicle is <1.0 cm C: cyst is an encapsulated fluid/semi-solid sac",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-045",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 16-year-old male presents with erythematous papules and lesions filled with purulent yellow fluid on his face and upper chest. What primary lesion term applies to an elevated fluid-filled cavity containing leukocytes?",
+    "questionImage": null,
+    "options": [
+      "Vesicle",
+      "Wheal",
+      "Pustule",
+      "Patch"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "A pustule is a small, circumscribed, elevated skin lesion containing purulent exudate (leukocytes and cellular debris). Why the other options are incorrect: A: vesicle contains clear serous fluid B: wheal is dermal edema D: patch is flat >1 cm",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-046",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 35-year-old female presents with transient, intensely itchy, raised erythematous area of cutaneous edema that changes in shape and disappears within 12 hours. What primary skin lesion is described?",
+    "questionImage": null,
+    "options": [
+      "Wheal (Urticaria)",
+      "Nodule",
+      "Plaque",
+      "Telangiectasia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "A wheal (urticarial lesion) is an edematous, raised, transient erythematous plaque caused by localized dermal capillary vasodilation and fluid extravasation (mast cell histamine release) that evolves and shifts within 24 hours. Why the other options are incorrect: C: , (C), and (D) are fixed skin structures",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-047",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old male presents for evaluation of a pigmented lesion on his back. The lesion is asymmetric when bisected, has notched and irregular borders, contains dark black and brown color variations, measures 8 mm in diameter, and has noticeably enlarged over the past 3 months according to his wife. According to the JAMA Rational Clinical Examination update, which feature of the ABCDE criteria carries the highest positive likelihood ratio (LR+) for cutaneous melanoma?",
+    "questionImage": null,
+    "options": [
+      "Border irregularity (LR+ 2.1)",
+      "Reported change (LR+ 11.0)",
+      "Diameter over 6 mm (LR+ 2.3)",
+      "Asymmetry (LR+ 2.1)"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "In the JAMA Rational Clinical Examination evidence update, patient-reported Enlargement/Change (E) carries the single highest positive likelihood ratio (LR+ = 11.0, 95% CI: 8.5–14.0) for detecting malignant melanoma among the ABCDE criteria. Why the other options are incorrect: D: , (B), and (D) have lower likelihood ratios (LR+ \\approx 1.6–2.3)",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-048",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "When evaluating a suspicious pigmented nevus using the ABCDE screening tool, what threshold of positive features justifies proceeding to diagnostic biopsy or urgent referral?",
+    "questionImage": null,
+    "options": [
+      "All 5 features must be present",
+      "Only if bleeding is observed",
+      "Diameter >15 mm exclusively",
+      "At least 1 or 2 positive features"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "According to Bates and JAMA RCE guidelines, if 1 or 2 positive ABCDE criteria are present on screening examination, the probability of melanoma increases significantly (LR+ ≥ 2.6$), justifying proceeding to diagnostic excisional biopsy or urgent referral. Why the other options are incorrect: A: requiring all 5 features misses early thin melanomas B: and (D) miss non-ulcerated or small-diameter nodular melanomas",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-049",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 32-year-old female presents with an intensely itchy, scaling erythematous rash in her antecubital and popliteal fossae for 6 months. She has a personal history of asthma and allergic rhinitis. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Lichen planus",
+      "Seborrheic dermatitis",
+      "Psoriasis vulgaris",
+      "Atopic Dermatitis (Eczema)"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Atopic Dermatitis (Eczema) is a chronic pruritic inflammatory dermatosis characterized by itchy, lichenified erythematous scaling flexural plaques (antecubital and popliteal fossae) associated with an atopic diathesis (asthma, allergic rhinitis). Why the other options are incorrect: A: presents as purple polygonal papules B: affects oily seborrheic areas C: affects extensor surfaces",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-050",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 40-year-old male presents with well-demarcated, silvery-scaled erythematous plaques over his extensor elbows and knees. Pinpoint bleeding is elicited when a scale is gently lifted (Auspitz sign). What is the underlying histopathologic mechanism?",
+    "questionImage": null,
+    "options": [
+      "Exotoxin cleavage of desmoglein-1",
+      "Dermal malar atrophy",
+      "T-cell keratinocyte hyperproliferation",
+      "IgE-mediated mast cell release"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Psoriasis vulgaris is driven by T-helper cell (Th1/Th17) cytokine signaling (IL-17, IL-23, TNF-α) that causes marked keratinocyte hyperproliferation, hyperkeratosis, parakeratosis, and epidermal acanthosis with dilated dermal capillaries (producing pinpoint bleeding / Auspitz sign upon scale removal). Why the other options are incorrect: A: causes staphylococcal scalded skin syndrome B: is seen in lupus D: causes urticaria",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-051",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 25-year-old medical student presents with annular ring-shaped scaling lesions with central clearing on his trunk after playing wrestling. Potassium Hydroxide (KOH) preparation of skin scrapings reveals segmented hyphae with arthrospores. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Candidiasis",
+      "Pityriasis rosea",
+      "Tinea corporis",
+      "Erythema multiforme"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Tinea corporis (fungal dermatophytosis) presents as annular erythematous plaques with active scaly advancing borders and central clearing. Diagnostic KOH wet mount reveals septate fungal hyphae. Why the other options are incorrect: A: displays pseudohyphae and budding yeasts B: shows herald patch and Christmas tree distribution D: shows targetoid lesions",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-052",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 50-year-old female presents with recurring facial flushing, telangiectasias, and inflammatory papules over her nose and cheeks triggered by hot beverages and alcohol consumption. Comedones are noticeably absent. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Dermatomyositis",
+      "Rosacea",
+      "Systemic Lupus Erythematosus (Malar rash)",
+      "Acne vulgaris"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Rosacea is a chronic facial vascular dermatosis presenting with central facial flushing, telangiectasias, papules, and pustules triggered by heat, hot drinks, and alcohol. Unlike acne vulgaris, comedones are characteristically absent. Why the other options are incorrect: A: heliotrope rash affects eyelids C: malar rash spares nasolabial folds D: requires open/closed comedones",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-053",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 68-year-old male receiving trimethoprim-sulfamethoxazole for a UTI develops high fever, mucosal sloughing of the lips and conjunctiva, and painful, dusky erythematous macules over 35% of his total body surface area. Lateral pressure on target-like skin causes top layers to slip off (positive Nikolsky sign). Skin biopsy confirms full-thickness epidermal necrosis. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "DRESS Syndrome",
+      "Stevens-Johnson Syndrome (SJS)",
+      "Toxic Epidermal Necrolysis (TEN)",
+      "Staphylococcal Scalded Skin Syndrome (SSSS)"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Toxic Epidermal Necrolysis (TEN) is a life-threatening Severe Cutaneous Adverse Reaction (SCAR) characterized by widespread full-thickness epidermal necrosis, mucosal involvement (>2 sites), positive Nikolsky sign, and epidermal detachment involving >30% of total body surface area (SJS involves <10%; SJS/TEN overlap is 10–30%). Why the other options are incorrect: A: features eosinophilia and organ involvement without sheets of epidermal detachment B: SJS involves <10% TBSA D: affects neonates via exotoxin A/B cleavage without full-thickness mucosal necrosis",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-054",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 42-year-old male treated with carbamazepine 3 weeks ago develops fever, facial edema, diffuse morbilliform skin eruption, lymphadenopathy, and prominent eosinophilia (18%). Liver enzymes show AST 350 U/L and ALT 420 U/L. What Drug Reaction with Systemic Symptoms syndrome is presented?",
+    "questionImage": null,
+    "options": [
+      "Fixed Drug Eruption",
+      "DRESS Syndrome",
+      "Acute Generalized Exanthematous Pustulosis (AGEP)",
+      "Anaphylaxis"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "DRESS (Drug Reaction with Eosinophilia and Systemic Symptoms) Syndrome is a severe delayed drug reaction (latency 2–6 weeks) presenting with fever, facial edema, diffuse morbilliform rash, prominent eosinophilia, lymphadenopathy, and internal organ involvement (most commonly hepatitis with elevated transaminases). Why the other options are incorrect: A: presents as a single recurrent dusky patch C: presents with hundreds of sterile non-follicular pustules D: occurs within minutes",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-055",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 70-year-old male with chronic hepatitis C virus infection presents with non-palpable purpura over both lower extremities and arthralgias. Urinalysis shows hematuria and proteinuria. Biopsy of a purpuric lesion shows leukocytoclastic vasculitis of small dermal blood vessels. What underlying mechanism produces vasculitic purpura?",
+    "questionImage": null,
+    "options": [
+      "Immune-complex deposition in vessel walls",
+      "Direct capillary trauma",
+      "Severe thrombocytopenia",
+      "Vitamin C deficiency"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Vasculitic purpura (e.g., leukocytoclastic vasculitis secondary to cryoglobulinemia or immune complexes) is palpable because immune-complex deposition in post-capillary venule walls activates complement, recruiting neutrophils that cause fibrinoid necrosis and erythrocyte extravasation into the dermis. Why the other options are incorrect: B: causes non-palpable ecchymoses C: causes non-palpable petechiae D: causes scurvy pericapillary hemorrhages",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-056",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 55-year-old male with a history of heavy alcohol use presents with abdominal distension, palmar erythema, gynecomastia, and multiple vascular lesions on his upper chest consisting of a central red arteriole with radiating capillary branches that blanch upon central pressure. What are these skin manifestations called?",
+    "questionImage": null,
+    "options": [
+      "Petechiae",
+      "Spider angiomas",
+      "Cherry angiomas",
+      "Venous lakes"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Spider telangiectasias (spider angiomas) are dilated superficial arterioles with radiating capillary legs that blanch upon central pressure, caused by hyperestrogenemia due to impaired hepatic steroid metabolism in liver cirrhosis. Why the other options are incorrect: A: are pinpoint platelet extravasations C: are benign non-blanching vascular papules D: are dark blue venous ectasias on lips/ears",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-057",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 60-year-old female presents with diffuse, bright red skin redness and scaling involving >90% of her total body surface area (erythroderma). She is shivering and hypothermic. What major systemic complication requires urgent monitoring in patients with generalized erythroderma?",
+    "questionImage": null,
+    "options": [
+      "Acute pulmonary embolism",
+      "Severe hyperthermia and dehydration",
+      "High-output heart failure and hypothermia",
+      "Primary renal artery stenosis"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Generalized erythroderma (>90% TBSA cutaneous erythema) causes massive cutaneous vasodilation leading to excessive heat dissipation (hypothermia), high-output cardiac failure from increased skin blood flow, and severe protein-losing enteropathy/dermatopathy. Why the other options are incorrect: B: , (C), and (D) are not the primary acute hemodynamic complications of erythroderma",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-058",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 22-year-old female presents with smooth, non-scarring, patch-like hair loss on her scalp without scaling or erythema. Pull test at the margin yields exclamation-mark hairs. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Alopecia areata",
+      "Tinea capitis",
+      "Androgenetic alopecia",
+      "Telogen effluvium"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Alopecia areata is an autoimmune T-cell-mediated attack on hair follicles, producing smooth, circumscribed, non-scarring patches of hair loss with diagnostic \"exclamation-point\" short tapered hairs at the expanding margins. Why the other options are incorrect: B: causes scaly patchy alopecia with broken hairs C: produces male/female pattern thinning D: causes diffuse stress-induced shedding",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-059",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 30-year-old male presents with a painless, target-like (bullseye) erythematous rash with central clearing (erythema migrans) measuring 12 cm on his thigh 10 days after a hiking trip in New England. What vector-borne pathogen causes this manifestation?",
+    "questionImage": null,
+    "options": [
+      "Borrelia burgdorferi",
+      "Treponema pallidum",
+      "Epstein-Barr virus",
+      "Rickettsia rickettsii"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Erythema migrans is the pathognomonic early localized skin lesion of Lyme Disease, caused by the spirochete Borrelia burgdorferi transmitted by Ixodes tick bites. Why the other options are incorrect: B: causes primary syphilitic chancre C: causes infectious mononucleosis D: causes Rocky Mountain Spotted Fever",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-060",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old female presents with an intensely painful rash on her right thorax. Examination reveals grouped 2–4 mm vesicles on an erythematous base distributed strictly along the R6 dermatome, not crossing the midline. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Herpes Zoster (Shingles)",
+      "Allergic Contact Dermatitis",
+      "Bullous Pemphigoid",
+      "Herpes Simplex Virus Type 1"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Herpes Zoster (Shingles) is caused by reactivation of varicella-zoster virus (VZV) latent in dorsal root ganglia, presenting as painful grouped vesicles on an erythematous base distributed unilaterally along a single sensory dermatome without crossing the midline. Why the other options are incorrect: B: lacks dermatomal mapping. --- Module 15: Chest & Breast (Items 61–80) C: presents with autoimmune tense bullae D: recurs orally/genitally",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-061",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "During a routine Clinical Breast Examination (CBE) of an asymptomatic 48-year-old female, the clinician inspects the breasts in four standardized positions. What specific position is designed to contract the pectoral muscles and accentuate subtle skin dimpling or nipple retraction caused by an underlying breast carcinoma?",
+    "questionImage": null,
+    "options": [
+      "Arms relaxed at sides",
+      "Hands pressed on hips",
+      "Lying prone",
+      "Supine with pillow"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Asking the patient to press her hands firmly against her hips contracts the pectoralis major muscles. This maneuver stresses the suspensory Cooper ligaments; if a carcinoma is tethered to underlying fascia, muscle contraction accentuates subtle skin dimpling, contour asymmetry, or nipple retraction. Why the other options are incorrect: A: is the baseline resting view C: is not used in CBE D: flattens tissue for palpation",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-062",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "When performing systematic palpation of the breast during CBE, which examination search pattern is validated as the most thorough technique for detecting breast masses?",
+    "questionImage": null,
+    "options": [
+      "Concentric circular pattern",
+      "Vertical strip (lawnmower) pattern",
+      "Radial spoke (clock-face) pattern",
+      "Random quadrant palpation"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "According to Bates and the JAMA Rational Clinical Exam literature, the vertical strip pattern (lawnmower technique) moving in overlapping vertical lines from axilla to sternum and clavicle to bra line is the single most thorough and validated palpation technique for detecting breast masses. Why the other options are incorrect: A: and (B) leave unexamined gaps at the outer borders and tail of Spence D: leads to missed quadrants",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-063",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "When palpating breast tissue using the pads of the 2nd, 3rd, and 4th fingers, what standardized depth pressure technique should be applied at each examining point to ensure complete coverage from skin to rib cage?",
+    "questionImage": null,
+    "options": [
+      "Single light pressure",
+      "Rapid tapping motion",
+      "Light, medium, deep pressure",
+      "Deep pressure only"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Standardized CBE technique requires applying three levels of pressure (light for superficial tissue, medium for intermediate tissue, and deep for deep tissue adjacent to the rib cage) in small concentric circles at every examining point. Why the other options are incorrect: A: , (C), and (D) fail to inspect all sagittal depth planes",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-064",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 22-year-old female presents with a smooth, firm, highly mobile, non-tender breast mass measuring 2.0 cm in her upper outer right quadrant. The mass does not change in size across her menstrual cycle. Ultrasound demonstrates a well-circumscribed, oval hypoechoic mass without acoustic shadowing. What is the most common benign diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Invasive Ductal Carcinoma",
+      "Fat Necrosis",
+      "Intraductal Papilloma",
+      "Fibroadenoma"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Fibroadenoma is the most common benign breast tumor in young women (<30 years), presenting as a firm, smooth, round or oval, rubbery, highly mobile, non-tender mass that is well-circumscribed on ultrasound without acoustic shadowing. Why the other options are incorrect: A: is hard, irregular, and fixed B: follows blunt trauma C: causes bloody nipple discharge",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-065",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 44-year-old female presents with a 2-month history of painful, swollen breast nodules that enlarge and become markedly tender prior to her menses. Physical examination demonstrates bilateral, diffuse, rope-like nodularity without a single dominant hard mass or axillary lymphadenopathy. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Mastitis",
+      "Fibrocystic breast changes",
+      "Mammary Duct Ectasia",
+      "Inflammatory Breast Cancer"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Fibrocystic breast changes are benign nodular, rope-like densities commonly found in women aged 25–50 years that characteristically exhibit premenstrual swelling, lumpiness, and tenderness due to cyclic hormonal stimulation. Why the other options are incorrect: A: presents with fever and localized acute infection C: presents with green multiduct discharge D: presents with diffuse peau d'orange edema",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-066",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 32-year-old female presents with spontaneous, unilateral, serosanguinous (bloody) nipple discharge from a single lactiferous duct opening in her left breast. Physical examination reveals no palpable breast mass or skin changes. Mammogram is negative. What is the most common underlying cause of bloody single-duct nipple discharge?",
+    "questionImage": null,
+    "options": [
+      "Benign Intraductal Papilloma",
+      "Fibroadenoma",
+      "Mastitis",
+      "Nonpuerperal galactorrhea"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Benign Intraductal Papilloma is a solitary neoplastic growth within a lactiferous duct and represents the single most common cause of spontaneous, unilateral, bloody or serosanguinous single-duct nipple discharge in women aged 30–50 years. Why the other options are incorrect: B: rarely involves duct openings C: causes purulent discharge D: causes bilateral milky discharge",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-067",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 50-year-old female presents with a firm, painful breast mass 3 weeks after sustaining blunt trauma in a motor vehicle collision. Physical examination reveals a 2.5 cm irregular mass with ecchymosis and subtle skin retraction. Biopsy reveals lipid-laden macrophages, foamy histiocytes, and giant cells surrounding necrotic adipocytes. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Invasive Lobular Carcinoma",
+      "Radial Scar",
+      "Mammary Duct Ectasia",
+      "Fat Necrosis"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Fat necrosis of the breast is a benign inflammatory process that mimics breast cancer clinically and radiologically following blunt trauma or surgery. Histopathology reveals foamy lipid-laden macrophages, giant cells, and lipid vacuoles surrounding necrotic adipocytes. Why the other options are incorrect: A: lacks foamy histiocytes and trauma history B: features sclerosing lesions C: features dilated duct inflammation",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-068",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old female presents with a 4-month history of a persistent, itchy, red, scaly, eczematous rash over her right nipple and areola. The nipple is flattened and has developed a small erosion. Standard topical hydrocortisone cream for 6 weeks produced no improvement. Biopsy of the nipple epidermis reveals large malignant cells with clear cytoplasm (Paget cells). What underlying condition is associated with Paget disease of the breast in >95% of cases?",
+    "questionImage": null,
+    "options": [
+      "Contact dermatitis from bra dye",
+      "Underlying DCIS or invasive carcinoma",
+      "Superficial fungal infection",
+      "Benign duct ectasia"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Paget disease of the breast presents as a malignant intraepidermal eruption over the nipple-areola complex. Biopsy shows large adenocarcinoma cells with clear cytoplasm (Paget cells) invading the epidermis, which is associated with an underlying Ductal Carcinoma in Situ (DCIS) or invasive ductal carcinoma in >95% of cases. Why the other options are incorrect: A: responds to topical steroids C: responds to antifungals D: lacks Paget cells",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-069",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old female presents with a hard, irregular, non-tender, non-mobile mass measuring 3.0 cm in the upper outer quadrant of her left breast. Physical examination demonstrates skin dimpling and a retracted nipple. Axillary examination reveals two hard, fixed central axillary lymph nodes measuring 1.5 cm. What physical examination findings strongly raise the pre-test probability of breast malignancy?",
+    "questionImage": null,
+    "options": [
+      "Soft, rubbery, mobile mass",
+      "Bilateral milky discharge",
+      "Hard, fixed mass with dimpling",
+      "Diffuse bilateral tenderness"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Physical exam signs with high positive predictive value for breast malignancy include a mass that is hard, irregular in contour, poorly circumscribed, fixed to skin or pectoral fascia, accompanied by skin dimpling, nipple retraction, or firm, fixed axillary lymphadenopathy. Why the other options are incorrect: A: , (C), and (D) represent benign fibroadenoma, fibrocystic changes, or galactorrhea",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-070",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "When assessing a palpable breast mass for anatomic fixation, the clinician moves the mass while the patient relaxes her arm, and then re-evaluates mobility while the patient presses her hand firmly against her hip. If the mass becomes fixed only when the hand is pressed against the hip, to what underlying structure is the tumor attached?",
+    "questionImage": null,
+    "options": [
+      "Pectoral fascia",
+      "Dermal epidermis",
+      "Rib cage and intercostal muscles",
+      "Clavicle"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "According to Bates, if a mass is mobile when the arm relaxes but becomes fixed when the hand is pressed against the hip, it is attached to the pectoral fascia (pectoralis major muscle). If it remains fixed even when the arm relaxes, it is anchored to the rib cage and intercostal muscles. Why the other options are incorrect: B: pulls skin dimpling in all positions C: remains fixed when relaxed D: is outside breast bounds",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-071",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "Which anatomical region of the breast contains the highest density of glandular tissue and accounts for >50% of all breast carcinomas?",
+    "questionImage": null,
+    "options": [
+      "Upper outer quadrant",
+      "Upper inner quadrant",
+      "Lower inner quadrant",
+      "Subareolar zone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "The Upper Outer Quadrant (which extends into the axillary Tail of Spence) contains the highest concentration of glandular epithelial tissue and accounts for >50% of all primary breast carcinomas. Why the other options are incorrect: B: , (C), and (D) contain less glandular tissue volume",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-072",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old female is diagnosed with invasive breast carcinoma. Histopathologic analysis demonstrates single files of small, uniform malignant cells infiltrating the stroma in an \"Indian file\" pattern with loss of E-cadherin expression. What histological subtype is described?",
+    "questionImage": null,
+    "options": [
+      "Mucinous Carcinoma",
+      "Medullary Carcinoma",
+      "Invasive Lobular Carcinoma",
+      "Invasive Ductal Carcinoma"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Invasive Lobular Carcinoma is histologically characterized by single files of malignant cells infiltrating stroma in an \"Indian file\" pattern due to mutational loss of the cell-cell adhesion protein E-cadherin. Why the other options are incorrect: A: shows extracellular mucin pools B: shows lymphoplasmacytic infiltrate D: forms malignant ductal structures with intact E-cadherin",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-073",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 48-year-old female undergoes core needle biopsy of a suspicious cluster of microcalcifications detected on screening mammography. Biopsy reveals cytologically malignant ductal epithelial cells filling lactiferous ducts without penetration through the myoepithelial basement membrane. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Ductal Carcinoma in Situ (DCIS)",
+      "Invasive Ductal Carcinoma",
+      "Atypical Ductal Hyperplasia",
+      "Lobular Carcinoma in Situ (LCIS)"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Ductal Carcinoma in Situ (DCIS) is a non-invasive malignant proliferation of ductal epithelial cells contained entirely within the lactiferous ducts without breach of the myoepithelial basement membrane, typically presenting as clustered microcalcifications on screening mammography. Why the other options are incorrect: B: breaches the basement membrane C: is benign hyperplasia D: involves lobules",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-074",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "Immunohistochemical staining of an excised invasive breast carcinoma shows: Estrogen Receptor (ER) negative, Progesterone Receptor (PR) negative, and HER2/neu protein expression negative (0). What clinical entity is defined by this marker profile?",
+    "questionImage": null,
+    "options": [
+      "Triple-negative cancer",
+      "HER2-enriched cancer",
+      "Luminal B cancer",
+      "Luminal A cancer"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Triple-Negative Breast Cancer (TNBC) is an aggressive histological subtype defined by the complete absence of Estrogen Receptor (ER-), Progesterone Receptor (PR-), and HER2/neu protein expression (0 or 1+). Why the other options are incorrect: B: is ER-/HER2+ C: is ER+/HER2+ D: is ER+/PR+/HER2-",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-075",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 55-year-old female with inflammatory breast cancer presents with diffuse erythema, warmth, and marked thickening and edema of the skin over her right breast, giving it an orange-peel appearance (peau d'orange). What lymphatic mechanism produces peau d'orange?",
+    "questionImage": null,
+    "options": [
+      "S. aureus lymphangitis",
+      "Subclavian vein thrombosis",
+      "Tumor emboli in dermal lymphatics",
+      "Parasternal node enlargement"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Peau d'orange (orange-peel skin) in inflammatory breast cancer is caused by tumor emboli obstructing dermal lymphatic channels, leading to severe localized lymphedema around tethered hair follicles. Why the other options are incorrect: B: , (C), and (D) do not describe malignant dermal lymphatic occlusion",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-076",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 68-year-old male presents with a hard, painless, eccentric mass measuring 1.8 cm beneath his left nipple with overlying skin fixation. Mammogram and core needle biopsy confirm invasive ductal carcinoma. What is a major predisposing genetic risk factor for male breast cancer?",
+    "questionImage": null,
+    "options": [
+      "Factor V Leiden mutation",
+      "Hemochromatosis",
+      "BRCA2 gene mutation",
+      "ApoE4 allele"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "While male breast cancer is rare (1% of all breast cancers), inherited germline mutations in the BRCA2 gene confer a significant relative risk (6–10% lifetime risk in male carriers). Why the other options are incorrect: A: , (C), and (D) do not predispose to male breast cancer",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-077",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "During clinical examination of the axilla in a sitting patient, how should the patient's arm be positioned while the examiner palpates the central axillary lymph nodes deep against the chest wall?",
+    "questionImage": null,
+    "options": [
+      "Extended behind the spine",
+      "Abducted above 180 degrees",
+      "Pressed firmly against hip",
+      "Relaxed and supported by examiner"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "To palpate the central axillary lymph nodes effectively, the patient's arm should be relaxed and supported by the examiner's hand. This relaxes the chest wall and pectoral muscles, allowing the examiner's fingers to press deep into the axillary apex against the chest wall. Why the other options are incorrect: B: and (C) tighten pectoral muscles, obscuring axillary nodes",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-078",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 54-year-old female with left breast cancer is found to have enlarged, hard supraclavicular lymph nodes on physical examination. What TNM clinical stage classification applies when metastasis is present in supraclavicular lymph nodes?",
+    "questionImage": null,
+    "options": [
+      "Stage IIIB",
+      "Stage I",
+      "Stage IIIC (N3)",
+      "Stage IIA"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "In the TNM staging system for breast cancer, metastasis to ipsilateral supraclavicular lymph nodes is classified as N3 disease, placing the patient automatically into Stage IIIC (advanced regional nodal disease). Why the other options are incorrect: B: , (B), and (C) represent earlier regional nodal stages",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-079",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "What major systemic reproductive risk factor increases lifetime relative risk for developing breast cancer by prolonging uninterrupted endogenous estrogen exposure?",
+    "questionImage": null,
+    "options": [
+      "Late menarche and early menopause",
+      "Long-term breastfeeding",
+      "Early menarche, late menopause, nulliparity",
+      "Multiple early pregnancies"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Major reproductive risk factors for breast cancer relate to the total duration of uninterrupted endogenous estrogen exposure: early menarche (<12 years), late menopause (>55 years), nulliparity, and advanced age at first full-term pregnancy (>30 years). Why the other options are incorrect: A: , (C), and (D) reduce lifetime estrogen exposure and lower risk",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-080",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 35-year-old male presents with bilateral, symmetric, tender disc-like enlargement of subareolar glandular breast tissue measuring 3.0 cm. He takes spironolactone for liver cirrhosis. How is this distinguished from fatty breast enlargement?",
+    "questionImage": null,
+    "options": [
+      "Occurs only in females",
+      "Firm glandular disc under areola",
+      "Fat causes nipple retraction",
+      "Fat is hard and fixed"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "True gynecomastia presents as a firm, tender, concentric disc of glandular tissue located directly beneath the nipple-areolar complex (>2.0 cm), whereas pseudogynecomastia (obesity) consists of soft, diffuse fatty enlargement without a discrete firm glandular subareolar mass. Why the other options are incorrect: D: , (C), and (D) state false clinical statements. --- Module 16: Respiratory System & Thoracic Neoplasms (Items 81–100)",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-081",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old male smoker presents with fever, cough productive of rusty sputum, and right lower lobe pleuritic chest pain. Physical examination demonstrates bronchial breath sounds, increased tactile fremitus, dullness to percussion, and egophony over the right posterior lower lung field. What physical sound change defines egophony?",
+    "questionImage": null,
+    "options": [
+      "Low-pitched snoring sound",
+      "Inaudible whispered words",
+      "Fine end-inspiratory popping",
+      "Nasal high-pitched 'ay' over consolidation"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Egophony is an abnormal transmitted voice sound where the spoken long \"ee\" sound is heard through the stethoscope over consolidated lung tissue as a nasal, high-pitched \"ay\" (E-to-A transition), caused by enhanced transmission of high-frequency sounds through airless consolidated lung. Why the other options are incorrect: A: describes rhonchi B: describes diminished voice resonance C: describes crackles",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-082",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "According to McGee, what is the positive likelihood ratio (LR+) of egophony for diagnosing lobar lung consolidation in a patient presenting with fever and cough?",
+    "questionImage": null,
+    "options": [
+      "LR+ = 1.2",
+      "LR+ = 0.4$",
+      "LR+ = 12.5",
+      "LR+ = 4.1"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "According to McGee's Evidence-Based Physical Diagnosis, the presence of egophony in a patient presenting with fever and cough increases the probability of lobar pneumonia with a positive likelihood ratio of LR+ = 4.1 (95% CI: 2.4–7.0$). Why the other options are incorrect: A: , (C), and (D) do not reflect the validated LR value",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-083",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 68-year-old male with severe dyspnea is found to have a large left-sided pleural effusion. Physical examination over the left lung base shows dullness to percussion, absent breath sounds, and markedly diminished tactile fremitus. Why is tactile fremitus decreased in pleural effusion, whereas it is increased in lobar pneumonia?",
+    "questionImage": null,
+    "options": [
+      "Fluid insulates lung from chest wall",
+      "Effusion widens the airways",
+      "Pneumonia destroys vocal cords",
+      "Fluid conducts vibrations better"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Low-frequency vocal vibrations (<200 Hz) travel efficiently through dense, airless consolidated lung directly to the chest wall (increasing tactile fremitus). Conversely, a liquid pleural effusion acts as an insulating space pushing the lung away from the chest wall, dampening low-frequency vibrations and causing decreased tactile fremitus. Why the other options are incorrect: D: , (C), and (D) represent false physical acoustic principles",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-084",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 64-year-old male with a 40 pack-year smoking history presents with progressive exertional dyspnea and chronic morning cough. Physical examination shows a barrel-shaped chest (increased AP diameter), decreased chest expansion, hyperresonant percussion notes bilaterally, distant breath sounds, and a laryngeal height ≤ 4.0 cm. What physical exam finding possesses high specificity for severe airflow obstruction in COPD?",
+    "questionImage": null,
+    "options": [
+      "Basal dullness to percussion",
+      "Coarse crackles clearing with cough",
+      "Pleural friction rub",
+      "Subxiphoid impulse, laryngeal height under 5.5 cm"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "McGee identifies subxiphoid cardiac impulse and a laryngeal height ≤ 5.5 cm (measured from thyroid cartilage to sternal notch at end-expiration) as high-specificity physical signs (LR+ = 3.6–4.6$) indicating severe hyperinflation and airflow obstruction in COPD. Why the other options are incorrect: A: indicates consolidation B: indicates bronchiectasis or fluid C: indicates pleuritis",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-085",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 55-year-old female presents with progressive dry cough and exertional dyspnea. Chest auscultation reveals fine, dry, late-inspiratory \"Velcro-like\" crackles over both lung bases, and short late-inspiratory musical sounds termed \"squawks\". What interstitial lung disorder is strongly suggested by Velcro crackles and inspiratory squawks?",
+    "questionImage": null,
+    "options": [
+      "Interstitial lung disease",
+      "Lobar pneumonia",
+      "Acute asthma attack",
+      "Chronic bronchitis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Fine, dry, end-inspiratory \"Velcro-like\" crackles at the lung bases combined with inspiratory \"squawks\" (short late-inspiratory musical sounds; LR+ = 3.2$) are characteristic physical exam findings of Interstitial Lung Disease (ILD) / Idiopathic Pulmonary Fibrosis. Why the other options are incorrect: B: features coarse crackles and egophony C: features wheezes D: features rhonchi",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-086",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 24-year-old asthmatic female presents to the urgent care clinic with wheezing and chest tightness. According to evidence-based physical diagnosis, what is the likelihood ratio of unforced wheezing for detecting airflow limitation during an acute airway obstruction?",
+    "questionImage": null,
+    "options": [
+      "LR+ = 2.6",
+      "LR+ = 15.0",
+      "LR+ = 0.2",
+      "LR+ = 50.0"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Unforced wheezing on auscultation has a positive likelihood ratio of LR+ = 2.6 for detecting chronic airflow limitation. During a methacholine challenge test, wheezing carries an LR+ = 6.0 for asthma. Why the other options are incorrect: B: , (C), and (D) do not represent the LR for wheezing",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-087",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "During chest percussion of a 22-year-old tall male presenting with sudden onset right-sided pleuritic chest pain and dyspnea, the right lung field demonstrates hyperresonance with absent breath sounds and absent tactile fremitus. What is the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Right lower lobe pneumonia",
+      "Massive pleural effusion",
+      "Pulmonary embolism",
+      "Spontaneous Pneumothorax"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "A spontaneous pneumothorax presents with sudden pleuritic chest pain, hyperresonance to percussion, and complete absence of breath sounds and tactile fremitus over the hyperinflated, air-filled pleural space separating the collapsed lung from the chest wall. Why the other options are incorrect: A: is dull to percussion B: is dull to percussion C: has normal percussion",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-088",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old smoker presents with a 3-month history of cough, hemoptysis (50 mL blood-streaked sputum), and 8 kg weight loss. Chest X-ray displays a 4.5 cm central hilar mass with post-obstructive atelectasis. Biopsy demonstrates sheets of polygonal cells with intercellular bridges and keratin pearls. What immunohistochemical marker is positive in this subtype of non-small cell lung cancer?",
+    "questionImage": null,
+    "options": [
+      "Chromogranin A",
+      "p40 / p63",
+      "CD30",
+      "TTF-1 (Thyroid Transcription Factor-1)"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Squamous Cell Carcinoma of the lung is a central hilar mass characterized by keratin pearls and intercellular bridges. On immunohistochemistry, it is positive for p40 and p63, and negative for TTF-1. Why the other options are incorrect: A: is positive in neuroendocrine tumors (SCLC) C: is positive in Reed-Sternberg cells D: is positive in adenocarcinoma",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-089",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 56-year-old female non-smoker presents with a 3.0 cm solitary peripheral lung nodule in the right upper lobe. Biopsy reveals glandular architecture with mucin production. What is the most common histological subtype of lung adenocarcinoma, and what immunohistochemical marker confirms the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Small cell carcinoma; synaptophysin",
+      "Large cell neuroendocrine; S100",
+      "Squamous carcinoma; p40",
+      "Adenocarcinoma; TTF-1 and Napsin A"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Adenocarcinoma is the most common lung cancer subtype (especially in non-smokers and females), typically presenting as a peripheral nodule/mass. Diagnostic immunohistochemistry confirms positivity for TTF-1 (Thyroid Transcription Factor-1) and Napsin A. Why the other options are incorrect: A: is chromogranin+ SCLC B: is S100+ melanoma/sarcoma C: is p40+ central squamous cell",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-090",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old heavy smoker presents with rapid-onset dyspnea, facial swelling, head fullness, and prominent dilation of veins over his neck and upper chest. Physical examination demonstrates facial plethora (redness and edema) and upper extremity edema. Chest CT reveals a central mediastinal mass compressing the Superior Vena Cava (SVC). What lung cancer histological subtype is the most common cause of Superior Vena Cava Syndrome?",
+    "questionImage": null,
+    "options": [
+      "Mesothelioma",
+      "Small cell carcinoma",
+      "Bronchial carcinoid",
+      "Peripheral adenocarcinoma"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "Small Cell Lung Carcinoma (SCLC) is a highly aggressive central neuroendocrine tumor that arises in major bronchi and invades the anterior mediastinum, representing the single most common cause (>70% of malignant cases) of Superior Vena Cava (SVC) Syndrome. Why the other options are incorrect: A: arises in the pleura C: is a low-grade carcinoid D: is peripheral",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-091",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 60-year-old male with Small Cell Lung Carcinoma presents with severe lethargy, confusion, and a serum sodium level of 114 mEq/L (severe hyponatremia) with low serum osmolality and hypertonic urine. What paraneoplastic endocrine syndrome is caused by tumor secretion of ectopic Antidiuretic Hormone?",
+    "questionImage": null,
+    "options": [
+      "PTHrP hypercalcemia",
+      "Lambert-Eaton syndrome",
+      "SIADH",
+      "Ectopic ACTH syndrome"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Syndrome of Inappropriate Antidiuretic Hormone (SIADH) secretion is a classic paraneoplastic endocrine syndrome caused by ectopic ADH production by Small Cell Lung Carcinoma cells, leading to excessive renal water reabsorption, severe dilutional hyponatremia, and low serum osmolality. Why the other options are incorrect: A: is caused by NSCLC B: causes neuromuscular weakness D: causes hypercortisolemia/Cushing",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-092",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 66-year-old male with a central squamous cell lung carcinoma presents with confusion, constipation, polyuria, and a corrected serum calcium level of 14.2 mg/dL. Intact PTH is suppressed (<4 pg/mL). What humoral mediator secreted by squamous cell lung carcinoma causes severe hypercalcemia of malignancy?",
+    "questionImage": null,
+    "options": [
+      "Aldosterone",
+      "Calcitonin",
+      "Erythropoietin",
+      "PTHrP"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Humoral Hypercalcemia of Malignancy in Squamous Cell Lung Carcinoma is mediated by tumor secretion of Parathyroid Hormone-Related Protein (PTHrP), which binds PTH-1 receptors in bone and kidney to drive bone resorption and renal calcium reabsorption while suppressing endogenous PTH. Why the other options are incorrect: B: , (C), and (D) do not mediate humoral hypercalcemia in squamous cell carcinoma",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-093",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old male with small cell lung cancer complains of progressive proximal muscle weakness in his thighs and hips, making it difficult to rise from a chair. Weakness improves noticeably after repetitive muscle exercise. Electrodiagnostic testing confirms facilitation. What paraneoplastic autoantibody mediates Lambert-Eaton Myasthenic Syndrome (LEMS)?",
+    "questionImage": null,
+    "options": [
+      "Anti-AChR antibodies",
+      "Anti-Mi-2 antibodies",
+      "Anti-MuSK antibodies",
+      "Presynaptic calcium channel antibodies"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Lambert-Eaton Myasthenic Syndrome (LEMS) is a paraneoplastic autoimmune disorder associated with Small Cell Lung Carcinoma, caused by autoantibodies against P/Q-type voltage-gated calcium channels (VGCC) on presynaptic motor nerve terminals, impairing ACh release. Repetitive nerve stimulation leads to post-exercise facilitation. Why the other options are incorrect: A: causes Myasthenia Gravis B: causes dermatomyositis C: causes atypical MG",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-094",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 62-year-old male smoker presents with a apical right lung mass (Pancoast tumor). Examination reveals right-sided ptosis (drooping eyelid), miosis (constricted pupil), and anhidrosis (absence of sweating) on the right side of his face. What anatomical structure is compressed or invaded by the tumor?",
+    "questionImage": null,
+    "options": [
+      "Recurrent laryngeal nerve",
+      "Phrenic nerve",
+      "Vagus nerve",
+      "Sympathetic chain"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "A Pancoast tumor (Superior Sulcus Tumor) located at the thoracic inlet invades the cervicosympathetic ganglion (stellate ganglion), producing ipsilateral Horner Syndrome: ptosis (superior tarsal muscle paralysis), miosis (pupillary dilator paralysis), and anhidrosis (loss of sympathetic sweat innervation). Why the other options are incorrect: A: causes hoarseness B: causes diaphragmatic paralysis C: causes parasympathetic deficit",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-095",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 59-year-old male lung cancer patient presents with persistent hoarseness. Laryngoscopy confirms paralysis of the left vocal cord. Which nerve is involved by direct mediastinal extension of the left hilar lung carcinoma?",
+    "questionImage": null,
+    "options": [
+      "Left Recurrent Laryngeal Nerve",
+      "Glossopharyngeal Nerve",
+      "Left Phrenic Nerve",
+      "Left Vagus Nerve main trunk"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "The Left Recurrent Laryngeal Nerve loops under the aortic arch in the left hilar/mediastinal window before ascending to the larynx. Left hilar lung masses directly compress or invade this nerve, resulting in left vocal cord paralysis and persistent hoarseness. Why the other options are incorrect: B: innervates pharynx C: causes elevated hemidiaphragm D: causes vagal autonomic loss",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-096",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 45-year-old male presenting with chronic cough undergoes spirometry. Results show: FEV_1/FVC = 0.58 (decreased below 0.70), FEV_1 = 52% of predicted, and significant bronchodilator reversibility (FEV₁ increases by 15% and 220 mL after inhaled albuterol). How is this spirometric pattern categorized?",
+    "questionImage": null,
+    "options": [
+      "Reversible obstruction",
+      "Normal mechanics",
+      "Irreversible COPD",
+      "Restrictive defect"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "An FEV₁/FVC ratio <0.70 establishes an obstructive ventilatory defect. A post-bronchodilator increase in FEV₁ of >12% and >200 mL defines significant bronchodilator reversibility, characteristic of Asthma. Why the other options are incorrect: B: requires normal ratio C: lacks reversibility D: requires normal/high ratio with low TLC",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-097",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 68-year-old male chronic smoker presents with severe exertional dyspnea. Spirometry reveals FEV_1/FVC = 0.48 without post-bronchodilator improvement. Total Lung Capacity (TLC) is 125% of predicted, and Diffusion Capacity of the Lung for Carbon Monoxide (DLCO) is markedly decreased (38%). What underlying alveolar pathophysiologic process accounts for the reduced DLCO?",
+    "questionImage": null,
+    "options": [
+      "Pleural fibrosis",
+      "Intra-alveolar purulent exudate",
+      "Loss of alveolar-capillary surface",
+      "Bronchiolar muscle hypertrophy"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "In emphysematous COPD, chronic inflammation causes destruction of interalveolar septa and the pulmonary capillary bed. Loss of alveolar-capillary membrane surface area directly reduces the Diffusion Capacity of the Lung for Carbon Monoxide (DLCO). Why the other options are incorrect: A: causes restrictive defect B: affects pneumonia D: reduces FEV1 without reducing DLCO",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-098",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 50-year-old male sandblaster presents with progressive exertional dyspnea. Chest radiograph demonstrates multiple nodular opacities in the upper lung zones with calcified hilar lymph nodes displaying an \"eggshell\" calcification pattern. What occupational pneumoconiosis is present?",
+    "questionImage": null,
+    "options": [
+      "Coal Worker's Pneumoconiosis",
+      "Berylliosis",
+      "Asbestosis",
+      "Silicosis"
+    ],
+    "correctAnswer": 3,
+    "rationale": {
+      "text": "Silicosis (caused by silica dust inhalation in sandblasters and miners) characteristically presents with upper lobe nodular pulmonary infiltrates and pathognomonic \"eggshell\" calcification of hilar lymph nodes. Why the other options are incorrect: A: causes coal macules B: causes non-caseating granulomas C: affects lower lobes with pleural plaques",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-099",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 58-year-old former insulator presents with recurrent right-sided pleuritic chest pain, dyspnea, and weight loss. Chest CT reveals diffuse, nodular, sheet-like pleural thickening encasing the right lung with a bloody pleural effusion. Pleural biopsy confirms Malignant Mesothelioma. What specific immunohistochemical staining pattern characterizes mesothelioma?",
+    "questionImage": null,
+    "options": [
+      "S100 and HMB-45 positive",
+      "p40 and p63 positive",
+      "Calretinin and WT-1 positive",
+      "TTF-1 and Napsin A positive"
+    ],
+    "correctAnswer": 2,
+    "rationale": {
+      "text": "Malignant Mesothelioma is a pleural neoplasm linked to asbestos exposure. On immunohistochemistry, it is characteristically positive for Calretinin, Cytokeratin 5/6, and WT-1, and negative for adenocarcinoma markers (CEA, TTF-1, MOC-31). Why the other options are incorrect: A: defines melanoma B: defines squamous cell carcinoma D: defines adenocarcinoma",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
+  },
+  {
+    "id": "MD206-2NDSHIFT-B-100",
+    "subject": "Internal Medicine",
+    "topic": "2nd Shifting B",
+    "question": "A 65-year-old male with congestive heart failure undergoes diagnostic thoracentesis for a right-sided pleural effusion. Fluid analysis shows: Pleural Protein / Serum Protein ratio = 0.22 (<0.50), Pleural LDH / Serum LDH ratio = 0.38 (<0.60), and Pleural LDH = 70 U/L (<2/3 upper limit of normal serum LDH). Applying Light's criteria, how is this pleural fluid categorized?",
+    "questionImage": null,
+    "options": [
+      "Empyema",
+      "Transudative Pleural Effusion",
+      "Chylothorax",
+      "Exudative Pleural Effusion"
+    ],
+    "correctAnswer": 1,
+    "rationale": {
+      "text": "According to Light's Criteria, a pleural effusion is a Transudate if ALL three criteria are met: 1. Pleural Protein / Serum Protein ratio ≤ 0.50 2. Pleural LDH / Serum LDH ratio ≤ 0.60 3. Pleural LDH ≤ 2/3 upper limit of normal serum LDH. In this congestive heart failure patient, all three criteria are low, confirming a transudative effusion. Why the other options are incorrect: A: contains frank pus C: contains milky triglycerides D: requires meeting at least 1 Light's criterion",
+      "images": []
+    },
+    "source": "MD206 2nd Shifting Examination B",
+    "tags": [
+      "2nd Shifting B"
+    ]
   }
 ]
