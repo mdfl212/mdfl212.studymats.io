@@ -6594,7 +6594,10 @@
       "If the placenta remains attached, attempt prompt manual uterine replacement (Johnson maneuver), using uterine relaxation if needed; give uterotonics after replacement"
     ],
     "correctAnswer": 3,
-    "rationale": "This is acute uterine inversion, a time-critical obstetric emergency. Begin resuscitation and promptly replace the uterus; do not delay replacement to remove an attached placenta. A uterine relaxant may facilitate replacement. Once the uterus is restored, administer uterotonics to maintain contraction and treat ongoing hemorrhage. Escalate to hydrostatic or surgical reduction if manual replacement fails.",
+    "rationale": {
+      "text": "This is acute uterine inversion, a time-critical obstetric emergency. Begin resuscitation and promptly replace the uterus; do not delay replacement to remove an attached placenta. A uterine relaxant may facilitate replacement. Once the uterus is restored, administer uterotonics to maintain contraction and treat ongoing hemorrhage. Escalate to hydrostatic or surgical reduction if manual replacement fails.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
     "tags": [
       "2nd Shifting B"
@@ -6616,7 +6619,10 @@
       "Placenta previa without abnormal placental invasion"
     ],
     "correctAnswer": 0,
-    "rationale": "Placenta percreta is the most severe form of placenta accreta spectrum: chorionic villi penetrate through the myometrium and uterine serosa and may invade adjacent organs such as the bladder. Accreta is abnormal attachment to the myometrium, whereas increta invades into the myometrium without traversing the serosa. Imaging raises suspicion; definitive classification is often confirmed at surgery and/or pathology.",
+    "rationale": {
+      "text": "Placenta percreta is the most severe form of placenta accreta spectrum: chorionic villi penetrate through the myometrium and uterine serosa and may invade adjacent organs such as the bladder. Accreta is abnormal attachment to the myometrium, whereas increta invades into the myometrium without traversing the serosa. Imaging raises suspicion; definitive classification is often confirmed at surgery and/or pathology.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
     "tags": [
       "2nd Shifting B"
@@ -6638,7 +6644,10 @@
       "Perform uterine evacuation for suspected retained placental tissue"
     ],
     "correctAnswer": 1,
-    "rationale": "The uterus is firmly contracted, making uterine atony less likely. Persistent bright-red bleeding after operative vaginal birth should prompt systematic inspection of the cervix, vaginal walls, and perineum for lacerations. Provide adequate lighting, exposure, and analgesia or anesthesia, and repair identified injuries while continuing hemorrhage resuscitation.",
+    "rationale": {
+      "text": "The uterus is firmly contracted, making uterine atony less likely. Persistent bright-red bleeding after operative vaginal birth should prompt systematic inspection of the cervix, vaginal walls, and perineum for lacerations. Provide adequate lighting, exposure, and analgesia or anesthesia, and repair identified injuries while continuing hemorrhage resuscitation.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
     "tags": [
       "2nd Shifting B"
@@ -6660,7 +6669,10 @@
       "At least 500 mL after vaginal birth as the sole current definition"
     ],
     "correctAnswer": 2,
-    "rationale": "ACOG defines postpartum hemorrhage as cumulative blood loss of at least 1,000 mL, or blood loss accompanied by signs or symptoms of hypovolemia, within 24 hours after birth, regardless of route. A 500-mL threshold after vaginal birth remains a trigger for assessment and action in many protocols, but it is not the complete ACOG definition. Clinical instability should prompt treatment even before a numerical threshold is reached.",
+    "rationale": {
+      "text": "ACOG defines postpartum hemorrhage as cumulative blood loss of at least 1,000 mL, or blood loss accompanied by signs or symptoms of hypovolemia, within 24 hours after birth, regardless of route. A 500-mL threshold after vaginal birth remains a trigger for assessment and action in many protocols, but it is not the complete ACOG definition. Clinical instability should prompt treatment even before a numerical threshold is reached.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42–44",
     "tags": [
       "2nd Shifting B"
@@ -6807,7 +6819,10 @@
       "IV ceftriaxone alone without anaerobic coverage"
     ],
     "correctAnswer": 0,
-    "rationale": "Postpartum endometritis is usually polymicrobial, involving aerobic and anaerobic genital-tract organisms. Intravenous clindamycin plus gentamicin is a standard empiric regimen with broad anaerobic and gram-negative coverage; local protocols may use alternative regimens. Continue treatment until clinical improvement and adequate defervescence, and reassess for retained products, abscess, or septic pelvic thrombophlebitis if fever persists.",
+    "rationale": {
+      "text": "Postpartum endometritis is usually polymicrobial, involving aerobic and anaerobic genital-tract organisms. Intravenous clindamycin plus gentamicin is a standard empiric regimen with broad anaerobic and gram-negative coverage; local protocols may use alternative regimens. Continue treatment until clinical improvement and adequate defervescence, and reassess for retained products, abscess, or septic pelvic thrombophlebitis if fever persists.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
     "tags": [
       "2nd Shifting B"
@@ -6829,7 +6844,10 @@
       "Perform immediate bilateral oophorectomy"
     ],
     "correctAnswer": 1,
-    "rationale": "The CT findings support symptomatic postpartum ovarian vein thrombosis in a patient with persistent fever after endometritis treatment. Continue appropriate broad-spectrum antibiotics when infection is suspected and initiate therapeutic anticoagulation, commonly with heparin followed by an appropriate oral agent for a limited treatment course. Evidence for anticoagulation in septic pelvic thrombophlebitis is limited, so distinguish radiologically confirmed symptomatic ovarian vein thrombosis from empiric anticoagulation for unexplained persistent fever alone.",
+    "rationale": {
+      "text": "The CT findings support symptomatic postpartum ovarian vein thrombosis in a patient with persistent fever after endometritis treatment. Continue appropriate broad-spectrum antibiotics when infection is suspected and initiate therapeutic anticoagulation, commonly with heparin followed by an appropriate oral agent for a limited treatment course. Evidence for anticoagulation in septic pelvic thrombophlebitis is limited, so distinguish radiologically confirmed symptomatic ovarian vein thrombosis from empiric anticoagulation for unexplained persistent fever alone.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 36–37",
     "tags": [
       "2nd Shifting B"
@@ -7101,7 +7119,10 @@
       "Normalization of β-hCG without a plateau or rise"
     ],
     "correctAnswer": 0,
-    "rationale": "The FIGO plateau criterion is a plateau in β-hCG, defined as less than 10% variation across 4 consecutive measurements over at least 3 weeks. A qualifying rise is a separate criterion and is defined by a greater than 10% increase across 3 consecutive weekly measurements over at least 2 weeks. A single early detectable result is not sufficient; continue serial surveillance and interpret results using the full postmolar criteria.",
+    "rationale": {
+      "text": "The FIGO plateau criterion is a plateau in β-hCG, defined as less than 10% variation across 4 consecutive measurements over at least 3 weeks. A qualifying rise is a separate criterion and is defined by a greater than 10% increase across 3 consecutive weekly measurements over at least 2 weeks. A single early detectable result is not sufficient; continue serial surveillance and interpret results using the full postmolar criteria.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 13, Gestational Trophoblastic Disease",
     "tags": [
       "2nd Shifting B"
@@ -7252,7 +7273,7 @@
       "text": "Velamentous insertion is the underlying cord anatomy, but the stem specifically states that unprotected fetal vessels traverse the internal cervical os. That finding defines vasa previa and is the diagnosis asked for.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7277,7 +7298,7 @@
       "text": "Painless bleeding with soft uterus suggests placenta previa; ultrasound localization before any digital exam is the safe directive.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7302,7 +7323,7 @@
       "text": "Sudden severe abdominal pain, dark bleeding, a rigid hypertonic tender uterus, and fetal compromise in a patient with hypertension strongly indicate placental abruption.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7327,7 +7348,7 @@
       "text": "Severe placental abruption can cause blood to infiltrate the myometrium and reach the uterine serosa, producing the characteristic dark ecchymotic appearance called a Couvelaire uterus.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7352,7 +7373,7 @@
       "text": "Bleeding at the moment of membrane rupture, abrupt fetal bradycardia or a sinusoidal pattern, a soft uterus and normal maternal vital signs point to fetal exsanguination from ruptured vasa previa (velamentous vessels). Immediate cesarean delivery is the life-saving step; do not wait for confirmatory tests.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7377,7 +7398,7 @@
       "text": "The Apt-Downey test mixes the bloody sample with alkali. Adult hemoglobin denatures (brown), fetal hemoglobin resists denaturation and stays pink, so it identifies fetal blood in vaginal bleeding. Kleihauer-Betke is an acid-elution smear of maternal blood used to quantify fetomaternal hemorrhage.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7402,7 +7423,7 @@
       "text": "The abrupt peripartum respiratory and cardiovascular collapse with acute pulmonary hypertension/right ventricular strain, left ventricular failure, seizures, and rapidly developing coagulopathy is the classic clinical pattern of amniotic fluid embolism (AFE).",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7427,7 +7448,7 @@
       "text": "A-OK refers to atropine, ondansetron, and ketorolac. It has been proposed as an adjunct based on limited reports, but it is not an established evidence-based protocol for amniotic fluid embolism. Management remains immediate multidisciplinary resuscitation, support of oxygenation and circulation, treatment of coagulopathy, and delivery when indicated.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7448,8 +7469,11 @@
       "A platelet count below 100,000/µL as a specific measure of fibrinogen depletion"
     ],
     "correctAnswer": 2,
-    "rationale": "Fibrinogen normally rises during pregnancy, so a concentration below 200 mg/dL during major obstetric hemorrhage is concerning and is associated with progression to severe bleeding. Replace fibrinogen with cryoprecipitate or fibrinogen concentrate according to the local massive-hemorrhage protocol, and interpret the result alongside the clinical picture and other coagulation tests. No single laboratory value should replace ongoing clinical assessment.",
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "rationale": {
+      "text": "Fibrinogen normally rises during pregnancy, so a concentration below 200 mg/dL during major obstetric hemorrhage is concerning and is associated with progression to severe bleeding. Replace fibrinogen with cryoprecipitate or fibrinogen concentrate according to the local massive-hemorrhage protocol, and interpret the result alongside the clinical picture and other coagulation tests. No single laboratory value should replace ongoing clinical assessment.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7474,7 +7498,7 @@
       "text": "PBM pillar 1 focuses on optimizing red-cell mass/hemoglobin and treating anemia before delivery/surgery.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7495,8 +7519,11 @@
       "Oral tranexamic acid only after all other hemorrhage interventions fail"
     ],
     "correctAnswer": 0,
-    "rationale": "For treatment of postpartum hemorrhage, give tranexamic acid 1 g IV over approximately 10 minutes as early as possible and within 3 hours after birth. If bleeding continues after 30 minutes or stops and restarts within 24 hours, a second 1-g IV dose may be given. Tranexamic acid is an antifibrinolytic adjunct, not a uterotonic, and should not be delayed until all other interventions fail.",
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "rationale": {
+      "text": "For treatment of postpartum hemorrhage, give tranexamic acid 1 g IV over approximately 10 minutes as early as possible and within 3 hours after birth. If bleeding continues after 30 minutes or stops and restarts within 24 hours, a second 1-g IV dose may be given. Tranexamic acid is an antifibrinolytic adjunct, not a uterotonic, and should not be delayed until all other interventions fail.",
+      "images": []
+    },
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7521,7 +7548,7 @@
       "text": "Hemodynamic instability, uncontrolled hemorrhage, or fetal compromise requires urgent delivery irrespective of gestational age.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 6, 42–44",
+    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 43, Hemorrhagic Placental Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -7792,7 +7819,10 @@
       "Persistent fetal tachycardia from β-agonist exposure"
     ],
     "correctAnswer": 0,
-    "rationale": "Indomethacin inhibits prostaglandin synthesis and can constrict or prematurely close the fetal ductus arteriosus; fetal echocardiography can assess ductal flow. It can also reduce fetal renal perfusion and urine output, causing oligohydramnios, so duration and gestational age matter. It is not routine long-term treatment for polyhydramnios.",
+    "rationale": {
+      "text": "Indomethacin inhibits prostaglandin synthesis and can constrict or prematurely close the fetal ductus arteriosus; fetal echocardiography can assess ductal flow. It can also reduce fetal renal perfusion and urine output, causing oligohydramnios, so duration and gestational age matter. It is not routine long-term treatment for polyhydramnios.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 18, 57",
     "tags": [
       "2nd Shifting B"
@@ -7814,7 +7844,10 @@
       "Neonatal respiratory distress caused primarily by surfactant deficiency alone"
     ],
     "correctAnswer": 1,
-    "rationale": "In bilateral renal agenesis, severe oligohydramnios or anhydramnios limits normal fetal lung expansion and airway development. The resulting pulmonary hypoplasia is a major component of Potter sequence and is distinct from surfactant-deficiency respiratory distress, which is a different neonatal disorder.",
+    "rationale": {
+      "text": "In bilateral renal agenesis, severe oligohydramnios or anhydramnios limits normal fetal lung expansion and airway development. The resulting pulmonary hypoplasia is a major component of Potter sequence and is distinct from surfactant-deficiency respiratory distress, which is a different neonatal disorder.",
+      "images": []
+    },
     "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 18, 57",
     "tags": [
       "2nd Shifting B"
@@ -7861,7 +7894,10 @@
       "IV ampicillin plus erythromycin for 48 hours, followed by oral amoxicillin plus erythromycin to complete a 7-day course"
     ],
     "correctAnswer": 3,
-    "rationale": "For PPROM before 34 weeks when expectant management is appropriate and there is no intra-amniotic infection, a 7-day latency-antibiotic course is commonly used: IV ampicillin plus erythromycin for 48 hours, followed by oral amoxicillin plus erythromycin for 5 days. Azithromycin may replace erythromycin in some protocols. Avoid amoxicillin-clavulanate in this setting because of the association with neonatal necrotizing enterocolitis. Regimens should follow local guidance and availability.",
+    "rationale": {
+      "text": "For PPROM before 34 weeks when expectant management is appropriate and there is no intra-amniotic infection, a 7-day latency-antibiotic course is commonly used: IV ampicillin plus erythromycin for 48 hours, followed by oral amoxicillin plus erythromycin for 5 days. Azithromycin may replace erythromycin in some protocols. Avoid amoxicillin-clavulanate in this setting because of the association with neonatal necrotizing enterocolitis. Regimens should follow local guidance and availability.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth",
     "tags": [
       "2nd Shifting B"
@@ -7958,7 +7994,10 @@
       "Woods screw maneuver to rotate the shoulders"
     ],
     "correctAnswer": 0,
-    "rationale": "The turtle sign and failure of gentle traction indicate shoulder dystocia. Call for help, stop maternal pushing briefly if needed, and begin with McRoberts positioning plus suprapubic pressure. Do not apply fundal pressure or use excessive traction on the fetal head. If these initial maneuvers fail, proceed to internal rotational maneuvers or delivery of the posterior arm.",
+    "rationale": {
+      "text": "The turtle sign and failure of gentle traction indicate shoulder dystocia. Call for help, stop maternal pushing briefly if needed, and begin with McRoberts positioning plus suprapubic pressure. Do not apply fundal pressure or use excessive traction on the fetal head. If these initial maneuvers fail, proceed to internal rotational maneuvers or delivery of the posterior arm.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery",
     "tags": [
       "2nd Shifting B"
@@ -8030,7 +8069,10 @@
       "Prevention of fetal anemia through increased erythropoiesis"
     ],
     "correctAnswer": 2,
-    "rationale": "Antenatal corticosteroids accelerate fetal lung maturation, including surfactant synthesis and structural maturation of the lungs. This reduces the incidence and severity of neonatal respiratory distress syndrome and other complications of prematurity. They do not act by closing the ductus arteriosus or preventing fetal anemia.",
+    "rationale": {
+      "text": "Antenatal corticosteroids accelerate fetal lung maturation, including surfactant synthesis and structural maturation of the lungs. This reduces the incidence and severity of neonatal respiratory distress syndrome and other complications of prematurity. They do not act by closing the ductus arteriosus or preventing fetal anemia.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 34, The Preterm Newborn; Ch. 45, Preterm Birth",
     "tags": [
       "2nd Shifting B"
@@ -8102,7 +8144,10 @@
       "Single-dose oral azithromycin during labor"
     ],
     "correctAnswer": 1,
-    "rationale": "For intrapartum GBS prophylaxis in a patient without penicillin allergy, give penicillin G 5 million units IV initially, followed by 2.5–3 million units IV every 4 hours until delivery. The loading dose alone is not the complete regimen. Antibiotics are administered during labor, not started after birth.",
+    "rationale": {
+      "text": "For intrapartum GBS prophylaxis in a patient without penicillin allergy, give penicillin G 5 million units IV initially, followed by 2.5–3 million units IV every 4 hours until delivery. The loading dose alone is not the complete regimen. Antibiotics are administered during labor, not started after birth.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth; Ch. 67, Infectious Diseases",
     "tags": [
       "2nd Shifting B"
@@ -8124,7 +8169,10 @@
       "Expectant management without discussing cerclage or progesterone"
     ],
     "correctAnswer": 2,
-    "rationale": "A prior spontaneous preterm birth combined with a transvaginal cervical length below 25 mm before 24 weeks supports offering an ultrasound-indicated cerclage after counseling. Discuss the benefits, risks, and alternatives, including vaginal progesterone where appropriate, and confirm that the pregnancy is singleton and that there is no active labor or infection before placement.",
+    "rationale": {
+      "text": "A prior spontaneous preterm birth combined with a transvaginal cervical length below 25 mm before 24 weeks supports offering an ultrasound-indicated cerclage after counseling. Discuss the benefits, risks, and alternatives, including vaginal progesterone where appropriate, and confirm that the pregnancy is singleton and that there is no active labor or infection before placement.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth",
     "tags": [
       "2nd Shifting B"
@@ -8296,7 +8344,10 @@
       "Hypoglycemia, jaundice, and hyperammonemia"
     ],
     "correctAnswer": 1,
-    "rationale": "HELLP is defined by the triad of hemolysis, elevated liver enzymes, and low platelet count. Laboratory evidence of hemolysis may include schistocytes, elevated lactate dehydrogenase, and increased indirect bilirubin; AST/ALT are elevated, and thrombocytopenia is commonly defined as a platelet count below 100,000/µL in commonly used criteria. HELLP may occur with or without marked hypertension or proteinuria, so do not require the full classic preeclampsia presentation.",
+    "rationale": {
+      "text": "HELLP is defined by the triad of hemolysis, elevated liver enzymes, and low platelet count. Laboratory evidence of hemolysis may include schistocytes, elevated lactate dehydrogenase, and increased indirect bilirubin; AST/ALT are elevated, and thrombocytopenia is commonly defined as a platelet count below 100,000/µL in commonly used criteria. HELLP may occur with or without marked hypertension or proteinuria, so do not require the full classic preeclampsia presentation.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management",
     "tags": [
       "2nd Shifting B"
@@ -8393,7 +8444,10 @@
       "Mild mitral valve prolapse with normal ventricular function"
     ],
     "correctAnswer": 1,
-    "rationale": "Eisenmenger syndrome represents advanced pulmonary vascular disease with shunt reversal and severe pulmonary hypertension. Pregnancy is associated with exceptionally high maternal risk and is generally contraindicated. It is a hemodynamic syndrome arising from congenital heart disease with longstanding shunting, not a single congenital malformation itself; avoid quoting one fixed mortality percentage as universal.",
+    "rationale": {
+      "text": "Eisenmenger syndrome represents advanced pulmonary vascular disease with shunt reversal and severe pulmonary hypertension. Pregnancy is associated with exceptionally high maternal risk and is generally contraindicated. It is a hemodynamic syndrome arising from congenital heart disease with longstanding shunting, not a single congenital malformation itself; avoid quoting one fixed mortality percentage as universal.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 52, Cardiovascular Disorders",
     "tags": [
       "2nd Shifting B"
@@ -8419,7 +8473,7 @@
       "text": "PTU is preferred during first trimester due to methimazole-associated embryopathy; switch to methimazole after first trimester often considered.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "source": "Williams Obstetrics, 26e, Ch. 61, Endocrine Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -8444,7 +8498,7 @@
       "text": "Ursodeoxycholic acid is standard symptom/lab treatment for intrahepatic cholestasis; fetal risk management depends on bile acid level.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 58, 60–61",
+    "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders",
     "tags": [
       "2nd Shifting B"
     ],
@@ -8740,7 +8794,10 @@
       "Intraabdominal adhesive bands"
     ],
     "correctAnswer": 3,
-    "rationale": "Postoperative intra-abdominal adhesions are the leading cause of small-bowel obstruction in pregnancy, particularly in patients with previous cesarean delivery or other abdominal surgery. The history of surgery is the key risk factor; volvulus and intussusception are less common causes.",
+    "rationale": {
+      "text": "Postoperative intra-abdominal adhesions are the leading cause of small-bowel obstruction in pregnancy, particularly in patients with previous cesarean delivery or other abdominal surgery. The history of surgery is the key risk factor; volvulus and intussusception are less common causes.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 57, Gastrointestinal Disorders",
     "tags": [
       "2nd Shifting B"
@@ -8766,7 +8823,7 @@
       "text": "At least 4 hours of fetal monitoring is commonly recommended after trauma in a viable pregnancy when the initial assessment is reassuring. Monitoring should be extended, often to 24 hours or more, when contractions, uterine tenderness, bleeding, ruptured membranes, nonreassuring fetal status, or other concerning findings are present. Four hours is an initial observation period, not proof that delayed abruption is impossible.",
       "images": []
     },
-    "source": "MD205 Obstetrics & Gynecology 2nd Shifting Exam; Williams Obstetrics 26e, Ch. 50, 57–58",
+    "source": "Williams Obstetrics, 26e, Ch. 50, Critical Care and Trauma",
     "tags": [
       "2nd Shifting B"
     ],
@@ -8787,7 +8844,10 @@
       "Engagement alone, regardless of station"
     ],
     "correctAnswer": 1,
-    "rationale": "Low operative vaginal birth is defined by the leading point of the fetal skull at +2 station or lower (more advanced) but not yet on the pelvic floor. The cervix must be fully dilated, membranes ruptured, fetal position known, and all other prerequisites met. A station of +2 is the minimum for the low classification; this is not a blanket statement that every procedure is safe at that station.",
+    "rationale": {
+      "text": "Low operative vaginal birth is defined by the leading point of the fetal skull at +2 station or lower (more advanced) but not yet on the pelvic floor. The cervix must be fully dilated, membranes ruptured, fetal position known, and all other prerequisites met. A station of +2 is the minimum for the low classification; this is not a blanket statement that every procedure is safe at that station.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 29, Operative Vaginal Delivery",
     "tags": [
       "2nd Shifting B"
@@ -8884,7 +8944,10 @@
       "Fourth-degree laceration extending through rectal mucosa"
     ],
     "correctAnswer": 1,
-    "rationale": "This is a third-degree obstetric anal sphincter injury, specifically grade 3c: both the external and internal anal sphincters are completely disrupted, while the anorectal mucosa remains intact. A fourth-degree injury also involves the anorectal mucosa. Accurate classification matters because repair technique, counseling, and follow-up depend on the extent of injury.",
+    "rationale": {
+      "text": "This is a third-degree obstetric anal sphincter injury, specifically grade 3c: both the external and internal anal sphincters are completely disrupted, while the anorectal mucosa remains intact. A fourth-degree injury also involves the anorectal mucosa. Accurate classification matters because repair technique, counseling, and follow-up depend on the extent of injury.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery",
     "tags": [
       "2nd Shifting B"
@@ -8931,7 +8994,10 @@
       "Classical vertical incision involving the upper uterine segment"
     ],
     "correctAnswer": 3,
-    "rationale": "A prior classical vertical incision involves the contractile upper uterine segment and carries a substantially increased risk of uterine rupture; TOLAC is contraindicated. Low-transverse scars generally have the lowest rupture risk. A low-vertical incision confined to the lower segment may be considered individually, whereas extensions into the upper segment (such as T or J extensions) also preclude routine TOLAC. The stem asks specifically about a classical incision to avoid implying a precise risk ranking between all upper-segment scars.",
+    "rationale": {
+      "text": "A prior classical vertical incision involves the contractile upper uterine segment and carries a substantially increased risk of uterine rupture; TOLAC is contraindicated. Low-transverse scars generally have the lowest rupture risk. A low-vertical incision confined to the lower segment may be considered individually, whereas extensions into the upper segment (such as T or J extensions) also preclude routine TOLAC. The stem asks specifically about a classical incision to avoid implying a precise risk ranking between all upper-segment scars.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 31, Prior Cesarean Delivery",
     "tags": [
       "2nd Shifting B"
@@ -8953,7 +9019,10 @@
       "Uterine scar dehiscence without full-thickness disruption or fetal extrusion"
     ],
     "correctAnswer": 2,
-    "rationale": "The combination of persistent fetal bradycardia, sudden loss of fetal station, cessation of contractions, tearing abdominal pain, and maternal hypovolemia during TOLAC is highly concerning for complete uterine rupture. This requires immediate laparotomy and expedited delivery with maternal resuscitation; do not delay for confirmatory imaging.",
+    "rationale": {
+      "text": "The combination of persistent fetal bradycardia, sudden loss of fetal station, cessation of contractions, tearing abdominal pain, and maternal hypovolemia during TOLAC is highly concerning for complete uterine rupture. This requires immediate laparotomy and expedited delivery with maternal resuscitation; do not delay for confirmatory imaging.",
+      "images": []
+    },
     "source": "Williams Obstetrics, 26e, Ch. 31, Prior Cesarean Delivery",
     "tags": [
       "2nd Shifting B"
