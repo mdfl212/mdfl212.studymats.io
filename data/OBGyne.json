@@ -6535,17 +6535,17 @@
     "id": "MD205-2NDSHIFT-B-001",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after placental delivery, she has brisk bleeding and a boggy uterus despite immediate massage and an oxytocin infusion. Her blood pressure is 118/76 mmHg, and she has no history of hypertension. She does, however, have physician-diagnosed moderate persistent asthma. Which additional uterotonic is the best next pharmacologic step?",
+    "question": "A 31-year-old G3P2 develops uterine atony and continued postpartum bleeding despite uterine massage and an oxytocin infusion. Her blood pressure is 126/78 mmHg. She has no asthma, cardiovascular disease, or hypertensive disorder. Which additional uterotonic is an appropriate next-line agent?",
     "questionImage": null,
     "options": [
-      "Oxytocin infusion",
-      "Methylergonovine 0.2 mg IM",
-      "Carboprost 0.25 mg IM",
-      "Misoprostol 200 µg orally"
+      "Intramuscular Methylergonovine 0.2 mg",
+      "Intravenous Tranexamic acid 1 g",
+      "Sublingual or rectal Misoprostol 800–1,000 µg",
+      "Intramuscular 15-methyl PGF2α 0.25 mg"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Persistent uterine atony after massage and oxytocin requires an additional uterotonic. Carboprost is avoided in patients with asthma because it can provoke bronchospasm. In this normotensive patient, methylergonovine is an appropriate next option; it would instead be avoided in hypertension or preeclampsia.",
+      "text": "Methylergonovine is an appropriate additional uterotonic in a normotensive patient without contraindications. It should be avoided in hypertension or preeclampsia. Carboprost is avoided in asthma. Tranexamic acid is an antifibrinolytic adjunct, not a uterotonic.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6560,17 +6560,17 @@
     "id": "MD205-2NDSHIFT-B-002",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P1 with chronic hypertension experiences postpartum hemorrhage secondary to uterine atony refractory to continuous intravenous oxytocin infusion. Her blood pressure is 168/104 mmHg, heart rate is 108 bpm, and respiratory rate is 18 breaths/min with clear breath sounds bilaterally. Which uterotonic agent is strictly CONTRAINDICATED in this patient due to her underlying medical conditions?",
+    "question": "A 27-year-old G1P1 at 40 weeks requires cervical ripening before induction. Her cervix is unfavorable, membranes are intact, and she has no prior uterine surgery. The team selects a vaginal prostaglandin E2 preparation. Which agent is being used?",
     "questionImage": null,
     "options": [
       "Misoprostol",
       "Oxytocin",
-      "Methylergonovine maleate",
-      "Carboprost"
+      "Dinoprostone vaginal suppository",
+      "Carbetocin"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Methylergonovine causes sustained uterine and vascular smooth-muscle contraction and can produce a marked rise in blood pressure. It is contraindicated in patients with hypertension or preeclampsia, so it must be avoided here despite persistent atony. Select another appropriate uterotonic, such as carboprost when asthma is absent, or misoprostol, while continuing hemorrhage resuscitation.",
+      "text": "Dinoprostone is prostaglandin E2 and is used for cervical ripening. Misoprostol is a prostaglandin E1 analogue. Oxytocin and carbetocin are oxytocin-receptor agonists and are not prostaglandins.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 44, Management of Obstetrical Hemorrhage (chapter starts p. 770)",
@@ -6585,17 +6585,17 @@
     "id": "MD205-2NDSHIFT-B-003",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old primipara delivers a 3,600 g infant. During the third stage of labor, excessive cord traction is applied before placental separation. She develops sudden severe lower abdominal pain, pallor, and hypotension. The uterine fundus is no longer palpable abdominally, and a dark red-blue mass protrudes through the cervix. After initiating resuscitation, which sequence best describes the immediate management of acute uterine inversion?",
+    "question": "A 28-year-old G2P1 has retained placenta 35 minutes after vaginal birth. She is hemodynamically stable, has no significant bleeding, and the placenta remains undelivered despite controlled cord traction. What is the appropriate next management sequence?",
     "questionImage": null,
     "options": [
-      "Replace the placenta before attempting uterine replacement",
-      "Administer high-dose oxytocin before attempting uterine replacement",
-      "Proceed directly to hysterectomy without attempting repositioning",
-      "Replace uterus promptly (Johnson maneuver); relax if needed, then give uterotonics"
+      "Manually remove the retained placenta under adequate analgesia or anesthesia, then administer a uterotonic",
+      "Transfer immediately for laparotomy and uterine artery ligation",
+      "Administer uterine relaxants and perform the Johnson maneuver",
+      "Wait several additional hours without reassessment or intervention"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "This is acute uterine inversion, a time-critical obstetric emergency. Begin resuscitation and promptly replace the uterus; do not delay replacement to remove an attached placenta. A uterine relaxant may facilitate replacement. Once the uterus is restored, administer uterotonics to maintain contraction and treat ongoing hemorrhage. Escalate to hydrostatic or surgical reduction if manual replacement fails.",
+      "text": "A retained placenta that has not delivered after the accepted observation interval warrants manual removal under adequate analgesia or anesthesia, with preparation for hemorrhage and subsequent uterotonic administration. The Johnson maneuver is used for uterine inversion, not retained placenta.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6610,17 +6610,17 @@
     "id": "MD205-2NDSHIFT-B-004",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 32-year-old G3P2 with two prior low-transverse cesarean deliveries is evaluated at 34 weeks. Ultrasound shows an anterior placenta previa, multiple irregular placental lacunae, loss of the retroplacental clear zone, and vascular channels extending through the uterine serosa toward the bladder. Which placenta accreta spectrum diagnosis is most consistent with suspected invasion through the serosa?",
+    "question": "A 35-year-old G4P2 with a prior cesarean delivery undergoes hysterectomy for placenta accreta spectrum. Histopathology shows chorionic villi abnormally attached directly to the myometrium, without invasion into the myometrial muscle. Which diagnosis describes this finding?",
     "questionImage": null,
     "options": [
+      "Placenta accreta",
       "Placenta percreta",
-      "Placenta accreta, with villi attached to the myometrium",
-      "Placenta increta, with villi invading but not traversing the serosa",
-      "Placenta previa without abnormal placental invasion"
+      "Placenta increta",
+      "Placenta previa totalis"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Placenta percreta is the most severe form of placenta accreta spectrum: chorionic villi penetrate through the myometrium and uterine serosa and may invade adjacent organs such as the bladder. Accreta is abnormal attachment to the myometrium, whereas increta invades into the myometrium without traversing the serosa. Imaging raises suspicion; definitive classification is often confirmed at surgery and/or pathology.",
+      "text": "Placenta accreta is characterized by abnormal adherence of chorionic villi to the myometrium without intervening decidua. In increta, villi invade into the myometrium; in percreta, they extend through the serosa and may involve adjacent organs.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 6, Placental Abnormalities (chapter starts p. 107)",
@@ -6635,17 +6635,17 @@
     "id": "MD205-2NDSHIFT-B-005",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P1 has an uncomplicated vacuum-assisted vaginal delivery for prolonged second-stage labor. Thirty minutes postpartum, despite a firmly contracted uterine fundus at the level of the umbilicus, persistent and steady bright-red vaginal bleeding is observed dripping into the collection drape. Total measured blood loss reaches 1,100 mL. Her vital signs are: BP 100/60 mmHg, HR 102 bpm. Which option best represents the next diagnostic action?",
+    "question": "A 30-year-old G2P2 develops severe postpartum hemorrhage after vaginal delivery. The uterus is enlarged and boggy, and bleeding continues despite uterine massage and oxytocin. There is no visible genital tract laceration. Which immediate mechanical intervention can be used to control persistent atonic bleeding while preparing for escalation?",
     "questionImage": null,
     "options": [
-      "Correct coagulopathy before examining the genital tract",
-      "Inspect the cervix, vagina, and perineum under adequate anesthesia and lighting",
-      "Treat presumed uterine atony with another uterotonic",
-      "Perform uterine evacuation for suspected retained placental tissue"
+      "Order a stat coagulation profile and transfuse 2 units of uncrossed packed red blood cells",
+      "Perform bimanual uterine compression and insert an intrauterine balloon tamponade device if bleeding persists",
+      "Administer intramuscular 15-methyl prostaglandin F2α to treat concealed uterine atony",
+      "Inspect the cervix, vagina, and perineum under adequate regional anesthesia and direct lighting"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "The uterus is firmly contracted, making uterine atony less likely. Persistent bright-red bleeding after operative vaginal birth should prompt systematic inspection of the cervix, vaginal walls, and perineum for lacerations. Provide adequate lighting, exposure, and analgesia or anesthesia, and repair identified injuries while continuing hemorrhage resuscitation.",
+      "text": "A boggy uterus with ongoing bleeding indicates uterine atony. Continue uterine massage and uterotonics, resuscitate, and use bimanual compression as a temporizing maneuver. Intrauterine balloon tamponade is an option for persistent atonic hemorrhage when appropriate. Genital tract inspection is essential when trauma is suspected or the uterus is firm.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6660,17 +6660,17 @@
     "id": "MD205-2NDSHIFT-B-006",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which statement best reflects the current ACOG definition of postpartum hemorrhage, regardless of delivery route?",
+    "question": "Following an uncomplicated vaginal birth, a patient has a measured blood loss of 650 mL but remains hemodynamically stable and has no symptoms of hypovolemia. Which threshold should still prompt clinical assessment and heightened surveillance under commonly used vaginal-birth protocols?",
     "questionImage": null,
     "options": [
-      "Cumulative blood loss of at least 750 mL in every patient",
-      "Any blood loss exceeding 10% of estimated plasma volume",
-      "Blood loss ≥1,000 mL or any blood loss with hypovolemia within 24 hours",
-      "At least 500 mL after vaginal birth as the sole current definition"
+      "Cumulative blood loss ≥500 mL",
+      "Cumulative blood loss ≥1,000 mL",
+      "Cumulative blood loss ≥750 mL",
+      "Cumulative blood loss exceeding 10% of total maternal circulating plasma volume"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "ACOG defines postpartum hemorrhage as cumulative blood loss of at least 1,000 mL, or blood loss accompanied by signs or symptoms of hypovolemia, within 24 hours after birth, regardless of route. A 500-mL threshold after vaginal birth remains a trigger for assessment and action in many protocols, but it is not the complete ACOG definition. Clinical instability should prompt treatment even before a numerical threshold is reached.",
+      "text": "A blood loss of at least 500 mL after vaginal birth is a traditional threshold that should prompt assessment and action under many obstetric protocols. ACOG's definition of postpartum hemorrhage is at least 1,000 mL cumulative blood loss or blood loss accompanied by signs or symptoms of hypovolemia within 24 hours, regardless of delivery route.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6685,17 +6685,17 @@
     "id": "MD205-2NDSHIFT-B-007",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 39 weeks gestation has emergent cesarean delivery for nonreassuring fetal status. Extensive intraoperative uterine atony develops that fails to respond to intravenous oxytocin, intramuscular carboprost, and rectal misoprostol. The obstetrical team decides to initiate conservative mechanical tamponade prior to attempting surgical compression sutures or hysterectomy. Which device and technique represents standard evidence-based management?",
+    "question": "A rural maternity unit has no dedicated uterine balloon tamponade device. A patient has persistent atonic postpartum hemorrhage despite uterotonics, and the team needs a temporary intrauterine tamponade method while arranging transfer. Which option can be used as a low-cost balloon tamponade alternative when placed and monitored by a trained team?",
     "questionImage": null,
     "options": [
-      "Apply uterine compression sutures as the initial mechanical tamponade",
-      "Perform uterine artery ligation before trying balloon tamponade",
-      "Use a cervical ripening balloon without intrauterine placement",
-      "Insert an intrauterine Bakri balloon with 300–500 mL saline"
+      "Tight intraabdominal packing using multiple sterile laparotomy sponges soaked in warm saline",
+      "Transcervical insertion of a Foley catheter with its balloon inflated using sterile fluid",
+      "Insertion of an intrauterine Bakri balloon filled with 300–500 mL of sterile isotonic saline",
+      "Manual digital compression of the abdominal aorta against the lumbar spine for 45 continuous minutes"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "For persistent uterine atony despite appropriate uterotonics, intrauterine balloon tamponade is a uterus-preserving mechanical option when there is no contraindication and the source of bleeding is appropriate for tamponade. The balloon is placed within the uterine cavity and inflated according to the device protocol while monitoring blood loss and maternal status. Escalate promptly to operative management if bleeding is not controlled.",
+      "text": "A Foley catheter balloon may be used as a low-cost alternative for uterine balloon tamponade in selected settings when a purpose-built device is unavailable and trained clinicians can place and monitor it. A Bakri balloon is the purpose-designed device where available. Packing the abdomen is not uterine tamponade.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6710,17 +6710,17 @@
     "id": "MD205-2NDSHIFT-B-008",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 24-year-old primipara delivered a 3,400 g infant over an uncomplicated midline episiotomy 3 hours ago. She calls the postpartum nurse complaining of agonizing, escalating pelvic pressure and severe unilateral rectal and perineal pain that is unresponsive to oral acetaminophen and ibuprofen. On examination, the uterine fundus is firm and non-tender at the level of the umbilicus. Vaginal inspection shows a tense, exquisitely tender, violaceous, fluctuant 6-cm mass protruding from the right lateral vaginal wall near the ischial spine with intact overlying mucosa. Which option best represents the management?",
+    "question": "A 29-year-old woman develops a large pelvic hematoma after vaginal delivery. She is initially stabilized, but CT angiography demonstrates active arterial extravasation from a pelvic branch vessel. The hematoma is deep and not readily accessible for surgical control. Which intervention is most appropriate?",
     "questionImage": null,
     "options": [
-      "Explore surgically, evacuate clots, and ligate bleeding vessels",
-      "Observe every hematoma for 24 hours regardless of expansion",
-      "Apply external ice packs as definitive treatment for an expanding mass",
-      "Perform routine hysterectomy for all vaginal hematomas"
+      "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels",
+      "Perform transcatheter arterial embolization of the bleeding pelvic vessel",
+      "Insert an indwelling Foley catheter and apply tight vaginal gauze packing without incision",
+      "Apply cold ice packs, administer broad-spectrum intravenous antibiotics, and observe for 24 hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "A tense, exquisitely painful vulvovaginal/perineal mass with pressure and a firm uterus indicates a genital-tract hematoma (concealed bleeding). Large or expanding hematomas are treated surgically: incise, evacuate clot, ligate bleeding vessels, and close or drain. Embolization is an adjunct when surgical control fails or the bleeding is deep; small, stable hematomas can be observed.",
+      "text": "For a deep pelvic hematoma with ongoing arterial bleeding that is difficult to access surgically, selective transcatheter arterial embolization can provide hemostasis. Surgical exploration is appropriate for accessible or expanding hematomas requiring evacuation and direct vessel ligation; stable small hematomas may be observed.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6735,17 +6735,17 @@
     "id": "MD205-2NDSHIFT-B-009",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient develops postpartum hemorrhage shortly after vaginal birth. The team considers adjunctive tranexamic acid. To obtain the mortality benefit demonstrated in the WOMAN trial, by when should the first dose be administered?",
+    "question": "A patient with postpartum hemorrhage is first assessed 12 hours after birth. The team considers tranexamic acid. Which timing statement best reflects the evidence-based treatment window for TXA in postpartum hemorrhage?",
     "questionImage": null,
     "options": [
-      "Administer prophylactically before delivery in every vaginal birth",
+      "TXA should be administered prophylactically before delivery in every birth",
       "Give as soon as possible and within 3 hours after birth",
-      "Wait until uterotonics and balloon tamponade have failed",
-      "Give only after 6 hours if bleeding continues"
+      "Wait until uterotonics and balloon tamponade have failed, even if this is after 3 hours",
+      "Initiation 12 hours after birth is within the recommended evidence-based treatment window"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Tranexamic acid is an antifibrinolytic adjunct for treatment of postpartum hemorrhage, not a uterotonic. Give it as early as possible and within 3 hours of birth; benefit declines with delay, and treatment beyond this window is not recommended for this indication. Do not wait for all other hemorrhage interventions to fail.",
+      "text": "The mortality benefit for tranexamic acid in postpartum hemorrhage is time-dependent. It should be given as early as possible and within 3 hours of birth. Treatment initiated 12 hours after birth is outside the evidence-supported window and should not be presented as an effective late intervention.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6760,17 +6760,17 @@
     "id": "MD205-2NDSHIFT-B-010",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with severe placental abruption develops diffuse oozing from venipuncture sites after delivery. Her fibrinogen is 95 mg/dL, platelet count is 42,000/µL, and INR is 2.4. The massive transfusion protocol is underway. Which blood component should be administered specifically to correct the severe hypofibrinogenemia?",
+    "question": "A woman with severe placental abruption develops diffuse oozing after delivery. Her platelet count is 18,000/µL, fibrinogen is 260 mg/dL, and PT/INR is mildly prolonged. She has ongoing clinically significant bleeding. Which blood component is most directly indicated to address the severe thrombocytopenia?",
     "questionImage": null,
     "options": [
       "Platelet concentrate",
-      "Packed red blood cells alone to correct the coagulation deficit",
-      "Cryoprecipitate",
-      "Fresh frozen plasma"
+      "25% Human Serum Albumin",
+      "Recombinant Factor VIIa",
+      "Cryoprecipitate"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "A fibrinogen concentration of 95 mg/dL is critically low in obstetric hemorrhage and disseminated intravascular coagulation. Cryoprecipitate is rich in fibrinogen and is used for rapid replacement; fibrinogen concentrate is an alternative where available. Replace fibrinogen while continuing balanced massive-transfusion resuscitation, generally targeting a level above 200 mg/dL during ongoing obstetric bleeding.",
+      "text": "Severe thrombocytopenia with active bleeding requires platelet replacement. Cryoprecipitate is used primarily to replace fibrinogen and is not indicated by the normal fibrinogen concentration in this case. Albumin does not correct coagulopathy, and recombinant factor VIIa is not routine first-line replacement.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6785,17 +6785,17 @@
     "id": "MD205-2NDSHIFT-B-011",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A postpartum patient is assessed using the traditional definition of puerperal fever used in classic obstetric teaching. Which pattern meets that historical definition?",
+    "question": "A woman develops a temperature of 38.2°C during the first 12 hours after an otherwise uncomplicated vaginal delivery. She is clinically well, has no uterine tenderness, and has no other signs of infection. Under the traditional definition of puerperal fever, why does this isolated temperature not by itself meet the formal criterion?",
     "questionImage": null,
     "options": [
-      "A single temperature of 37.5°C during the first 24 hours after birth",
-      "Any isolated fever occurring once during the first 6 postpartum weeks",
-      "Temperature above 39.5°C only when accompanied by uterine tenderness",
-      "Temperature ≥38°C on at least 2 days in the first 10 postpartum days, excluding day 1"
+      "A persistent low-grade fever between 37.5°C and 37.9°C documented for at least 48 continuous hours",
+      "Any oral temperature ≥38.0°C occurring within the first 24 hours following delivery",
+      "A single oral temperature spike ≥38.5°C occurring at any time within the first 42 days postpartum",
+      "An oral temperature ≥38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "The traditional puerperal-fever definition uses a temperature of at least 38.0°C on two or more of the first 10 postpartum days, excluding the first 24 hours. This is a historical surveillance definition, not a reason to delay evaluation of a symptomatic patient. Suspected infection should be assessed clinically.",
+      "text": "The traditional puerperal-fever definition excludes the first 24 hours after delivery and requires fever on at least two of the first 10 postpartum days. This historical definition does not replace clinical assessment; persistent fever or concerning symptoms should be evaluated promptly.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6810,17 +6810,17 @@
     "id": "MD205-2NDSHIFT-B-012",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old primipara undergoes cesarean delivery after prolonged labor, prelabor rupture of membranes, and repeated vaginal examinations. On postpartum day 2, she develops fever, chills, lower abdominal pain, foul-smelling lochia, and marked uterine tenderness. There is no wound erythema or costovertebral-angle tenderness. Which empiric intravenous antibiotic regimen is the most appropriate initial treatment for postpartum endometritis?",
+    "question": "A postpartum patient develops fever and uterine tenderness after cesarean delivery. Endometrial cultures obtained because of persistent infection grow ampicillin-susceptible Enterococcus faecalis. Which antimicrobial should be added or selected to provide targeted therapy against this organism?",
     "questionImage": null,
     "options": [
-      "IV clindamycin 900 mg every 8 hours plus gentamicin",
-      "IV ampicillin plus gentamicin in every case",
-      "Oral doxycycline plus metronidazole",
-      "IV ceftriaxone"
+      "Intravenous Clindamycin 900 mg every 8 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours",
+      "Intravenous Ampicillin 2 g every 6 hours plus Intravenous Gentamicin 1.5 mg/kg every 8 hours",
+      "Intravenous Vancomycin 1 g every 12 hours plus Oral Metronidazole 500 mg every 8 hours",
+      "Intravenous Ceftriaxone 1 g every 24 hours plus Oral Doxycycline 100 mg every 12 hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Postpartum endometritis is usually polymicrobial, involving aerobic and anaerobic genital-tract organisms. Intravenous clindamycin plus gentamicin is a standard empiric regimen with broad anaerobic and gram-negative coverage; local protocols may use alternative regimens. Continue treatment until clinical improvement and adequate defervescence, and reassess for retained products, abscess, or septic pelvic thrombophlebitis if fever persists.",
+      "text": "Ampicillin provides targeted activity against susceptible Enterococcus faecalis. In persistent postpartum endometritis, enterococcal coverage may be needed when the organism is isolated or strongly suspected. Initial empiric therapy commonly uses clindamycin plus gentamicin, with ampicillin added when enterococcal infection is suspected.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6835,17 +6835,17 @@
     "id": "MD205-2NDSHIFT-B-013",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old woman is treated for acute post-cesarean endometritis with intravenous clindamycin and gentamicin. On postpartum day 5, after 72 hours of appropriate antibiotic therapy, she remains febrile with temperature spikes up to 39.4°C, chills, and tachycardia. Examination shows a nontender abdomen, a firm involuting uterus, a clean incision, and clear breath sounds. Pelvic CT demonstrates bilateral ovarian-vein filling defects with vessel-wall enhancement. Which management approach is most appropriate?",
+    "question": "A 26-year-old woman presents 8 days after an incomplete miscarriage with fever, foul-smelling discharge, and persistent bleeding. Ultrasound shows vascular retained products of conception within the uterine cavity. She is stabilized and started on broad-spectrum intravenous antibiotics. Which additional intervention is required for source control?",
     "questionImage": null,
     "options": [
-      "Oral antibiotics alone",
-      "Therapeutic IV heparin plus broad-spectrum antibiotics",
-      "Stop antibiotics and observe; ovarian vein thrombosis resolves spontaneously",
-      "Perform immediate bilateral oophorectomy"
+      "Immediate exploratory laparotomy with bilateral salpingo-oophorectomy and pelvic lymphadenectomy",
+      "Discontinue all antibiotics and perform an urgent uterine curettage for retained infected tissue",
+      "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin",
+      "Switch antibiotic coverage to oral amoxicillin-clavulanic acid and discharge on supportive home care"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "The CT findings support symptomatic postpartum ovarian vein thrombosis in a patient with persistent fever after endometritis treatment. Continue appropriate broad-spectrum antibiotics when infection is suspected and initiate therapeutic anticoagulation, commonly with heparin followed by an appropriate oral agent for a limited treatment course. Evidence for anticoagulation in septic pelvic thrombophlebitis is limited, so distinguish radiologically confirmed symptomatic ovarian vein thrombosis from empiric anticoagulation for unexplained persistent fever alone.",
+      "text": "Septic miscarriage with retained infected products requires prompt broad-spectrum antibiotics, resuscitation, and uterine evacuation for source control once initial stabilization and antibiotic treatment have begun. Anticoagulation is used for a diagnosed thrombotic complication, not for retained infected tissue.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6860,17 +6860,17 @@
     "id": "MD205-2NDSHIFT-B-014",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old primipara who is exclusively breastfeeding her 3-week-old infant presents with a 24-hour history of right breast pain, malaise, and fever of 38.5°C (101.3°F). Physical examination shows a wedge-shaped, exquisitely tender, erythematous, indurated area in the upper outer quadrant of the right breast. There is no fluctuance, skin tenting, or purulent nipple discharge. Which management plan is clinically indicated?",
+    "question": "A breastfeeding woman presents with fever and a painful erythematous breast mass. Ultrasound demonstrates a 3-cm complex fluid collection consistent with a breast abscess. Which management is most appropriate?",
     "questionImage": null,
     "options": [
-      "Incise and drain a breast abscess despite no fluctuance",
-      "Use bromocriptine to stop milk production",
-      "Dicloxacillin 500 mg orally four times daily; continue breastfeeding on demand.",
-      "Stop all breastfeeding and suppress lactation"
+      "Immediate cessation of breastfeeding from both breasts and application of tight chest binding",
+      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts",
+      "Perform ultrasound-guided needle aspiration or drainage of the abscess and prescribe an appropriate anti-staphylococcal antibiotic",
+      "Prescribe oral bromocriptine to suppress milk lactation and apply cold cabbage leaves"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "The fever, malaise, and wedge-shaped tender erythema without fluctuance are consistent with lactational mastitis rather than an established abscess. Dicloxacillin is an appropriate empiric antistaphylococcal option when bacterial mastitis is suspected. Continue breastfeeding or expressing milk regularly because milk removal helps relieve stasis; abrupt cessation can worsen symptoms. Reassess if symptoms fail to improve or a focal collection develops.",
+      "text": "A breast abscess requires drainage, commonly by ultrasound-guided needle aspiration or catheter drainage, together with appropriate anti-staphylococcal antibiotics. Breastfeeding or milk expression can usually continue as tolerated. Suppressing lactation is not routine treatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6885,17 +6885,17 @@
     "id": "MD205-2NDSHIFT-B-015",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P1 visits the outpatient clinic on postpartum Day 6. She reports feeling emotionally labile, tearful without an identifiable trigger, anxious, and fatigued over the past 3 days. However, she shows warm and affectionate interaction with her newborn, feeds him regularly, and expresses no thoughts of self-harm or harm to her infant. Which condition is the most likely diagnosis?",
+    "question": "A 27-year-old woman presents 5 weeks after delivery with persistent depressed mood, loss of interest, guilt, poor sleep even when the infant sleeps, impaired functioning, and recurrent thoughts that her family would be better off without her. She denies hallucinations or delusions. What is the most likely diagnosis?",
     "questionImage": null,
     "options": [
-      "Postpartum major depressive episode with persistent functional impairment",
-      "Postpartum psychosis with delusions or hallucinations",
-      "Post-traumatic stress disorder following delivery",
-      "Postpartum Blues"
+      "Postpartum Blues",
+      "Major Postpartum Depression",
+      "Postpartum Psychosis",
+      "Generalized Postpartum Panic Disorder"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Postpartum blues typically begin in the first several days after delivery and cause transient tearfulness, emotional lability, anxiety, and fatigue. Her preserved bonding and caregiving, with no self-harm or infant-harm thoughts and no psychotic symptoms, support blues rather than a more severe postpartum psychiatric disorder.",
+      "text": "Persistent depressed mood, anhedonia, guilt, impaired function, and suicidal thoughts beyond the brief postpartum-blues period indicate postpartum major depression. Psychosis would involve delusions, hallucinations, or severe disorganization. Suicidal thoughts require immediate safety assessment and urgent treatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6910,17 +6910,17 @@
     "id": "MD205-2NDSHIFT-B-016",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "On postpartum Day 4 following a cesarean delivery for chorioamnionitis, a 33-year-old woman has persistent low-grade fever. Inspection of her Pfannenstiel incision shows extensive erythema extending 4 cm beyond the incision margin, focal serosanguinous wound drainage, and exquisite localized tenderness. Gentle palpation yields separation of the skin and subcutaneous tissue down to the rectus fascia. The rectus fascia is intact on digital probing. Which option best represents the initial surgical management?",
+    "question": "On postpartum day 4, a woman has mild erythema and tenderness around a cesarean incision. The wound edges remain approximated, there is no drainage or fluctuance, and the fascia is intact. She is afebrile and clinically stable. Which initial management is most appropriate for a superficial incisional infection without abscess or dehiscence?",
     "questionImage": null,
     "options": [
-      "Open, debride, irrigate, pack with moist gauze, and give IV antibiotics",
-      "Close the wound primarily over infected tissue",
-      "Use oral antibiotics alone while leaving the wound closed",
-      "Explore the peritoneal cavity despite intact fascia and no intra-abdominal signs"
+      "Administer oral cephalexin when appropriate, provide local wound care, and arrange close reassessment",
+      "Inject local anesthetic, immediately place secondary retention sutures, and close the wound primarily",
+      "Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics",
+      "Transfer immediately to the operating room for exploratory laparotomy and fascial debridement"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Superficial wound infection with separation down to an intact fascia is treated by opening the whole incision, debriding necrotic tissue, irrigating, packing with moist gauze, and giving parenteral antibiotics, with delayed secondary closure. An intact fascia argues against laparotomy.",
+      "text": "A mild superficial incisional infection without abscess, wound separation, systemic illness, or fascial involvement can be managed with appropriate oral antibiotics and local care, with close follow-up. Purulence, fluctuance, wound separation, necrosis, or systemic illness requires opening, drainage, debridement, and broader treatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6935,17 +6935,17 @@
     "id": "MD205-2NDSHIFT-B-017",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 24-year-old woman presents on postpartum Day 10 with sudden, foul-smelling, purulent vaginal discharge accompanied by pelvic pressure. Physical examination shows an enlarged, soft, tender uterus with an internal os obstructed by cervical stenosis and retained necrotic lochia. What is the specific clinical term for this condition?",
+    "question": "A woman presents 3 weeks after delivery with persistent heavy lochia and a uterus larger and softer than expected for the postpartum interval. Ultrasound shows no retained products, but Doppler demonstrates persistent low-resistance flow at the placental implantation site. Which condition best explains the delayed uterine involution?",
     "questionImage": null,
     "options": [
-      "Uterine inversion",
       "Puerperal Lochiometra",
       "Subinvolution of the placental site",
-      "Retained placenta with ongoing hemorrhage"
+      "Late primary postpartum hemorrhage",
+      "Uterine sacculation"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Lochiometra refers to accumulation of lochia within the uterine cavity because outflow is blocked at the cervix; it presents with an enlarged, soft, tender uterus and, when infected, foul purulent discharge. Treatment is relief of the obstruction and drainage, with antibiotics if infected.",
+      "text": "Subinvolution of the placental site results from delayed closure and regression of the placental-bed vessels, causing prolonged or recurrent postpartum bleeding and delayed uterine involution. Retained products should be excluded. Lochiometra refers to retained lochia due to impaired drainage.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6960,17 +6960,17 @@
     "id": "MD205-2NDSHIFT-B-018",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old postpartum woman presents on postpartum day 2 with fever, profound hypotension, diffuse scarlatiniform erythroderma, and rapidly progressive multiorgan dysfunction. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). In addition to a beta-lactam antibiotic, which antimicrobial agent should be given to suppress streptococcal exotoxin production?",
+    "question": "A postpartum patient develops septic shock after cesarean delivery. Blood cultures grow methicillin-resistant Staphylococcus aureus, and susceptibility testing confirms vancomycin sensitivity. Which antimicrobial agent should be included for targeted treatment?",
     "questionImage": null,
     "options": [
-      "Vancomycin",
-      "Metronidazole",
-      "IV Clindamycin",
-      "Gentamicin"
+      "Intravenous Vancomycin",
+      "Intravenous Clindamycin",
+      "Intravenous Gentamicin",
+      "Intravenous Metronidazole"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Group A streptococcal toxic shock needs resuscitation, source control, and a beta-lactam plus clindamycin. Clindamycin binds the 50S ribosomal subunit and suppresses exotoxin and M-protein synthesis even when bacterial growth is high.",
+      "text": "Vancomycin is an appropriate targeted agent for serious MRSA infection when susceptibility is confirmed. Clindamycin is particularly useful as a toxin-suppressing adjunct in invasive group A streptococcal disease when susceptible, while gentamicin and metronidazole do not provide reliable MRSA treatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -6985,17 +6985,17 @@
     "id": "MD205-2NDSHIFT-B-019",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 21-year-old G1P0 at 8 weeks gestation is evaluated in the obstetric unit with mild lower abdominal cramping and light vaginal spotting. Speculum examination shows a closed internal cervical os with a small amount of dark blood in the posterior vaginal fornix. Transvaginal ultrasound shows an intact intrauterine gestational sac with a fetal crown-rump length corresponding to 8 weeks and clear, rhythmic fetal cardiac activity (HR 158 bpm). What is the definitive clinical diagnosis?",
+    "question": "A 22-year-old G1P0 at 9 weeks gestation presents with moderate vaginal bleeding and cramping. The cervical os is open, but ultrasound still shows the gestational sac within the uterine cavity and no tissue has yet passed. Which diagnosis is most likely?",
     "questionImage": null,
     "options": [
-      "Inevitable pregnancy loss with an open cervix",
-      "Incomplete pregnancy loss with retained products",
-      "Missed pregnancy loss with absent embryonic cardiac activity",
+      "Inevitable abortion",
+      "Incomplete abortion",
+      "Missed abortion",
       "Threatened abortion"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "First-trimester bleeding with mild cramping, a closed cervix, and an intrauterine pregnancy with cardiac activity is threatened abortion. The ongoing viable pregnancy and closed os are the decisive findings.",
+      "text": "An open cervical os with bleeding and cramping before expulsion of the pregnancy is characteristic of inevitable pregnancy loss. In incomplete abortion, some products have already been expelled but others remain. Threatened abortion has a closed cervix.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 11, First- and Second-Trimester Pregnancy Loss (chapter starts p. 198)",
@@ -7010,17 +7010,17 @@
     "id": "MD205-2NDSHIFT-B-020",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G2P1 at 7 weeks gestation presents with persistent dark brown vaginal bleeding. Speculum examination shows an open internal cervical os with fragments of tissue visible at the external os. Transvaginal ultrasound confirms disorganized intrauterine echogenic tissue, collapsed gestational sac architecture, and an endometrial thickness of 22 mm with active vascular flow. Which option best represents the management?",
+    "question": "A 28-year-old woman with a positive pregnancy test presents with sudden severe abdominal pain, syncope, and shoulder-tip pain. She is hypotensive and tachycardic. Ultrasound shows an empty uterus, a right adnexal mass, and extensive free intraperitoneal fluid. What is the most appropriate definitive management?",
     "questionImage": null,
     "options": [
-      "Offer uterine evacuation with medication or suction aspiration, based on preference",
-      "Methotrexate for presumed ectopic pregnancy",
-      "Choose expectant care despite retained tissue and preference for treatment",
-      "Cervical cerclage to close the internal os"
+      "Bed rest, daily serum progesterone measurements, and repeat ultrasound in 7 days",
+      "Intramuscular methotrexate 50 mg/m² body surface area",
+      "Emergency exploratory laparotomy with control of hemorrhage and treatment of the ruptured ectopic pregnancy",
+      "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Incomplete abortion in a stable patient is managed by evacuating retained products: expectant care, medical treatment with misoprostol (with or without mifepristone), or suction aspiration, chosen with the patient. Bed rest and progesterone do not apply once tissue has passed, methotrexate treats ectopic pregnancy, and laparotomy is not indicated.",
+      "text": "Hemodynamic instability, syncope, and hemoperitoneum indicate ruptured ectopic pregnancy with intra-abdominal hemorrhage. Resuscitation and immediate operative management are required. Methotrexate is reserved for selected stable, unruptured ectopic pregnancies and is contraindicated in a patient with suspected rupture.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 11, First- and Second-Trimester Pregnancy Loss (chapter starts p. 198)",
