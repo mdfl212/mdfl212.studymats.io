@@ -6538,12 +6538,12 @@
     "question": "A 33-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after uncomplicated placental expulsion, the nurse notes continuous, brisk bright-red vaginal bleeding. On examination, blood pressure is 94/58 mmHg, heart rate is 112 bpm, and palpation of the lower abdomen shows a soft, boggy, poorly contracted uterine fundus extending 3 cm above the umbilicus. Bimanual uterine massage is immediately initiated, and an intravenous bolus of oxytocin is infusing. Which uterotonic is the best next pharmacologic step if atony persists?",
     "questionImage": null,
     "options": [
-      "Total measured blood loss at least 1,000 mL",
+      "IV Tranexamic acid 1 g",
+      "Sublingual or rectal Misoprostol 800–1,000 µg",
       "IM 15-methyl PGF2α 0.25 mg",
-      "Methylergonovine maleate",
-      "Placenta percreta"
+      "IM Methylergonovine 0.2 mg"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "When uterine tone remains poor despite oxytocin and massage, add another uterotonic. Carboprost (15-methyl PGF2α) is an appropriate escalation after oxytocin when no contraindication such as asthma is present.",
       "images": []
@@ -6563,10 +6563,10 @@
     "question": "A 30-year-old G1P1 with chronic hypertension and well-controlled moderate persistent asthma experiences postpartum hemorrhage secondary to uterine atony refractory to continuous intravenous oxytocin infusion. Her blood pressure is 168/104 mmHg, heart rate is 108 bpm, and respiratory rate is 18 breaths/min with clear breath sounds bilaterally. Which uterotonic agent is strictly CONTRAINDICATED in this patient due to her underlying medical conditions?",
     "questionImage": null,
     "options": [
-      "Inspect the cervix, vagina, and perineum with adequate anesthesia and direct lighting.",
-      "Placement of an intrauterine Bakri balloon filled with 300–500 mL of sterile normal saline",
+      "Dinoprostone vaginal suppository",
+      "Carbetocin",
       "Methylergonovine maleate",
-      "Give uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, followed by give high-dose uterotonics."
+      "Misoprostol"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6588,12 +6588,12 @@
     "question": "A 29-year-old primipara delivers a 3,600 g infant. During active management of the third stage of labor, aggressive fundal pressure combined with umbilical cord traction is applied before placental separation. The patient suddenly screams with severe lower abdominal pain and exhibits sudden pallor. Her blood pressure drops acutely to 70/40 mmHg with a pulse of 130 bpm. Abdominal palpation shows a deep cup-shaped depression where the fundus should be, and vaginal examination identifies a dark, red-blue, rounded, fleshy mass protruding through the dilated cervix. Which sequence correctly describes emergency management?",
     "questionImage": null,
     "options": [
-      "Placenta percreta",
-      "Total measured blood loss at least 1,000 mL",
-      "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels.",
-      "Give uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, followed by give high-dose uterotonics."
+      "Give uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, followed by give high-dose uterotonics.",
+      "Give intramuscular methylergonovine, manually detach the adherent placenta, and apply cephalad pressure to the uterus.",
+      "Transfer urgently for emergent laparotomy, perform uterine artery ligation, and resect the prolapsed lower uterine segment.",
+      "Immediately detach the placenta from the uterine wall, infuse 40 units of oxytocin, and push the cervix upward."
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Acute uterine inversion: resuscitate, promptly replace uterus (Johnson maneuver), consider uterine relaxation, then uterotonics after replacement to maintain tone.",
       "images": []
@@ -6614,9 +6614,9 @@
     "questionImage": null,
     "options": [
       "Placenta percreta",
-      "Inspect the cervix, vagina, and perineum with adequate anesthesia and direct lighting.",
-      "Placement of an intrauterine Bakri balloon filled with 300–500 mL of sterile normal saline",
-      "Within 3 hours of birth or hemorrhage onset"
+      "Placenta increta",
+      "Placenta previa totalis",
+      "Placenta accreta"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -6638,10 +6638,10 @@
     "question": "A 30-year-old G1P1 has an uncomplicated vacuum-assisted vaginal delivery for prolonged second-stage labor. Thirty minutes postpartum, despite a firmly contracted uterine fundus at the level of the umbilicus, persistent and steady bright-red vaginal bleeding is observed dripping into the collection drape. Total measured blood loss reaches 1,100 mL. Her vital signs are: BP 100/60 mmHg, HR 102 bpm. Which option best represents the next diagnostic action?",
     "questionImage": null,
     "options": [
-      "Cryoprecipitate",
+      "Give intramuscular 15-methyl prostaglandin F2α to treat concealed uterine atony.",
       "Inspect the cervix, vagina, and perineum with adequate anesthesia and direct lighting.",
-      "Total measured blood loss at least 1,000 mL",
-      "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels."
+      "Order a stat coagulation profile and transfuse 2 units of uncrossed packed red blood cells.",
+      "Undertake urgent bimanual compression and insert a Bakri intrauterine balloon."
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6663,10 +6663,10 @@
     "question": "According to consensus definitions in Williams Obstetrics and ACOG/POGS clinical guidelines, what is the standardized threshold criterion for defining Postpartum Hemorrhage (PPH) regardless of the route of delivery?",
     "questionImage": null,
     "options": [
-      "Within 3 hours of birth or hemorrhage onset",
-      "IM 15-methyl PGF2α 0.25 mg",
+      "Total measured blood loss exceeding 10% of total maternal circulating plasma volume",
+      "Total measured blood loss at least 500 mL",
       "Total measured blood loss at least 1,000 mL",
-      "Placement of an intrauterine Bakri balloon filled with 300–500 mL of sterile normal saline"
+      "Total measured blood loss at least 750 mL"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6688,12 +6688,12 @@
     "question": "A 33-year-old G2P1 at 39 weeks gestation has emergent cesarean delivery for nonreassuring fetal status. Extensive intraoperative uterine atony develops that fails to respond to intravenous oxytocin, intramuscular carboprost, and rectal misoprostol. The obstetrical team decides to initiate conservative mechanical tamponade prior to attempting surgical compression sutures or hysterectomy. Which device and technique represents standard evidence-based management?",
     "questionImage": null,
     "options": [
-      "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels.",
-      "Cryoprecipitate",
-      "Methylergonovine maleate",
-      "Placement of an intrauterine Bakri balloon filled with 300–500 mL of sterile normal saline"
+      "Transcervical placement of a Foley catheter inflated with 30 mL of sterile water.",
+      "Placement of an intrauterine Bakri balloon filled with 300–500 mL of sterile normal saline",
+      "Manual digital compression of the abdominal aorta against the lumbar spine for 45 continuous minutes.",
+      "Tight intraabdominal packing using multiple sterile laparotomy sponges soaked in warm saline."
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "For hemorrhage that continues despite uterotonics, an intrauterine balloon provides mechanical tamponade while preserving the uterus.",
       "images": []
@@ -6713,12 +6713,12 @@
     "question": "A 24-year-old primipara delivered a 3,400 g infant over an uncomplicated midline episiotomy 3 hours ago. She calls the postpartum nurse complaining of agonizing, escalating pelvic pressure and severe unilateral rectal and perineal pain that is unresponsive to oral acetaminophen and ibuprofen. On examination, the uterine fundus is firm and non-tender at the level of the umbilicus. Vaginal inspection shows a tense, exquisitely tender, violaceous, fluctuant 6-cm mass protruding from the right lateral vaginal wall near the ischial spine with intact overlying mucosa. Which option best represents the management?",
     "questionImage": null,
     "options": [
+      "Insert an indwelling Foley catheter and apply tight vaginal gauze packing without incision.",
+      "Apply cold ice packs, give broad spectrum intravenous antibiotics, and observe for 24 hours.",
       "Prompt surgical exploration, incision of the hematoma, evacuation of clots, and suture ligation of bleeding vessels.",
-      "Within 3 hours of birth or hemorrhage onset",
-      "IM 15-methyl PGF2α 0.25 mg",
-      "Give uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, followed by give high-dose uterotonics."
+      "Undertake urgent transcatheter arterial embolization of the hypogastric artery under fluoroscopy."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
       "text": "A tense, exquisitely painful vulvovaginal/perineal mass with pressure and a firm uterus indicates a genital-tract hematoma (concealed bleeding). Large or expanding hematomas are treated surgically: incise, evacuate clot, ligate bleeding vessels, and close or drain. Embolization is an adjunct when surgical control fails or the bleeding is deep; small, stable hematomas can be observed.",
       "images": []
@@ -6763,10 +6763,10 @@
     "question": "A 36-year-old G4P3 with severe abruptio placentae delivers a stillborn infant and develops massive postpartum hemorrhage secondary to acute consumptive disseminated intravascular coagulation (DIC). Vital signs are: BP 74/42 mmHg, HR 138 bpm. Point-of-care laboratory evaluation shows: Hemoglobin 6.2 g/dL, Platelets 42,000/µL, PT/INR 2.4, and plasma Fibrinogen 95 mg/dL. Massive Transfusion Protocol (MTP) is activated. In addition to infusing Packed Red Blood Cells (PRBCs) and Fresh Frozen Plasma (FFP) in a balanced 1:1 ratio, which transfusion product is specifically required to rapidly correct this patient's critical fibrinogen deficit to achieve the minimum target threshold (>200 mg/dL)?",
     "questionImage": null,
     "options": [
-      "Give uterine relaxants, manually reposition the inverted fundus using the Johnson maneuver, followed by give high-dose uterotonics.",
-      "Inspect the cervix, vagina, and perineum with adequate anesthesia and direct lighting.",
+      "25% Human Serum Albumin",
+      "Recombinant Factor VIIa",
       "Cryoprecipitate",
-      "IM 15-methyl PGF2α 0.25 mg"
+      "Platelet concentrate"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6813,12 +6813,12 @@
     "question": "A 29-year-old primipara has an emergent cesarean delivery following a 26-hour labor complicated by prelabor rupture of membranes for 18 hours and multiple digital examinations. On postpartum Day 2, she develops a temperature of 38.8°C (101.8°F), chills, lower abdominal pain, and foul-smelling purulent lochia. Physical examination shows exquisite uterine fundal tenderness on bimanual examination, with no wound erythema or costovertebral angle tenderness. What is the gold-standard first-line intravenous antimicrobial regimen for this condition?",
     "questionImage": null,
     "options": [
+      "IV Ceftriaxone 1 g every 24 hours plus Oral Doxycycline 100 mg every 12 hours",
       "IV Clindamycin 900 mg every 8 hours plus IV Gentamicin 1.5 mg/kg every 8 hours",
-      "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad spectrum antibiotics",
-      "Postpartum Blues",
-      "Puerperal Lochiometra"
+      "IV Ampicillin 2 g every 6 hours plus IV Gentamicin 1.5 mg/kg every 8 hours",
+      "IV Vancomycin 1 g every 12 hours plus Oral Metronidazole 500 mg every 8 hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Postpartum endometritis is usually polymicrobial. Clindamycin combined with gentamicin provides broad empiric coverage.",
       "images": []
@@ -6838,10 +6838,10 @@
     "question": "A 33-year-old woman is treated for acute post-cesarean endometritis with intravenous Clindamycin and Gentamicin. On postpartum Day 5 (after 72 hours of appropriate dual-agent antibiotic therapy), she remains febrile with erratic temperature spikes up to 39.4°C (103°F) accompanied by chills and tachycardia (HR 120 bpm). Repeated physical examination shows a non-tender abdomen, firm involuting uterus, clean healing Pfannenstiel incision, and clear breath sounds. Pelvic CT scan shows bilateral ovarian veins with luminal hypodense filling defects and vessel wall enhancement. What is the definitive management strategy for this patient?",
     "questionImage": null,
     "options": [
-      "IV Clindamycin",
+      "Discontinue all antibiotics and perform an urgent uterine curettage for retained infected decidua",
       "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad spectrum antibiotics",
-      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts.",
-      "Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics."
+      "Switch antibiotic coverage to oral amoxicillin-clavulanic acid and discharge on supportive home care",
+      "Immediate exploratory laparotomy with bilateral salpingo-oophorectomy and pelvic lymphadenectomy"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6863,12 +6863,12 @@
     "question": "A 29-year-old primipara who is exclusively breastfeeding her 3-week-old infant presents with a 24-hour history of right breast pain, malaise, and fever of 38.5°C (101.3°F). Physical examination shows a wedge-shaped, exquisitely tender, erythematous, indurated area in the upper outer quadrant of the right breast. There is no fluctuance, skin tenting, or purulent nipple discharge. Which management plan is clinically indicated?",
     "questionImage": null,
     "options": [
-      "Puerperal Lochiometra",
-      "An oral temperature at least 38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily.",
-      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts.",
-      "Postpartum Blues"
+      "Undertake needle aspiration of the indurated area in the clinic and initiate oral ciprofloxacin.",
+      "Prescribe oral bromocriptine to suppress milk lactation and apply cold cabbage leaves.",
+      "Immediate cessation of breastfeeding from both breasts and application of tight chest binding.",
+      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts."
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "For lactational mastitis, treat the likely bacterial infection when indicated while maintaining regular milk removal. Stopping breastfeeding abruptly can worsen milk stasis.",
       "images": []
@@ -6888,12 +6888,12 @@
     "question": "A 28-year-old G1P1 visits the outpatient clinic on postpartum Day 6. She reports feeling emotionally labile, tearful without an identifiable trigger, anxious, and fatigued over the past 3 days. However, she shows warm and affectionate interaction with her newborn, feeds him regularly, and expresses no thoughts of self-harm or harm to her infant. Which condition is the most likely diagnosis?",
     "questionImage": null,
     "options": [
-      "Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics.",
-      "IV Clindamycin",
-      "IV Clindamycin 900 mg every 8 hours plus IV Gentamicin 1.5 mg/kg every 8 hours",
-      "Postpartum Blues"
+      "Generalized Postpartum Panic Disorder",
+      "Postpartum Blues",
+      "Major Postpartum Depression",
+      "Postpartum Psychosis"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Postpartum blues typically begin in the first several days after delivery and cause transient tearfulness, emotional lability, anxiety, and fatigue. Her preserved bonding and caregiving, with no self-harm or infant-harm thoughts and no psychotic symptoms, support blues rather than a more severe postpartum psychiatric disorder.",
       "images": []
@@ -6913,12 +6913,12 @@
     "question": "On postpartum Day 4 following a cesarean delivery for chorioamnionitis, a 33-year-old woman has persistent low-grade fever. Inspection of her Pfannenstiel incision shows extensive erythema extending 4 cm beyond the incision margin, focal serosanguinous wound drainage, and exquisite localized tenderness. Gentle palpation yields separation of the skin and subcutaneous tissue down to the rectus fascia. The rectus fascia is intact on digital probing. Which option best represents the initial surgical management?",
     "questionImage": null,
     "options": [
+      "Inject local anesthetic, urgently place secondary retention sutures, and close the wound primarily.",
       "Open the incision completely, debride necrotic tissue, irrigate with saline, pack with moist sterile gauze, and initiate parenteral antibiotics.",
-      "Puerperal Lochiometra",
-      "An oral temperature at least 38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily.",
-      "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad spectrum antibiotics"
+      "Transfer urgently to the operating room for exploratory laparotomy and fascial debridement.",
+      "Give oral cephalexin and apply topical silver sulfadiazine cream without opening the wound."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Superficial wound infection with separation down to an intact fascia is treated by opening the whole incision, debriding necrotic tissue, irrigating, packing with moist gauze, and giving parenteral antibiotics, with delayed secondary closure. An intact fascia argues against laparotomy.",
       "images": []
@@ -6938,12 +6938,12 @@
     "question": "A 24-year-old woman presents on postpartum Day 10 with sudden, foul-smelling, purulent vaginal discharge accompanied by pelvic pressure. Physical examination shows an enlarged, soft, tender uterus with an internal os obstructed by cervical stenosis and retained necrotic lochia. What is the specific clinical term for this condition?",
     "questionImage": null,
     "options": [
-      "Prescribe oral Dicloxacillin 500 mg four times daily and instruct the mother to continue frequent breastfeeding or pumping from both breasts.",
+      "Late primary postpartum hemorrhage",
+      "Uterine sacculation",
       "Puerperal Lochiometra",
-      "IV Clindamycin",
-      "IV Clindamycin 900 mg every 8 hours plus IV Gentamicin 1.5 mg/kg every 8 hours"
+      "Subinvolution of the placental site"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Lochiometra refers to accumulation of lochia within the uterine cavity because outflow is blocked at the cervix; it presents with an enlarged, soft, tender uterus and, when infected, foul purulent discharge. Treatment is relief of the obstruction and drainage, with antibiotics if infected.",
       "images": []
@@ -6963,10 +6963,10 @@
     "question": "A 33-year-old postpartum woman presents on postpartum Day 2 with high fever (39.8°C), profound hypotension (BP 72/40 mmHg), diffuse scarlatiniform erythroderma, and rapid multiorgan decompensation. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). Which antimicrobial agent must be added to the broad-spectrum beta-lactam regimen specifically to halt ribosomal protein synthesis and suppress bacterial exotoxin production in severe streptococcal toxic shock syndrome?",
     "questionImage": null,
     "options": [
-      "Therapeutic anticoagulation with intravenous unfractionated or low-molecular-weight heparin while continuing broad spectrum antibiotics",
-      "Postpartum Blues",
+      "IV Metronidazole",
+      "IV Vancomycin",
       "IV Clindamycin",
-      "An oral temperature at least 38.0°C on any 2 of the first 10 postpartum days, excluding the first 24 hours, measured at least 4 times daily."
+      "IV Gentamicin"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6988,12 +6988,12 @@
     "question": "A 21-year-old G1P0 at 8 weeks gestation is evaluated in the obstetric unit with mild lower abdominal cramping and light vaginal spotting. Speculum examination shows a closed internal cervical os with a small amount of dark blood in the posterior vaginal fornix. Transvaginal ultrasound shows an intact intrauterine gestational sac with a fetal crown-rump length corresponding to 8 weeks and clear, rhythmic fetal cardiac activity (HR 158 bpm). What is the definitive clinical diagnosis?",
     "questionImage": null,
     "options": [
-      "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference.",
-      "Initiate broad spectrum parenteral antibiotics urgently, perform fluid resuscitation.",
-      "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks.",
-      "Threatened abortion"
+      "Incomplete abortion",
+      "Missed abortion",
+      "Threatened abortion",
+      "Inevitable abortion"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "First-trimester bleeding with mild cramping, a closed cervix, and an intrauterine pregnancy with cardiac activity is threatened abortion. The ongoing viable pregnancy and closed os are the decisive findings.",
       "images": []
@@ -7013,12 +7013,12 @@
     "question": "A 30-year-old G2P1 at 7 weeks gestation presents with persistent dark brown vaginal bleeding. Speculum examination shows an open internal cervical os with fragments of tissue visible at the external os. Transvaginal ultrasound confirms disorganized intrauterine echogenic tissue, collapsed gestational sac architecture, and an endometrial thickness of 22 mm with active vascular flow. Which option best represents the management?",
     "questionImage": null,
     "options": [
+      "Emergency exploratory laparotomy with bilateral uterine artery ligation.",
       "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference.",
-      "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)",
-      "p57",
-      "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG."
+      "Bed rest, daily serum progesterone measurements, and repeat ultrasound in 7 days.",
+      "IM methotrexate 50 mg/m² body surface area."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Incomplete abortion in a stable patient is managed by evacuating retained products: expectant care, medical treatment with misoprostol (with or without mifepristone), or suction aspiration, chosen with the patient. Bed rest and progesterone do not apply once tissue has passed, methotrexate treats ectopic pregnancy, and laparotomy is not indicated.",
       "images": []
@@ -7038,10 +7038,10 @@
     "question": "A 19-year-old G1P0 is seen for prenatal assessment at 10 weeks gestation with no vaginal bleeding or abdominal pain. A transvaginal ultrasound shows an intrauterine gestational sac containing a fetal pole with a crown-rump length of 12 mm, but there is complete absence of fetal cardiac motion confirmed by color Doppler over 60 seconds. The internal cervical os is tightly closed. The patient is diagnosed with a missed abortion and opts for medical management. Which option describes the recommended evidence-based pharmacologic regimen?",
     "questionImage": null,
     "options": [
-      "IM methotrexate 50 mg/m² body surface area",
+      "Oral Medroxyprogesterone acetate 10 mg daily for 10 days.",
       "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)",
-      "Initiate broad spectrum parenteral antibiotics urgently, perform fluid resuscitation.",
-      "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks."
+      "Oral Misoprostol 800 µg",
+      "IM Methotrexate 50 mg/m²"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -7063,12 +7063,12 @@
     "question": "A 28-year-old G2P1 arrives at the labor and delivery unit with fever of 38.9°C (102°F), foul-smelling vaginal bleeding, and severe pelvic pain 3 days following an unsafe clandestine instrumentation of the uterus at 10 weeks gestation. Physical examination shows guarding, rebound tenderness, a patulous foul-smelling cervical os, and extreme uterine tenderness. Her blood pressure is 88/54 mmHg, HR is 124 bpm. Which management sequence is mandatory?",
     "questionImage": null,
     "options": [
-      "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG.",
-      "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy",
-      "Initiate broad spectrum parenteral antibiotics urgently, perform fluid resuscitation.",
-      "p57"
+      "Give high-dose intravenous oxytocin infusion and observe for 48 hours before considering curettage.",
+      "Discharge home on oral amoxicillin-clavulanic acid and schedule elective curettage in 1 week.",
+      "Undertake emergent suction curettage urgently before giveing any antibiotics to prevent bacterial endotoxin release.",
+      "Initiate broad spectrum parenteral antibiotics urgently, perform fluid resuscitation."
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Septic abortion requires immediate broad-spectrum antibiotics, resuscitation, and evacuation after stabilization.",
       "images": []
@@ -7088,12 +7088,12 @@
     "question": "A 29-year-old G1P0 at 11 weeks gestation has suction curettage for a complete hydatidiform mole. Histopathologic analysis confirms marked, generalized trophoblastic hyperplasia, diffuse hydropic swelling of chorionic villi with cistern formation, and complete absence of fetal or embryonic tissues. Which immunohistochemical staining marker is completely ABSENT (negative) in the villous stroma and cytotrophoblast of a complete hydatidiform mole due to the absence of maternal genomic contribution?",
     "questionImage": null,
     "options": [
-      "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks.",
-      "IM methotrexate 50 mg/m² body surface area",
-      "Day 4 and Day 7",
-      "p57"
+      "p57",
+      "Cytokeratin-7",
+      "Beta-hCG",
+      "Human Placental Lactogen"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "p57(KIP2) is a paternally imprinted, maternally expressed gene product. A complete mole is androgenetic (paternal DNA only), so villous cytotrophoblast and stromal cells lack p57 nuclear staining; partial moles and non-molar abortions are p57-positive.",
       "images": []
@@ -7114,9 +7114,9 @@
     "questionImage": null,
     "options": [
       "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks.",
-      "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG.",
-      "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy",
-      "Ampullary segment"
+      "A 15% drop in β-hCG levels over 2 consecutive weeks.",
+      "A progressive decline in β-hCG levels reaching normal non-pregnant levels within 8 weeks.",
+      "Any detectable β-hCG titer at 4 weeks post-evacuation."
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -7138,12 +7138,12 @@
     "question": "A 30-year-old G2P1 at 9 weeks gestation presents with persistent severe nausea, vomiting, and bilateral lower abdominal fullness. Pelvic ultrasound shows a 'snowstorm' intracavitary appearance consistent with a hydatidiform mole, along with bilateral, multi-cystic, enlarged ovaries measuring 9 cm × 8 cm each. Which pathophysiologic mechanism directly causes the development of these bilateral ovarian theca lutein cysts?",
     "questionImage": null,
     "options": [
-      "Vasa previa",
+      "Primary autoimmune oophoritis triggered by fetal antigen exposure.",
+      "Acute torsion and infarction of the ovarian vascular pedicle.",
       "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG.",
-      "IM methotrexate 50 mg/m² body surface area",
-      "Day 4 and Day 7"
+      "Direct neoplastic metastasis of syncytiotrophoblastic cells to the ovarian cortex."
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Marked hCG can stimulate ovarian LH receptors, producing bilateral theca-lutein cysts.",
       "images": []
@@ -7163,12 +7163,12 @@
     "question": "A 30-year-old G1P0 is evaluated in the obstetric unit with sharp left lower quadrant pain and light vaginal spotting. Her vital signs are stable: blood pressure 118/74 mmHg, heart rate 76 bpm. Transvaginal ultrasound shows an empty uterine cavity with a double decidual sign absent, normal right ovary, and a well-defined 2.8 cm unruptured mass in the left adnexa. No embryonic cardiac motion is visualized. Serum beta-hCG is 2,400 mIU/mL, and baseline renal and hepatic panels are completely normal. Which clinical management strategy is indicated?",
     "questionImage": null,
     "options": [
-      "Ampullary segment",
-      "Threatened abortion",
-      "IM methotrexate 50 mg/m² body surface area",
-      "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy"
+      "Diagnostic hysteroscopy with sharp uterine curettage",
+      "Expectant outpatient observation with repeat ultrasound in 4 weeks",
+      "Emergent exploratory laparotomy with left salpingo-oophorectomy",
+      "IM methotrexate 50 mg/m² body surface area"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Stable, unruptured ectopic pregnancy may be managed medically with methotrexate if eligibility criteria are met.",
       "images": []
@@ -7188,9 +7188,9 @@
     "question": "A 33-year-old G2P1 at 7 weeks gestation presents with acute, agonizing pelvic pain and faintness. On examination, she is pale and diaphoretic with a blood pressure of 82/46 mmHg and heart rate of 128 bpm. The abdomen exhibits involuntary guarding, rigidity, and severe rebound tenderness. Digital vaginal examination produces severe cervical motion tenderness. Point-of-care transvaginal ultrasound shows an empty uterus, an ill-defined heterogeneous 4.5 cm left adnexal mass, and large-volume echogenic fluid filling the cul-de-sac and extending into Morison's pouch. Which option best represents the management?",
     "questionImage": null,
     "options": [
-      "Day 4 and Day 7",
-      "Vasa previa",
-      "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference.",
+      "Prescribe oral mifepristone",
+      "Undertake an urgent culdocentesis in the triage room",
+      "Give intravenous methotrexate with leucovorin rescue",
       "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy"
     ],
     "correctAnswer": 3,
@@ -7213,12 +7213,12 @@
     "question": "Following administration of single-dose systemic methotrexate for an unruptured tubal ectopic pregnancy, on which post-treatment surveillance days must serum beta-hCG levels be measured to document the mandatory minimum 15% decline required to confirm therapeutic success?",
     "questionImage": null,
     "options": [
-      "Day 4 and Day 7",
-      "Ampullary segment",
-      "Threatened abortion",
-      "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)"
+      "Day 7 and Day 14",
+      "Day 1 and Day 3",
+      "Day 14 and Day 21",
+      "Day 4 and Day 7"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
       "text": "After MTX, measure hCG on days 4 and 7; a decline of ≥15% between these days supports response; otherwise reassess/add treatment.",
       "images": []
@@ -7238,12 +7238,12 @@
     "question": "Where does implantation most commonly occur for ectopic tubal blastocyst implantation, accounting for more than 70% of all tubal pregnancies?",
     "questionImage": null,
     "options": [
-      "Initiate broad spectrum parenteral antibiotics urgently, perform fluid resuscitation.",
+      "Isthmic portion",
+      "Fimbrial end",
       "Ampullary segment",
-      "Vasa previa",
-      "Uterine evacuation with misoprostol (with or without mifepristone) or suction aspiration, according to patient preference."
+      "Interstitial portion"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "The ampulla is the most common tubal ectopic implantation site.",
       "images": []
@@ -7263,12 +7263,12 @@
     "question": "A 33-year-old G2P1 at 32 weeks gestation has a targeted obstetric ultrasound. The sonographer notes that the umbilical cord inserts directly into the fetal membranes rather than the central placental disc. The umbilical vessels subsequently travel unsupported between the amnion and chorion across the lower uterine segment, directly traversing the internal cervical os below the fetal vertex. Which anomaly is described?",
     "questionImage": null,
     "options": [
-      "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)",
-      "p57",
+      "Battledore placenta",
       "Vasa previa",
-      "Threatened abortion"
+      "Furcate cord insertion",
+      "Placenta circumvallata"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Velamentous insertion is the underlying cord anatomy, but the stem specifically states that unprotected fetal vessels traverse the internal cervical os. That finding defines vasa previa and is the diagnosis asked for.",
       "images": []
@@ -7288,12 +7288,12 @@
     "question": "A 30-year-old G3P2 at 33 weeks gestation presents to the labor unit with painless, bright red vaginal bleeding that started spontaneously while resting. She reports no uterine contractions or abdominal pain. Fetal heart tones are reassuring at 144 bpm. Abdominal examination shows a soft, relaxed, non-tender uterus. What is the most critical initial diagnostic directive?",
     "questionImage": null,
     "options": [
-      "Abruptio placentae",
-      "Immediate delivery via emergent cesarean section",
-      "Amniotic fluid embolism",
-      "Undertake a transvaginal ultrasound to localize the placenta before any digital examination"
+      "Place the patient in a steep Trendelenburg position and perform an urgent artificial rupture of membranes",
+      "Give an intravenous bolus of oxytocin to control lower segment bleeding",
+      "Undertake a transvaginal ultrasound to localize the placenta before any digital examination",
+      "Undertake a gentle digital vaginal examination to assess cervical dilation"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Painless bleeding with soft uterus suggests placenta previa; ultrasound localization before any digital exam is the safe directive.",
       "images": []
@@ -7314,9 +7314,9 @@
     "questionImage": null,
     "options": [
       "Abruptio placentae",
-      "Couvelaire uterus",
-      "Apt alkali denaturation test",
-      "Atropine, Ondansetron, and Ketorolac"
+      "Incomplete uterine rupture",
+      "Vasa previa",
+      "Placenta previa"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -7338,10 +7338,10 @@
     "question": "During an emergent cesarean delivery performed for severe placental abruption, the obstetrician inspects the uterus and observes widespread, dark purplish-blue, ecchymotic extravasation of blood dissecting throughout the entire myometrium and beneath the uterine serosa. Which named clinical condition is present?",
     "questionImage": null,
     "options": [
-      "Serum fibrinogen concentration falling below 200 mg/dL",
+      "Bandl retraction ring",
       "Couvelaire uterus",
-      "Immediate delivery via emergent cesarean section",
-      "Amniotic fluid embolism"
+      "Asherman syndrome",
+      "Uterine sacculation"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -7363,12 +7363,12 @@
     "question": "A 24-year-old G1P0 at 39 weeks gestation in active labor has spontaneous rupture of membranes. The amniotic fluid is clear, but within 10 seconds, bright red vaginal hemorrhage of approximately 150 mL ensues. Simultaneously, the fetal heart tracing abruptly develops severe, sustained bradycardia of 70 bpm that rapidly shifts into a classic sinusoidal pattern. The maternal uterine tone remains completely soft and relaxed, and the mother's vital signs are normal. What is the immediate management?",
     "questionImage": null,
     "options": [
-      "Atropine, Ondansetron, and Ketorolac",
-      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery",
+      "Give intravenous terbutaline and encourage maternal lateral repositioning",
       "Immediate delivery via emergent cesarean section",
-      "Apt alkali denaturation test"
+      "Obtain maternal blood for qualitative Apt testing and await results",
+      "Undertake an emergency amnioinfusion with 500 mL warm saline"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Bleeding at the moment of membrane rupture, abrupt fetal bradycardia or a sinusoidal pattern, a soft uterus and normal maternal vital signs point to fetal exsanguination from ruptured vasa previa (velamentous vessels). Immediate cesarean delivery is the life-saving step; do not wait for confirmatory tests.",
       "images": []
@@ -7388,9 +7388,9 @@
     "question": "Which test can distinguish fetal hemoglobin from adult maternal hemoglobin in a sample of vaginal blood by exploiting the intrinsic resistance of fetal erythrocytes to alkaline denaturation?",
     "questionImage": null,
     "options": [
-      "Amniotic fluid embolism",
-      "Serum fibrinogen concentration falling below 200 mg/dL",
-      "IV Tranexamic Acid 1 g infused over 10 minutes",
+      "Direct antiglobulin test",
+      "Thrombin clot time test",
+      "Kleihauer-Betke acid elution test",
       "Apt alkali denaturation test"
     ],
     "correctAnswer": 3,
@@ -7413,12 +7413,12 @@
     "question": "A 30-year-old G3P2 in advanced active labor suddenly gasps, clutches her chest, and experiences profound dyspnea, cyanosis, and grand mal seizures followed immediately by cardiovascular collapse. Cardiopulmonary resuscitation is initiated. The arterial blood gas shows severe hypoxemia, and bedside echocardiography confirms acute pulmonary hypertension, profound right ventricular dilatation, and left ventricular failure. Within minutes, continuous dark oozing begins from her IV sites and venipuncture wounds. What is the underlying diagnosis?",
     "questionImage": null,
     "options": [
+      "Eclamptic encephalopathy",
+      "Acute myocardial infarction",
       "Amniotic fluid embolism",
-      "Atropine, Ondansetron, and Ketorolac",
-      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery",
-      "Refractory maternal hemodynamic instability"
+      "Pulmonary thromboembolism"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
       "text": "The abrupt peripartum respiratory and cardiovascular collapse with acute pulmonary hypertension/right ventricular strain, left ventricular failure, seizures, and rapidly developing coagulopathy is the classic clinical pattern of amniotic fluid embolism (AFE).",
       "images": []
@@ -7463,12 +7463,12 @@
     "question": "In a pregnant woman experiencing massive obstetric hemorrhage, which single laboratory coagulation parameter serves as the most sensitive early predictor of severe microvascular bleeding, progression to overt disseminated intravascular coagulation, and the need for massive transfusion?",
     "questionImage": null,
     "options": [
-      "Refractory maternal hemodynamic instability",
-      "Undertake a transvaginal ultrasound to localize the placenta before any digital examination",
-      "Serum fibrinogen concentration falling below 200 mg/dL",
-      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery"
+      "Activated partial thromboplastin time exceeding 45 seconds",
+      "Platelet count dropping below 120,000/µL",
+      "Prothrombin time exceeding 18 seconds",
+      "Serum fibrinogen concentration falling below 200 mg/dL"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Low fibrinogen (<200 mg/dL in this context) is an early warning for severe obstetric hemorrhage/coagulopathy.",
       "images": []
@@ -7488,12 +7488,12 @@
     "question": "Under the core framework of Patient Blood Management in Obstetrics, which intervention represents the primary target of Pillar 1?",
     "questionImage": null,
     "options": [
-      "IV Tranexamic Acid 1 g infused over 10 minutes",
-      "Severe abruptio placentae",
-      "Abruptio placentae",
-      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery"
+      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery",
+      "Minimizing perioperative diagnostic phlebotomy blood loss",
+      "Early prophylactic transfusion of uncrossmatched packed red blood cells to maintain hemoglobin above 12 g/dL",
+      "Routine administration of intraoperative cell salvage during low-risk vaginal delivery"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "PBM pillar 1 focuses on optimizing red-cell mass/hemoglobin and treating anemia before delivery/surgery.",
       "images": []
@@ -7514,9 +7514,9 @@
     "questionImage": null,
     "options": [
       "IV Tranexamic Acid 1 g infused over 10 minutes",
-      "Refractory maternal hemodynamic instability",
-      "Undertake a transvaginal ultrasound to localize the placenta before any digital examination",
-      "Couvelaire uterus"
+      "Oral Tranexamic Acid 500 mg every 12 hours for 3 days",
+      "IM Tranexamic Acid 250 mg injected into the myometrium",
+      "IV Tranexamic Acid 5 g bolus"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -7538,10 +7538,10 @@
     "question": "A 36-year-old G4P3 with suspected placenta previa presents with unprovoked vaginal bleeding. Which clinical scenario represents an absolute indication for immediate delivery regardless of gestational age?",
     "questionImage": null,
     "options": [
-      "Immediate delivery via emergent cesarean section",
+      "Visualization of a marginal sinus lake without active bleeding",
       "Refractory maternal hemodynamic instability",
-      "Severe abruptio placentae",
-      "Abruptio placentae"
+      "Persistent spotting with a reassuring category I fetal heart tracing",
+      "Gestational age reaching 34 weeks in an asymptomatic patient"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -7563,12 +7563,12 @@
     "question": "Which obstetric complication represents the leading trigger for acute consumptive coagulopathy and Disseminated Intravascular Coagulation in pregnancy?",
     "questionImage": null,
     "options": [
-      "Couvelaire uterus",
-      "Apt alkali denaturation test",
-      "Severe abruptio placentae",
-      "Undertake a transvaginal ultrasound to localize the placenta before any digital examination"
+      "Uncomplicated twin gestation",
+      "Placenta previa totalis",
+      "Intrahepatic cholestasis of pregnancy",
+      "Severe abruptio placentae"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Severe placental abruption is a classic obstetric trigger for consumptive coagulopathy/DIC.",
       "images": []
@@ -7588,12 +7588,12 @@
     "question": "In monozygotic twinning embryology, cleavage of the fertilized ovum occurring between Days 4 and 8 post-fertilization results in which specific anatomical placental and membrane configuration?",
     "questionImage": null,
     "options": [
-      "Lambda sign",
-      "Fetoscopic laser photocoagulation",
-      "Twin Anemia-Polycythemia Sequence",
-      "Monochorionic Diamniotic"
+      "Monochorionic Diamniotic",
+      "Monochorionic Monoamniotic",
+      "Conjoined twins",
+      "Dichorionic Diamniotic"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Cleavage at days 4–8 generally produces monochorionic diamniotic twins.",
       "images": []
@@ -7614,9 +7614,9 @@
     "questionImage": null,
     "options": [
       "Lambda sign",
-      "Stage II",
-      "Deep, unidirectional cotyledonary artery-to-vein anastomoses",
-      "Birthweight difference exceeding 20% to 25%"
+      "Keyhole sign",
+      "T-sign",
+      "Double bubble sign"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -7638,12 +7638,12 @@
     "question": "A 29-year-old G1P0 at 20 weeks gestation with a monochorionic diamniotic twin pregnancy has routine sonographic evaluation. Twin A has a single deepest vertical fluid pocket of 1.2 cm, and the fetal bladder is not visualized. Twin B has a single deepest vertical fluid pocket of 9.4 cm, an enlarged distended bladder, and cardiomegaly. Umbilical artery Doppler waveforms in Twin A reveal preserved forward end-diastolic flow. What is the Quintero stage of this condition?",
     "questionImage": null,
     "options": [
-      "Elective cesarean delivery at 32 0/7 to 34 0/7 weeks after antenatal corticosteroids",
-      "Stage II",
-      "Fetoscopic laser photocoagulation",
-      "Twin Anemia-Polycythemia Sequence"
+      "Stage IV",
+      "Stage I",
+      "Stage III",
+      "Stage II"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Stage II TTTS: donor bladder not visualized; stage III requires abnormal Doppler, stage IV hydrops.",
       "images": []
@@ -7663,12 +7663,12 @@
     "question": "Which intervention is the definitive first-line treatment for Quintero Stage II to IV Twin-to-Twin Transfusion Syndrome diagnosed between 16 and 26 weeks gestation?",
     "questionImage": null,
     "options": [
-      "Birthweight difference exceeding 20% to 25%",
-      "Single deepest pocket at or above eight centimeters",
       "Fetoscopic laser photocoagulation",
-      "Deep, unidirectional cotyledonary artery-to-vein anastomoses"
+      "Aggressive digital amniotomy of the intervening septum",
+      "Immediate preterm delivery via emergent classical cesarean section",
+      "Serial maternal oral hydration and daily nonstress testing"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Fetoscopic laser ablation of placental anastomoses is standard definitive treatment for suitable stage II–IV TTTS at 16–26 weeks.",
       "images": []
@@ -7688,12 +7688,12 @@
     "question": "Which vascular connection across a shared monochorionic placenta is primarily responsible for the development of Twin-to-Twin Transfusion Syndrome?",
     "questionImage": null,
     "options": [
-      "Twin Anemia-Polycythemia Sequence",
-      "Elective cesarean delivery at 32 0/7 to 34 0/7 weeks after antenatal corticosteroids",
-      "Premature constriction of the ductus arteriosus",
-      "Deep, unidirectional cotyledonary artery-to-vein anastomoses"
+      "Superficial, low-resistance vein-to-vein anastomoses",
+      "Direct villous syncytiotrophoblast fusion bridges",
+      "Deep, unidirectional cotyledonary artery-to-vein anastomoses",
+      "Superficial, bidirectional artery-to-artery anastomoses"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Unbalanced deep arterio-venous placental anastomoses drive transfusion; superficial AA/ VV connections may counterbalance.",
       "images": []
@@ -7714,9 +7714,9 @@
     "questionImage": null,
     "options": [
       "Twin Anemia-Polycythemia Sequence",
-      "Birthweight difference exceeding 20% to 25%",
-      "Single deepest pocket at or above eight centimeters",
-      "Absence of fluid inhalation and lack of mechanical thoracic expansion"
+      "Twin Reversed Arterial Perfusion Sequence",
+      "Twin-to-Twin Transfusion Syndrome",
+      "Congenital parvovirus B19 infection"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -7763,10 +7763,10 @@
     "question": "A 33-year-old G2P1 carries an uncomplicated, normally growing monochorionic monoamniotic twin pregnancy. Fetal monitoring and growth remain completely reassuring. Which option describes the recommended delivery timing and route for this pregnancy?",
     "questionImage": null,
     "options": [
-      "Absence of fluid inhalation and lack of mechanical thoracic expansion",
-      "IV ampicillin and erythromycin",
+      "Expectant outpatient care until spontaneous labor occurs after 40 weeks",
+      "Planned vaginal breech extraction of both twins at 36 0/7 weeks",
       "Elective cesarean delivery at 32 0/7 to 34 0/7 weeks after antenatal corticosteroids",
-      "Single deepest pocket at or above eight centimeters"
+      "Induction of labor for vaginal delivery at 38 0/7 to 38 6/7 weeks"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -7788,12 +7788,12 @@
     "question": "Which ultrasound measurement and cutoff define polyhydramnios when performing an objective assessment of amniotic fluid volume?",
     "questionImage": null,
     "options": [
-      "Premature constriction of the ductus arteriosus",
-      "Inspect the vaginal fornix via sterile speculum examination and avoid digital exam",
-      "Initiate broad spectrum intravenous ampicillin plus gentamicin and expedite delivery",
-      "Single deepest pocket at or above eight centimeters"
+      "Total amniotic fluid volume calculated under five hundred milliliters",
+      "Single deepest pocket at or above eight centimeters",
+      "Single deepest pocket under two centimeters",
+      "Amniotic fluid index between five and twenty-four centimeters"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Polyhydramnios is commonly defined by deepest vertical pocket ≥8 cm (or AFI ≥24/25 cm).",
       "images": []
@@ -7813,12 +7813,12 @@
     "question": "A 33-year-old G1P0 at 30 weeks gestation is diagnosed with symptomatic polyhydramnios causing maternal dyspnea. The physician considers short-term indomethacin therapy to reduce fetal urine output. Which fetal adverse effect mandates strict serial echocardiographic monitoring when this medication is administered?",
     "questionImage": null,
     "options": [
+      "Premature closure of the foramen ovale",
       "Premature constriction of the ductus arteriosus",
-      "Absence of fluid inhalation and lack of mechanical thoracic expansion",
-      "IV ampicillin and erythromycin",
-      "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands"
+      "Acceleration of fetal renal parenchymal dysgenesis",
+      "Severe pulmonary hypoplasia with thoracic collapse"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Indomethacin may constrict the fetal ductus arteriosus; use is restricted and fetal surveillance is needed.",
       "images": []
@@ -7838,12 +7838,12 @@
     "question": "A 24-year-old primigravida at 19 weeks gestation is diagnosed with bilateral fetal renal agenesis and anhydramnios. The parents are counseled regarding the severe neonatal prognosis. Which physiologic mechanism directly produces the lethal pulmonary hypoplasia characteristic of the Potter sequence?",
     "questionImage": null,
     "options": [
-      "Delivery at thirty-three to thirty-four weeks",
       "Absence of fluid inhalation and lack of mechanical thoracic expansion",
-      "Inspect the vaginal fornix via sterile speculum examination and avoid digital exam",
-      "Initiate broad spectrum intravenous ampicillin plus gentamicin and expedite delivery"
+      "Acute circulatory overload caused by retrograde umbilical venous congestion",
+      "Direct compressive thoracic remodeling from abnormal fetal diaphragmatic elevation",
+      "Severe biochemical surfactant destruction induced by retained maternal metabolites"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Anhydramnios from renal agenesis deprives fetus of amniotic fluid, causing pulmonary hypoplasia (Potter sequence).",
       "images": []
@@ -7863,12 +7863,12 @@
     "question": "A 30-year-old G2P1 at 31 weeks gestation presents reporting sudden, painless clear fluid leaking from her vagina. Her vital signs are stable and the fetal heart tracing is reassuring. What is the mandatory initial diagnostic approach?",
     "questionImage": null,
     "options": [
-      "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands",
-      "Monochorionic Diamniotic",
       "Inspect the vaginal fornix via sterile speculum examination and avoid digital exam",
-      "IV ampicillin and erythromycin"
+      "Undertake an urgent digital examination to determine cervical effacement",
+      "Give an intravenous bolus of oxytocin and perform artificial rupture of membranes",
+      "Insert an intrauterine pressure catheter to evaluate baseline resting tone"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Suspected PPROM is initially evaluated by sterile speculum exam for pooling and appropriate bedside tests; avoid digital exams.",
       "images": []
@@ -7888,12 +7888,12 @@
     "question": "A 33-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. The maternal temperature is 36.8°C, white blood cell count is normal, and fetal monitoring is reassuring. Which antimicrobial regimen represents standard evidence-based latency therapy to prolong pregnancy and reduce neonatal morbidity?",
     "questionImage": null,
     "options": [
-      "Initiate broad spectrum intravenous ampicillin plus gentamicin and expedite delivery",
-      "Delivery at thirty-three to thirty-four weeks",
-      "Lambda sign",
-      "IV ampicillin and erythromycin"
+      "IV vancomycin combined with oral clindamycin for forty-eight hours",
+      "IV amoxicillin-clavulanic acid monotreatment for seven days",
+      "IV ampicillin and erythromycin",
+      "Oral ciprofloxacin combined with oral metronidazole for fourteen days"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Latency antibiotics prolong latency and reduce infection/neonatal morbidity in PPROM before 34 weeks, with regimen based on protocol.",
       "images": []
@@ -7913,12 +7913,12 @@
     "question": "A 29-year-old G1P0 at 32 weeks gestation with ruptured membranes for 36 hours develops a temperature of 38.6°C, maternal pulse of 118 bpm, fetal heart rate of 172 bpm, and foul-smelling vaginal discharge. The uterus is tender to light palpation. Which option best represents the management plan?",
     "questionImage": null,
     "options": [
+      "Undertake urgent therapeutic amnioinfusion and place the patient on bed rest",
       "Initiate broad spectrum intravenous ampicillin plus gentamicin and expedite delivery",
-      "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands",
-      "Monochorionic Diamniotic",
-      "Stage II"
+      "Give high-dose tocolytics and defer delivery until thirty-four weeks",
+      "Give intramuscular betamethasone and observe for forty-eight hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Clinical intra-amniotic infection warrants antibiotics and delivery; do not delay delivery for steroid completion.",
       "images": []
@@ -7938,12 +7938,12 @@
     "question": "In asymmetric fetal growth restriction secondary to chronic uteroplacental insufficiency, which hemodynamic compensatory response accounts for the clinical phenomenon known as the brain-sparing effect?",
     "questionImage": null,
     "options": [
-      "Fetoscopic laser photocoagulation",
+      "Selective peripheral vasodilation with shunting of cardiac output toward the fetal kidneys",
+      "Preferential constriction of the cerebral vasculature to minimize intracranial hemorrhage",
       "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands",
-      "Delivery at thirty-three to thirty-four weeks",
-      "Lambda sign"
+      "Acceleration of hepatic glycogen synthesis to maintain abdominal circumference growth"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Brain-sparing reflects cerebral vasodilation and redistribution of cardiac output toward vital organs in hypoxemia.",
       "images": []
@@ -7988,12 +7988,12 @@
     "question": "During the vaginal delivery of a 4,400 g infant, the fetal head delivers over the perineum and immediately retracts tightly against the maternal vulva. Gentle downward traction fails to deliver the anterior shoulder. Which maneuver should be performed first to resolve this obstetric emergency?",
     "questionImage": null,
     "options": [
-      "Birth occurring between twenty-eight and thirty-one weeks plus six days",
-      "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes",
-      "IV magnesium sulfate",
-      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen"
+      "Undertake urgent intentional clavicular fracture with blunt digital force",
+      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen",
+      "Apply forceful fundal pressure directly to the superior uterine pole",
+      "Apply vigorous downward traction on the fetal head to dislodge the shoulder"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Initial shoulder dystocia maneuvers are McRoberts positioning and suprapubic pressure; avoid excessive traction/fundal pressure.",
       "images": []
@@ -8014,9 +8014,9 @@
     "questionImage": null,
     "options": [
       "Birth occurring between twenty-eight and thirty-one weeks plus six days",
-      "Reassurance and outpatient care because delivery within seven days is unlikely",
-      "Forty-eight hours",
-      "IV penicillin G initial load"
+      "Birth occurring prior to twenty-four completed weeks of gestation",
+      "Birth occurring between thirty-four and thirty-six weeks plus six days",
+      "Birth occurring between thirty-seven and thirty-eight weeks plus six days"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -8038,12 +8038,12 @@
     "question": "A 28-year-old G1P0 at 29 weeks gestation presents with painful contractions every four minutes. Cervical examination shows one centimeter dilation and fifty percent effacement. Transvaginal ultrasound shows a cervical length of twenty-eight millimeters, and a fetal fibronectin test from the cervicovaginal secretions is negative. Which option best represents the management?",
     "questionImage": null,
     "options": [
-      "Surgical placement of a cervical cerclage",
-      "Reassurance and outpatient care because delivery within seven days is unlikely",
-      "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes",
-      "IV magnesium sulfate"
+      "Administration of intravenous betamethasone and emergent labor induction",
+      "Immediate admission for intravenous magnesium sulfate and emergency tocolysis",
+      "Urgent placement of a rescue cervical cerclage under regional anesthesia",
+      "Reassurance and outpatient care because delivery within seven days is unlikely"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Negative fetal fibronectin and cervical length 28 mm suggest low likelihood of imminent delivery; avoid unnecessary admission/tocolysis if stable.",
       "images": []
@@ -8063,12 +8063,12 @@
     "question": "A 29-year-old G2P1 at 30 weeks gestation is admitted in active preterm labor with four centimeters cervical dilation. The clinical team administers intramuscular betamethasone to accelerate fetal pulmonary maturity. Which mechanism primarily explains by which antenatal corticosteroids reduce neonatal respiratory distress syndrome?",
     "questionImage": null,
     "options": [
-      "IV penicillin G initial load",
-      "At or beyond forty-two weeks plus zero days",
+      "Suppression of endogenous fetal cortisol production by the adrenal cortex",
       "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes",
-      "Forty-eight hours"
+      "Inhibition of pulmonary fluid secretion across the fetal bronchial epithelium",
+      "Direct dilation of terminal bronchioles via beta-adrenergic receptor stimulation"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Betamethasone/dexamethasone induce fetal maturation and surfactant-related pathways, reducing neonatal respiratory morbidity.",
       "images": []
@@ -8088,9 +8088,9 @@
     "question": "A 33-year-old G1P0 at 27 weeks gestation in active preterm labor requires acute tocolysis to allow completion of a course of antenatal corticosteroids. The obstetrician selects indomethacin. What is the maximum duration this medication should be administered to minimize adverse fetal cardiovascular effects?",
     "questionImage": null,
     "options": [
-      "IV magnesium sulfate",
-      "Surgical placement of a cervical cerclage",
-      "Clifford syndrome",
+      "Until thirty-four weeks gestation",
+      "Fourteen days",
+      "Seven days",
       "Forty-eight hours"
     ],
     "correctAnswer": 3,
@@ -8113,12 +8113,12 @@
     "question": "A 28-year-old G1P0 at 28 weeks gestation presents with advanced cervical dilation of six centimeters and persistent contractions. Preterm delivery is anticipated within twelve hours. Which agent is indicated to provide fetal neuroprotection and reduce the risk of cerebral palsy?",
     "questionImage": null,
     "options": [
+      "IM 17-alpha hydroxyprogesterone caproate",
+      "IV terbutaline sulfate",
       "IV magnesium sulfate",
-      "IV penicillin G initial load",
-      "At or beyond forty-two weeks plus zero days",
-      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent"
+      "Oral urgent-release nifedipine"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Magnesium sulfate is used for fetal neuroprotection when imminent early preterm delivery, generally <32 weeks, is anticipated.",
       "images": []
@@ -8138,12 +8138,12 @@
     "question": "Which option describes the recommended first-line intravenous antibiotic regimen for intrapartum Group B Streptococcus chemoprophylaxis in a woman admitted in preterm labor with unknown culture status and no penicillin allergy?",
     "questionImage": null,
     "options": [
-      "Manually elevate the fetal presenting part upward off the umbilical cord",
+      "IV cefazolin every twelve hours",
+      "IV clindamycin every six hours",
       "IV penicillin G initial load",
-      "Surgical placement of a cervical cerclage",
-      "Clifford syndrome"
+      "Oral azithromycin single dose"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Penicillin G is first-line intrapartum GBS prophylaxis when no allergy; loading dose followed by q4h until delivery.",
       "images": []
@@ -8163,10 +8163,10 @@
     "question": "A 30-year-old G2P1 whose previous pregnancy resulted in spontaneous preterm birth at 26 weeks presents for prenatal care at 10 weeks gestation. Transvaginal ultrasound at 18 weeks shows a cervical length of eighteen millimeters. What is the standard evidence-based management to prevent recurrent spontaneous preterm delivery?",
     "questionImage": null,
     "options": [
-      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent",
-      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen",
+      "Placement of an indwelling pessary combined with indomethacin",
+      "Immediate bed rest with continuous oral terbutaline treatment",
       "Surgical placement of a cervical cerclage",
-      "At or beyond forty-two weeks plus zero days"
+      "Weekly intraamniotic infusions of normal saline solution"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -8188,9 +8188,9 @@
     "question": "At what precise gestational age does an ongoing pregnancy transition from late term to postterm gestation?",
     "questionImage": null,
     "options": [
-      "Clifford syndrome",
-      "Manually elevate the fetal presenting part upward off the umbilical cord",
-      "Birth occurring between twenty-eight and thirty-one weeks plus six days",
+      "At or beyond forty weeks plus zero days",
+      "At or beyond forty-one weeks plus zero days",
+      "At or beyond forty-three weeks plus zero days",
       "At or beyond forty-two weeks plus zero days"
     ],
     "correctAnswer": 3,
@@ -8213,12 +8213,12 @@
     "question": "A neonate delivered at 42 weeks plus 3 days exhibits long thin extremities, loose wrinkled peeling parchment-like skin, prominent fingernails, advanced alertness, and yellow-green meconium staining of the skin and umbilical cord. Which clinical syndrome is described?",
     "questionImage": null,
     "options": [
+      "Down syndrome",
       "Clifford syndrome",
-      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent",
-      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen",
-      "Reassurance and outpatient care because delivery within seven days is unlikely"
+      "Neonatal progeria",
+      "Potter sequence"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "The post-term infant has the classic postmaturity phenotype: thin/long appearance, peeling parchment-like skin, prominent nails, and meconium staining.",
       "images": []
@@ -8238,12 +8238,12 @@
     "question": "A 35-year-old G1P0 reaches 41 weeks gestation with an uncomplicated pregnancy. Pelvic examination shows a firm, posterior cervix that is two centimeters long, closed, with the fetal vertex at minus three station, yielding a calculated Bishop score of 3. Which option best represents the initial management step for labor induction?",
     "questionImage": null,
     "options": [
-      "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes",
-      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent",
-      "Manually elevate the fetal presenting part upward off the umbilical cord",
-      "Birth occurring between twenty-eight and thirty-one weeks plus six days"
+      "Emergent cesarean section without attempting labor induction",
+      "Immediate intravenous high-dose oxytocin infusion without cervical ripening",
+      "Immediate amniotomy",
+      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Unfavorable Bishop score calls for cervical ripening before oxytocin/amniotomy.",
       "images": []
@@ -8263,12 +8263,12 @@
     "question": "During an artificial rupture of membranes in a laboring patient at 38 weeks gestation with an unengaged vertex at minus two station, the fetal heart monitor suddenly shows severe sustained bradycardia of 65 bpm. Digital vaginal examination shows a pulsating loop of umbilical cord protruding through the cervix into the vagina. What is the immediate life-saving maneuver while preparing for emergency cesarean section?",
     "questionImage": null,
     "options": [
-      "Reassurance and outpatient care because delivery within seven days is unlikely",
-      "Forty-eight hours",
       "Manually elevate the fetal presenting part upward off the umbilical cord",
-      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen"
+      "Give an intravenous bolus of oxytocin to hasten vaginal expulsion",
+      "Place the patient in a prone position and encourage active bearing down",
+      "Push the exteriorized umbilical cord back into the uterine cavity with forceps"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Cord prolapse: manually elevate presenting part to relieve compression while urgently preparing delivery; avoid handling/replacing cord.",
       "images": []
@@ -8288,12 +8288,12 @@
     "question": "A 33-year-old G1P0 at 32 weeks gestation presents for a routine prenatal visit. Her blood pressure is 146/94 mmHg, confirmed on repeat measurement four hours later. She has no headache, visual changes, or right upper quadrant pain. Clean-catch urine dipstick shows negative protein, and random urine protein-to-creatinine ratio is 0.18. Platelet count and serum creatinine are normal. What is the correct clinical diagnosis?",
     "questionImage": null,
     "options": [
-      "Serum transaminases elevated to twice the upper limit of normal",
-      "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
-      "140 mg/dL",
-      "Gestational hypertension"
+      "Superimposed preeclampsia",
+      "Gestational hypertension",
+      "Chronic hypertension",
+      "Preeclampsia without severe features"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "New hypertension after 20 weeks in a previously normotensive patient, without proteinuria or severe features, is gestational hypertension. Her urine protein-to-creatinine ratio and laboratory studies do not support preeclampsia in the presented scenario.",
       "images": []
@@ -8313,12 +8313,12 @@
     "question": "Which clinical or laboratory finding in a preeclamptic patient fulfills the diagnostic criteria for preeclampsia with severe features?",
     "questionImage": null,
     "options": [
+      "Total urinary protein excretion of four hundred milligrams per twenty-four hours",
       "Serum transaminases elevated to twice the upper limit of normal",
-      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count",
-      "IV labetalol or intravenous hydralazine",
-      "Eisenmenger syndrome"
+      "Trace pedal edema documented in the late afternoon",
+      "Serum creatinine concentration of 0.8 milligrams per deciliter"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Transaminases ≥2× normal are a severe feature; edema and proteinuria amount alone do not define severe features.",
       "images": []
@@ -8338,12 +8338,12 @@
     "question": "What are the three cardinal diagnostic components that comprise the laboratory criteria for HELLP syndrome?",
     "questionImage": null,
     "options": [
-      "Propylthiouracil",
+      "Hematuria, elevated creatinine kinase, and low fibrinogen",
+      "Hypocalcemia, elevated blood urea nitrogen, and low leukocytes",
       "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count",
-      "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
-      "140 mg/dL"
+      "Hyperglycemia, elevated lipase, and low prothrombin time"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "HELLP: hemolysis, elevated liver enzymes, low platelets.",
       "images": []
@@ -8363,10 +8363,10 @@
     "question": "A 30-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving an intravenous magnesium sulfate infusion for seizure prophylaxis. During hourly assessment, the nurse notes absent patellar deep tendon reflexes and a respiratory rate of 9 breaths per minute. Urine output over the past two hours has been 15 mL per hour. What is the immediate priority action?",
     "questionImage": null,
     "options": [
-      "Eisenmenger syndrome",
-      "Oral ursodeoxycholic acid",
+      "Intubate the patient urgently and perform an emergent bedside cesarean",
+      "Increase the magnesium sulfate infusion rate to prevent eclamptic convulsions",
       "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
-      "IV labetalol or intravenous hydralazine"
+      "Give intravenous furosemide to accelerate renal magnesium clearance"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -8388,12 +8388,12 @@
     "question": "A 33-year-old G2P1 at 34 weeks gestation with preeclampsia presents with persistent severe blood pressure measurements of 170/115 mmHg. Which first-line antihypertensive regimen is appropriate for the rapid acute reduction of severe pregnancy-induced hypertension?",
     "questionImage": null,
     "options": [
-      "140 mg/dL",
-      "Propylthiouracil",
-      "Sacral agenesis",
-      "IV labetalol or intravenous hydralazine"
+      "Oral spironolactone combined with hydrochlorothiazide",
+      "IV labetalol or intravenous hydralazine",
+      "Continuous intravenous sodium nitroprusside infusion",
+      "Sublingual urgent-release captopril tablets"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Severe-range BP in pregnancy is treated urgently with IV labetalol, IV hydralazine, or oral immediate-release nifedipine.",
       "images": []
@@ -8438,12 +8438,12 @@
     "question": "Which congenital cardiovascular malformation is considered a near-fatal contraindication to pregnancy, carrying maternal mortality rates approaching thirty to fifty percent due to fixed pulmonary vascular resistance?",
     "questionImage": null,
     "options": [
-      "Oral warfarin sodium",
+      "Isolated mild mitral valve prolapse",
+      "Bicuspid aortic valve without stenosis",
       "Eisenmenger syndrome",
-      "Propylthiouracil",
-      "Sacral agenesis"
+      "Uncorrected tetralogy of Fallot"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Eisenmenger physiology/pulmonary arterial hypertension has very high maternal risk and pregnancy is contraindicated.",
       "images": []
@@ -8463,12 +8463,12 @@
     "question": "A 30-year-old G1P0 at 8 weeks gestation presents with heat intolerance, tremor, weight loss, and tachycardia. Laboratory evaluation confirms overt primary hyperthyroidism. Which antithyroid drug is the preferred first-line agent during the first trimester of pregnancy to avoid major teratogenic embryopathy?",
     "questionImage": null,
     "options": [
-      "Below 95 mg/dL",
-      "100 µmol/L",
+      "Potassium iodide drops",
       "Propylthiouracil",
-      "Oral ursodeoxycholic acid"
+      "Radioactive iodine-131",
+      "Methimazole"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "PTU is preferred during first trimester due to methimazole-associated embryopathy; switch to methimazole after first trimester often considered.",
       "images": []
@@ -8488,12 +8488,12 @@
     "question": "A 33-year-old G2P1 at 33 weeks gestation presents with generalized, severe nocturnal pruritus that predominantly affects the palms of her hands and soles of her feet. Visual inspection of the skin shows excoriations without primary dermatologic eruptions or rash. Total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. What is the standard medical therapy of choice for this condition?",
     "questionImage": null,
     "options": [
-      "Sacral agenesis",
-      "Oral warfarin sodium",
-      "Prompt maternal stabilization followed by expedited delivery",
-      "Oral ursodeoxycholic acid"
+      "Oral ursodeoxycholic acid",
+      "IV diphenhydramine",
+      "Oral dexamethasone",
+      "Oral cholestyramine resin"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Ursodeoxycholic acid is standard symptom/lab treatment for intrahepatic cholestasis; fetal risk management depends on bile acid level.",
       "images": []
@@ -8513,12 +8513,12 @@
     "question": "Which congenital anomaly is most specifically characteristic of pregestational maternal diabetes mellitus with poor glycemic control during early embryogenesis?",
     "questionImage": null,
     "options": [
+      "Anencephaly",
       "Sacral agenesis",
-      "Below 95 mg/dL",
-      "100 µmol/L",
-      "Increased estrogen-induced circulating thyroid-binding globulin"
+      "Ventricular septal defect",
+      "Duodenal atresia"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Caudal regression/sacral agenesis is strongly associated with pregestational diabetes.",
       "images": []
@@ -8538,12 +8538,12 @@
     "question": "A 28-year-old G1P0 with type 1 diabetes mellitus presents for prenatal counseling at 6 weeks gestation. Which maternal glycemic target is recommended for fasting blood glucose during pregnancy to minimize adverse perinatal outcomes?",
     "questionImage": null,
     "options": [
-      "Minimizing progression to acute maternal pyelonephritis",
       "Below 95 mg/dL",
-      "Oral warfarin sodium",
-      "Prompt maternal stabilization followed by expedited delivery"
+      "Between 110 and 125 mg/dL",
+      "Below 140 mg/dL",
+      "Between 140 and 160 mg/dL"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Usual fasting target in diabetes during pregnancy is <95 mg/dL.",
       "images": []
@@ -8588,12 +8588,12 @@
     "question": "What laboratory threshold for serum total bile acids marks severe intrahepatic cholestasis of pregnancy that confers an increased risk of sudden intrauterine fetal demise?",
     "questionImage": null,
     "options": [
-      "Prompt maternal stabilization followed by expedited delivery",
-      "Minimizing progression to acute maternal pyelonephritis",
-      "Serum transaminases elevated to twice the upper limit of normal",
-      "100 µmol/L"
+      "20 µmol/L",
+      "40 µmol/L",
+      "100 µmol/L",
+      "10 µmol/L"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Bile acids ≥100 μmol/L are associated with substantially increased stillbirth risk in ICP.",
       "images": []
@@ -8613,12 +8613,12 @@
     "question": "A 32-year-old G3P2 at 32 weeks gestation presents with persistent vomiting, abdominal pain, jaundice, and polydipsia. Laboratory tests reveal blood glucose 48 mg/dL, AST 350 U/L, total bilirubin 6.2 mg/dL, platelet count 75,000/µL, fibrinogen 110 mg/dL, and elevated serum ammonia. What is the definitive life-saving management for Acute Fatty Liver of Pregnancy?",
     "questionImage": null,
     "options": [
-      "Prompt maternal stabilization followed by expedited delivery",
-      "Increased estrogen-induced circulating thyroid-binding globulin",
-      "Gestational hypertension",
-      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count"
+      "Broad-spectrum intravenous antibiotics and plasmapheresis alone",
+      "Emergent liver transplantation while continuing pregnancy to term",
+      "High-dose systemic corticosteroid infusion and outpatient observation",
+      "Prompt maternal stabilization followed by expedited delivery"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
       "text": "AFLP is a maternal emergency: stabilize and expedite delivery; transplant is reserved for persistent severe hepatic failure.",
       "images": []
@@ -8638,10 +8638,10 @@
     "question": "Why does the target dose of levothyroxine typically need to be increased by twenty-five to thirty percent in pregnant women with preexisting primary hypothyroidism?",
     "questionImage": null,
     "options": [
-      "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
+      "Destruction of maternal thyroid hormone by placental transfer",
       "Increased estrogen-induced circulating thyroid-binding globulin",
-      "Minimizing progression to acute maternal pyelonephritis",
-      "Serum transaminases elevated to twice the upper limit of normal"
+      "Acceleration of gastric degradation of synthetic levothyroxine",
+      "Marked maternal renal excretion of free thyroxine"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -8663,12 +8663,12 @@
     "question": "A 30-year-old G1P0 with asymptomatic bacteriuria identified on a clean-catch urine culture at 12 weeks gestation yields greater than 100,000 CFU/mL of Escherichia coli. Why is antimicrobial treatment mandatory even in the complete absence of maternal urinary symptoms?",
     "questionImage": null,
     "options": [
-      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count",
-      "IV labetalol or intravenous hydralazine",
       "Minimizing progression to acute maternal pyelonephritis",
-      "Gestational hypertension"
+      "Eradicating colonization to prevent early preeclampsia",
+      "Preventing fetal cardiac conduction defects",
+      "Preventing neonatal structural renal duplication"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Treat asymptomatic bacteriuria in pregnancy to reduce progression to pyelonephritis and adverse pregnancy outcomes.",
       "images": []
@@ -8688,9 +8688,9 @@
     "question": "A 29-year-old G2P1 at 30 weeks gestation presents with a 24-hour history of anorexia, low-grade fever, and right-sided abdominal pain. Physical examination shows tenderness located high in the right flank above the iliac crest, with no tenderness at McBurney's point. Which anatomic alteration accounts for this atypical clinical presentation of acute appendicitis?",
     "questionImage": null,
     "options": [
-      "Abdominal and pelvic graded-compression ultrasonography",
-      "Emergent laparoscopic cholecystectomy",
-      "Four hours",
+      "Congenital malrotation of the fetal intestines compressing the ascending colon",
+      "Downward traction of the round ligaments pulling the appendix into the obturator canal",
+      "Lateral migration of the gallbladder causing referred tenderness to the right lower quadrant",
       "Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus"
     ],
     "correctAnswer": 3,
@@ -8738,12 +8738,12 @@
     "question": "A 28-year-old G1P0 at 16 weeks gestation presents with acute onset of severe, episodic, colicky right lower abdominal pain associated with nausea and vomiting. Bedside Doppler ultrasonography shows a 7 cm cystic right adnexal mass with absent arterial and venous blood flow. Which option best represents the management?",
     "questionImage": null,
     "options": [
-      "Abdominal and pelvic graded-compression ultrasonography",
-      "Immediate surgical exploration via laparoscopy or laparotomy",
-      "Emergent laparoscopic cholecystectomy",
-      "Four hours"
+      "Transvaginal needle aspiration of the cystic ovarian mass",
+      "Administration of intramuscular medroxyprogesterone acetate",
+      "Conservative observation with intravenous analgesia and bed rest",
+      "Immediate surgical exploration via laparoscopy or laparotomy"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Suspected ovarian torsion is a surgical emergency; urgent exploration/detorsion is indicated despite pregnancy.",
       "images": []
@@ -8763,12 +8763,12 @@
     "question": "A 33-year-old G3P2 at 24 weeks gestation presents with severe right upper quadrant pain radiating to the right scapula after meals, accompanied by fever and leukocytosis. Ultrasonography confirms acute calculous cholecystitis with gallbladder wall thickening of 5 mm and pericholecystic fluid. Despite 48 hours of intravenous hydration and antibiotics, she develops intractable pain and peritoneal signs. What is the best management?",
     "questionImage": null,
     "options": [
-      "Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus",
-      "Immediate surgical exploration via laparoscopy or laparotomy",
       "Emergent laparoscopic cholecystectomy",
-      "Intraabdominal adhesive bands"
+      "Elective open cholecystectomy deferred until six weeks postpartum",
+      "Daily therapeutic endoscopic retrograde biliary stenting without surgery",
+      "Oral dissolution treatment with chenodeoxycholic acid"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Persistent/severe acute cholecystitis despite conservative care warrants laparoscopic cholecystectomy during pregnancy when indicated.",
       "images": []
@@ -8788,12 +8788,12 @@
     "question": "Which condition most commonly causes of mechanical small bowel obstruction in pregnant women who have undergone previous pelvic surgery or cesarean delivery?",
     "questionImage": null,
     "options": [
-      "Four hours",
-      "Abdominal and pelvic graded-compression ultrasonography",
-      "Emergent laparoscopic cholecystectomy",
-      "Intraabdominal adhesive bands"
+      "Intraabdominal adhesive bands",
+      "Cecal volvulus",
+      "Incarcerated femoral hernia",
+      "Intussusception"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Postoperative adhesions are the leading cause of bowel obstruction after pelvic/abdominal surgery.",
       "images": []
@@ -8838,12 +8838,12 @@
     "question": "Which minimum fetal station is required required before an obstetrician can safely attempt a low forceps or low vacuum-assisted vaginal delivery?",
     "questionImage": null,
     "options": [
-      "A single prophylactic dose of a broad spectrum antibiotic",
+      "Station plus one",
+      "Station zero",
       "Station plus two",
-      "Gestational age under thirty-four completed weeks",
-      "Mauriceau-Smellie-Veit maneuver"
+      "Station minus one"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Low operative vaginal delivery station is at least +2; outlet and low classifications differ.",
       "images": []
@@ -8888,12 +8888,12 @@
     "question": "A 33-year-old primigravida delivers a 3,600 g infant via operative vacuum extraction. Two hours postpartum, the infant develops pallor, tachycardia, and a diffuse, fluctuant scalp swelling that crosses suture lines and expands into the neck and over the ear auricles. Which neonatal complication is described?",
     "questionImage": null,
     "options": [
-      "Mauriceau-Smellie-Veit maneuver",
-      "A single prophylactic dose of a broad spectrum antibiotic",
-      "Spontaneous symptomatic complete uterine rupture",
-      "Subgaleal hemorrhage"
+      "Cephalohematoma",
+      "Subgaleal hemorrhage",
+      "Caput succedaneum",
+      "Linear parietal skull fracture"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "The diffuse fluctuant scalp collection crosses suture lines and extends broadly, including toward the neck/ears, after vacuum extraction. This pattern is subgaleal hemorrhage, a potentially life-threatening blood loss into the subaponeurotic space.",
       "images": []
@@ -8913,12 +8913,12 @@
     "question": "During an assisted vaginal breech delivery of a frank breech fetus at term, the fetal legs and trunk have delivered to the level of the umbilicus. Which classic obstetric maneuver is used to promote head flexion and deliver the aftercoming head?",
     "questionImage": null,
     "options": [
+      "Woods screw maneuver",
+      "McRoberts maneuver",
       "Mauriceau-Smellie-Veit maneuver",
-      "Third-degree perineal laceration",
-      "Classical vertical uterine incision",
-      "Station plus two"
+      "Zavanelli maneuver"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Mauriceau–Smellie–Veit maneuver supports/flexes the aftercoming head in breech delivery.",
       "images": []
@@ -8938,12 +8938,12 @@
     "question": "Inspection of the perineum following an uncomplicated spontaneous vaginal delivery shows a laceration involving the vaginal epithelium, perineal body, and extending through the complete thickness of both the external and internal anal sphincter complexes. The rectal mucosa remains intact. What is the formal anatomic classification of this perineal injury?",
     "questionImage": null,
     "options": [
-      "Gestational age under thirty-four completed weeks",
-      "Third-degree perineal laceration",
-      "A single prophylactic dose of a broad spectrum antibiotic",
-      "Spontaneous symptomatic complete uterine rupture"
+      "Fourth-degree perineal laceration",
+      "First-degree perineal laceration",
+      "Second-degree perineal laceration",
+      "Third-degree perineal laceration"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Complete external and internal sphincter disruption with intact rectal mucosa is third-degree (3c); fourth degree includes mucosa.",
       "images": []
@@ -8988,9 +8988,9 @@
     "question": "Which type of uterine incision carries the highest risk of catastrophic complete uterine rupture during a subsequent pregnancy or trial of labor after cesarean?",
     "questionImage": null,
     "options": [
-      "Spontaneous symptomatic complete uterine rupture",
-      "Gestational age under thirty-four completed weeks",
-      "Mauriceau-Smellie-Veit maneuver",
+      "Inverted T-shaped incision",
+      "Low vertical uterine incision",
+      "Low transverse uterine incision",
       "Classical vertical uterine incision"
     ],
     "correctAnswer": 3,
@@ -9014,9 +9014,9 @@
     "questionImage": null,
     "options": [
       "Spontaneous symptomatic complete uterine rupture",
-      "Station plus two",
-      "Subgaleal hemorrhage",
-      "Third-degree perineal laceration"
+      "High spinal block from epidural migration",
+      "Acute placental abruption with revealed hemorrhage",
+      "Normal transition to the second stage of labor"
     ],
     "correctAnswer": 0,
     "rationale": {
