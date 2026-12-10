@@ -8035,17 +8035,17 @@
     "id": "MD205-2NDSHIFT-B-061",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P0 at 29 weeks gestation presents with painful contractions every four minutes. Cervical examination shows one centimeter dilation and fifty percent effacement. Transvaginal ultrasound shows a cervical length of twenty-eight millimeters, and a fetal fibronectin test from the cervicovaginal secretions is negative. Which option best represents the management?",
+    "question": "A 29-week patient has regular contractions, cervical change from closed to 2 cm, and a short cervix. There is no infection or fetal compromise, and delivery is not imminent. Which intervention is appropriate to reduce neonatal morbidity while attempting to gain time for fetal maturation?",
     "questionImage": null,
     "options": [
-      "Perform emergency cerclage at 29 weeks despite contractions",
-      "Reassure and discharge; birth within 7 days is unlikely",
-      "Admit for delivery because any contractions predict imminent birth",
-      "Start magnesium sulfate and tocolysis despite low short-term delivery risk"
+      "Reassurance and outpatient management because delivery within seven days is unlikely",
+      "Administer antenatal corticosteroids and short-term tocolysis when appropriate",
+      "Immediate admission for intravenous magnesium sulfate and emergency tocolysis",
+      "Urgent placement of a rescue cervical cerclage under regional anesthesia"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "A negative fetal fibronectin test together with a cervical length of 28 mm suggests a low short-term probability of delivery in a clinically stable patient. Reassess symptoms and provide clear return precautions; contractions alone do not establish progressive preterm labor. Tocolysis, magnesium for neuroprotection, and admission are not automatic when imminent birth is unlikely.",
+      "text": "With threatened preterm birth at 29 weeks, antenatal corticosteroids are indicated, and short-term tocolysis may be used when appropriate to allow steroid administration or transfer. Cerclage is not placed in active labor.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -8060,17 +8060,17 @@
     "id": "MD205-2NDSHIFT-B-062",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old G2P1 at 30 weeks is in active preterm labor with cervical dilation of 4 cm. Betamethasone is administered to reduce neonatal respiratory morbidity. Which mechanism best explains the benefit of antenatal corticosteroids?",
+    "question": "A fetus is exposed to antenatal corticosteroids before anticipated preterm birth. In addition to surfactant effects, which change in the fetal lung promotes postnatal clearance of alveolar fluid?",
     "questionImage": null,
     "options": [
-      "Immediate closure of the ductus arteriosus",
-      "Suppression of fetal adrenal cortisol production",
-      "Stimulate surfactant production and type II pneumocyte maturation",
-      "Prevention of fetal anemia through increased erythropoiesis"
+      "Increased epithelial sodium transport and pulmonary fluid absorption",
+      "Direct dilation of terminal bronchioles via beta-adrenergic receptor stimulation",
+      "Suppression of endogenous fetal cortisol production by the adrenal cortex",
+      "Induction of surfactant synthesis and maturation of alveolar type II pneumocytes"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Antenatal corticosteroids accelerate fetal lung maturation, including surfactant production by type II pneumocytes and structural maturation of the lungs. When preterm birth is likely within the recommended treatment window, this reduces respiratory distress syndrome and several other complications of prematurity. The obstetric indication and timing are discussed in the chapter on preterm birth; neonatal consequences are addressed in the chapter on the preterm newborn.",
+      "text": "Glucocorticoids promote maturation of the fetal lung epithelium, including increased epithelial sodium channel activity and fluid absorption, helping clear lung fluid at birth. They also stimulate surfactant synthesis and type II pneumocyte maturation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783); see also Ch. 34, The Preterm Newborn (chapter starts p. 615)",
@@ -8085,17 +8085,17 @@
     "id": "MD205-2NDSHIFT-B-063",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G1P0 at 27 weeks gestation in active preterm labor requires acute tocolysis to allow completion of a course of antenatal corticosteroids. The obstetrician selects indomethacin. What is the maximum duration this medication should be administered to minimize adverse fetal cardiovascular effects?",
+    "question": "A patient at 27 weeks with preterm labor receives indomethacin as a tocolytic. To reduce fetal risks such as ductal constriction and oligohydramnios, what is the maximum recommended duration of therapy?",
     "questionImage": null,
     "options": [
-      "Continue indomethacin for 7 days to ensure complete suppression",
-      "Use indomethacin until 37 weeks if contractions recur",
-      "Avoid reassessing amniotic fluid or ductal flow during prolonged therapy",
+      "Fourteen days",
+      "Seven days",
+      "Until thirty-four weeks gestation",
       "Forty-eight hours"
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "Indomethacin is used as a short-term tocolytic, generally for no more than 48 hours, to allow time for antenatal corticosteroids or transfer when appropriate. Prolonged exposure can cause fetal ductal constriction and reduced fetal renal perfusion with oligohydramnios; use is generally avoided at later gestational ages, particularly after 32 weeks.",
+      "text": "Indomethacin is generally limited to a short course of no more than 48 hours for acute tocolysis because prolonged exposure increases fetal risks, including ductal constriction and reduced fetal renal perfusion.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -8110,17 +8110,17 @@
     "id": "MD205-2NDSHIFT-B-064",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P0 at 28 weeks gestation presents with cervical dilation of six centimeters and persistent contractions. Preterm delivery is expected within 12 hours. Which medication should be administered for fetal neuroprotection to reduce the risk of cerebral palsy?",
+    "question": "A 29-week patient has painful contractions and cervical change. The fetal tracing is reassuring, and the team aims to delay delivery briefly to complete antenatal corticosteroids. Which medication is commonly used for acute tocolysis?",
     "questionImage": null,
     "options": [
-      "IV magnesium sulfate",
-      "Betamethasone",
-      "Nifedipine",
-      "Magnesium sulfate as a tocolytic"
+      "Oral immediate-release nifedipine",
+      "Intramuscular 17-alpha hydroxyprogesterone caproate",
+      "Intravenous terbutaline sulfate",
+      "Intravenous magnesium sulfate"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Magnesium sulfate is used for fetal neuroprotection when early preterm birth is imminent, commonly before 32 weeks, according to local protocol. It reduces the risk of cerebral palsy among surviving preterm infants. In this context it is not being administered primarily as a tocolytic or for maternal seizure prophylaxis.",
+      "text": "Nifedipine is a commonly used calcium-channel blocker for short-term tocolysis. Magnesium sulfate at this gestational age may be used for fetal neuroprotection when early preterm birth is imminent, but it is not the preferred routine tocolytic.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -8135,17 +8135,17 @@
     "id": "MD205-2NDSHIFT-B-065",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which option describes the recommended first-line intravenous antibiotic regimen for intrapartum Group B Streptococcus chemoprophylaxis in a woman admitted in preterm labor with unknown culture status and no penicillin allergy?",
+    "question": "A woman in preterm labor has a documented non-anaphylactic rash after penicillin during childhood. She requires intrapartum Group B Streptococcus prophylaxis. Which intravenous regimen is appropriate for a patient with a low-risk penicillin allergy?",
     "questionImage": null,
     "options": [
-      "Intramuscular ceftriaxone after the infant is born",
-      "IV penicillin G: 5 million units, then 2.5–3 million units every 4 hours",
-      "Oral amoxicillin after delivery",
-      "Single-dose oral azithromycin during labor"
+      "Intravenous penicillin G initial load",
+      "Oral azithromycin single dose",
+      "Intravenous cefazolin loading dose followed by scheduled doses",
+      "Intravenous clindamycin every six hours"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "For intrapartum GBS prophylaxis in a patient without penicillin allergy, give penicillin G 5 million units IV initially, followed by 2.5–3 million units IV every 4 hours until delivery. The loading dose alone is not the complete regimen. Antibiotics are administered during labor, not started after birth.",
+      "text": "Cefazolin is recommended for intrapartum GBS prophylaxis in patients with a low-risk or uncertain-severity penicillin allergy. Clindamycin is reserved for high-risk allergy only when the isolate is susceptible; vancomycin is used when appropriate susceptibility data are unavailable.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -8160,17 +8160,17 @@
     "id": "MD205-2NDSHIFT-B-066",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G2P1 with a prior spontaneous preterm birth at 26 weeks has a cervical length of 18 mm at 18 weeks in the current singleton pregnancy. Which intervention should be offered to reduce the risk of recurrent spontaneous preterm birth?",
+    "question": "A 25-year-old G1P0 with no prior spontaneous preterm birth is found at 20 weeks to have a transvaginal cervical length of 18 mm. She has no dilation or contractions. Which intervention is recommended to reduce the risk of preterm birth in this singleton pregnancy?",
     "questionImage": null,
     "options": [
-      "Elective cesarean delivery at 18 weeks",
-      "Routine bed rest until term",
-      "Offer ultrasound-indicated cervical cerclage after counseling",
-      "Expectant management without discussing cerclage or progesterone"
+      "Immediate bed rest with continuous oral terbutaline therapy",
+      "Surgical placement of a cervical cerclage",
+      "Vaginal progesterone",
+      "Insertion of an indwelling pessary combined with indomethacin"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "A prior spontaneous preterm birth combined with a transvaginal cervical length below 25 mm before 24 weeks supports offering an ultrasound-indicated cerclage after counseling. Discuss the benefits, risks, and alternatives, including vaginal progesterone where appropriate, and confirm that the pregnancy is singleton and that there is no active labor or infection before placement.",
+      "text": "For an asymptomatic singleton pregnancy without prior spontaneous preterm birth and a short cervix, vaginal progesterone is recommended. Cerclage is generally reserved for selected patients with prior preterm birth and cervical shortening or other specific indications.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -8185,17 +8185,17 @@
     "id": "MD205-2NDSHIFT-B-067",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A pregnancy has reached 42 weeks and 0 days without delivery. Which standardized gestational-age category now applies?",
+    "question": "A pregnant patient is now 41 weeks and 2 days gestation. Her pregnancy is classified as late term rather than postterm. At what gestational age does the late-term period begin?",
     "questionImage": null,
     "options": [
-      "At 40 weeks plus 0 days",
-      "At 41 weeks plus 0 days",
-      "At 43 weeks plus 0 days",
-      "At or beyond forty-two weeks plus zero days"
+      "At or beyond forty-two weeks plus zero days",
+      "At or beyond forty weeks plus zero days",
+      "At or beyond forty-one weeks plus zero days",
+      "At or beyond forty-three weeks plus zero days"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Postterm pregnancy begins at 42 weeks 0 days or later. Late-term pregnancy is 41 weeks 0 days through 41 weeks 6 days. These standardized categories are based on completed gestational weeks, so 41+6 remains late term and 42+0 is postterm.",
+      "text": "Late-term pregnancy begins at 41 weeks 0 days and extends through 41 weeks 6 days. Postterm pregnancy begins at 42 weeks 0 days.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 46, Postterm Pregnancy (chapter starts p. 815)",
@@ -8210,17 +8210,17 @@
     "id": "MD205-2NDSHIFT-B-068",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A newborn delivered at 42 weeks and 3 days is thin, has loose peeling skin and long nails, and is stained with meconium. Which post-term complication pattern is represented?",
+    "question": "A newborn has a history of severe oligohydramnios and bilateral renal agenesis. Examination reveals pulmonary hypoplasia, flattened facies, low-set ears, and limb positioning abnormalities. Which clinical sequence is described?",
     "questionImage": null,
     "options": [
-      "Postmaturity syndrome",
-      "Fetal alcohol syndrome",
-      "Neonatal respiratory distress syndrome",
-      "Congenital infection with hydrops"
+      "Neonatal progeria",
+      "Potter sequence",
+      "Down syndrome",
+      "Clifford syndrome"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "This is the postmaturity syndrome phenotype associated with post-term birth: reduced subcutaneous fat, a thin or wasted appearance, dry peeling or parchment-like skin, long nails, and sometimes meconium staining. The term postmaturity syndrome is clearer than the less commonly used eponym Clifford syndrome. Not every post-term infant has these findings.",
+      "text": "Potter sequence results from severe oligohydramnios, often due to bilateral renal agenesis, and includes pulmonary hypoplasia and characteristic positional/deformation findings. Clifford syndrome describes postmaturity changes.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 46, Postterm Pregnancy (chapter starts p. 815)",
@@ -8235,17 +8235,17 @@
     "id": "MD205-2NDSHIFT-B-069",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 35-year-old G1P0 reaches 41 weeks gestation with an uncomplicated pregnancy. Pelvic examination shows a firm, posterior cervix that is two centimeters long, closed, with the fetal vertex at minus three station, yielding a calculated Bishop score of 3. Which option best represents the initial management step for labor induction?",
+    "question": "A 39-week nulliparous patient is scheduled for induction. The cervix is 4 cm dilated, 80% effaced, soft and anterior, with the fetal head at 0 station. The Bishop score is favorable. Which initial induction method is appropriate?",
     "questionImage": null,
     "options": [
-      "Expectant management until 43 weeks without reassessment",
-      "Ripen the cervix with a balloon catheter or prostaglandin",
-      "Immediate cesarean delivery solely because the Bishop score is low",
-      "Oxytocin infusion without cervical ripening despite an unfavorable cervix"
+      "Immediate intravenous high-dose oxytocin infusion without cervical ripening",
+      "Immediate amniotomy",
+      "Cervical ripening using a mechanical balloon catheter or prostaglandin agent",
+      "Emergent cesarean section without attempting labor induction"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "A Bishop score of 3 indicates an unfavorable cervix. Cervical ripening with a mechanical balloon or an appropriate prostaglandin is generally performed before oxytocin induction; the choice depends on contraindications, uterine scar history, and local protocol. A low Bishop score alone is not an indication for cesarean delivery.",
+      "text": "With a favorable cervix and an engaged presenting part, amniotomy and oxytocin are reasonable induction methods. Cervical ripening is primarily used when the Bishop score is unfavorable.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 46, Postterm Pregnancy (chapter starts p. 815)",
@@ -8260,17 +8260,17 @@
     "id": "MD205-2NDSHIFT-B-070",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During an artificial rupture of membranes in a laboring patient at 38 weeks gestation with an unengaged vertex at minus two station, the fetal heart monitor suddenly shows severe sustained bradycardia of 65 bpm. Digital vaginal examination shows a pulsating loop of umbilical cord protruding through the cervix into the vagina. What is the immediate life-saving maneuver while preparing for emergency cesarean section?",
+    "question": "During labor, a pulsating umbilical cord is palpated below the presenting part and fetal bradycardia develops. Which action should be avoided while preparing for emergency delivery?",
     "questionImage": null,
     "options": [
-      "Immediately clamp and cut the cord while leaving the presenting part in place",
-      "Attempt vacuum extraction before relieving cord compression",
+      "Push the exteriorized umbilical cord back into the uterine cavity with forceps",
       "Manually elevate the fetal presenting part upward off the umbilical cord",
-      "Apply fundal pressure to hasten descent"
+      "Administer an intravenous bolus of oxytocin to hasten vaginal expulsion",
+      "Place the patient in a prone position and encourage active bearing down"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "This is umbilical cord prolapse with acute fetal bradycardia. Immediately elevate the presenting part manually to relieve cord compression while calling for help and preparing urgent delivery, usually cesarean unless vaginal birth is truly imminent. Avoid fundal pressure and excessive manipulation of the exposed cord.",
+      "text": "Do not attempt to replace the prolapsed cord into the uterus. Instead, manually elevate the presenting part to relieve compression, position the patient appropriately, minimize cord handling, and expedite delivery.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery (chapter starts p. 498)",
@@ -8285,17 +8285,17 @@
     "id": "MD205-2NDSHIFT-B-071",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G1P0 at 32 weeks gestation presents for a routine prenatal visit. Her blood pressure is 146/94 mmHg, confirmed on repeat measurement four hours later. She has no headache, visual changes, or right upper quadrant pain. Clean-catch urine dipstick shows negative protein, and random urine protein-to-creatinine ratio is 0.18. Platelet count and serum creatinine are normal. What is the correct clinical diagnosis?",
+    "question": "A 32-week pregnant patient has blood pressures of 146/94 mmHg on two readings four hours apart. Urine protein-to-creatinine ratio is 0.35. Platelets, creatinine, and liver enzymes are normal, and she has no severe-feature symptoms. What is the diagnosis?",
     "questionImage": null,
     "options": [
-      "Preeclampsia with severe features",
-      "Chronic hypertension diagnosed before 20 weeks",
-      "White-coat hypertension based on a single elevated reading",
+      "Chronic hypertension",
+      "Preeclampsia without severe features",
+      "Superimposed preeclampsia",
       "Gestational hypertension"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "New hypertension after 20 weeks in a previously normotensive patient, without proteinuria or severe features, is gestational hypertension. Her urine protein-to-creatinine ratio and laboratory studies do not support preeclampsia in the presented scenario.",
+      "text": "New-onset hypertension after 20 weeks with proteinuria meets diagnostic criteria for preeclampsia. Normal platelets, renal function, liver enzymes, and absence of severe symptoms indicate no severe features.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8310,17 +8310,17 @@
     "id": "MD205-2NDSHIFT-B-072",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 31-year-old at 34 weeks has preeclampsia with blood pressures in the mild range and no proteinuria-related complications. Which additional finding, if present and attributable to preeclampsia, would independently establish a severe feature and prompt urgent reassessment?",
+    "question": "A patient with preeclampsia has a serum creatinine concentration of 1.3 mg/dL, with no known underlying renal disease. Which finding constitutes a severe feature of preeclampsia?",
     "questionImage": null,
     "options": [
-      "Persistent severe RUQ or epigastric pain despite medication, with no other cause",
-      "Mild dependent ankle edema after prolonged standing",
-      "A single episode of nausea after a meal",
-      "A platelet count of 175,000/µL with otherwise normal laboratory results"
+      "Serum transaminases elevated to twice the upper limit of normal",
+      "Trace pedal edema documented in the late afternoon",
+      "Serum creatinine concentration above 1.1 mg/dL or doubling of baseline",
+      "Total urinary protein excretion of four hundred milligrams per twenty-four hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Persistent severe right upper-quadrant or epigastric pain that is not responsive to medication and is not explained by another condition is a severe feature of preeclampsia, reflecting possible hepatic involvement. Peripheral edema and isolated nausea are nonspecific and are not diagnostic severe features. Assess liver enzymes, platelet count, renal function, symptoms, and maternal-fetal status promptly.",
+      "text": "A serum creatinine above 1.1 mg/dL or doubling of baseline in the absence of other renal disease is a severe feature of preeclampsia. Elevated transaminases to twice normal are another severe feature, but the case specifically demonstrates renal involvement.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8335,17 +8335,17 @@
     "id": "MD205-2NDSHIFT-B-073",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old at 34 weeks presents with malaise, nausea, and right upper-quadrant discomfort. Blood pressure is 150/96 mmHg. Laboratory studies show schistocytes, elevated lactate dehydrogenase and indirect bilirubin, AST 186 U/L, and platelets 68,000/µL. Glucose and coagulation studies are near normal, and there is no prominent neurologic deficit. Which diagnosis best unifies these findings?",
+    "question": "A 34-week pregnant patient presents with vomiting, abdominal pain, jaundice, hypoglycemia, elevated bilirubin, and prolonged coagulation times. Which laboratory pattern most strongly supports acute fatty liver of pregnancy rather than HELLP syndrome?",
     "questionImage": null,
     "options": [
-      "Thrombotic thrombocytopenic purpura",
-      "HELLP syndrome",
-      "Acute fatty liver of pregnancy",
-      "Disseminated intravascular coagulation from massive obstetric hemorrhage"
+      "Hypoglycemia, elevated bilirubin, and coagulopathy",
+      "Hematuria, elevated creatinine kinase, and low fibrinogen",
+      "Hypocalcemia, elevated blood urea nitrogen, and low leukocytes",
+      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "HELLP syndrome is characterized by hemolysis, elevated liver enzymes, and low platelet count, often in the setting of preeclampsia. Schistocytes and biochemical evidence of hemolysis support the hemolysis component. TTP may also cause microangiopathic hemolysis and thrombocytopenia but often has prominent neurologic or renal involvement; acute fatty liver more typically features hypoglycemia, hepatic dysfunction, and coagulopathy.",
+      "text": "Acute fatty liver of pregnancy commonly causes hypoglycemia, hyperbilirubinemia, coagulopathy, renal dysfunction, and elevated liver enzymes. HELLP is characterized by hemolysis, elevated liver enzymes, and thrombocytopenia.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8360,17 +8360,17 @@
     "id": "MD205-2NDSHIFT-B-074",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving intravenous magnesium sulfate for seizure prophylaxis. She develops absent patellar reflexes, a respiratory rate of 9 breaths/minute, and urine output of 15 mL/hour. Which immediate intervention, including the specific antidote, is indicated?",
+    "question": "A patient receiving magnesium sulfate for seizure prophylaxis develops absent deep tendon reflexes and respiratory depression. The infusion is stopped. Which medication is the specific antidote for magnesium toxicity?",
     "questionImage": null,
     "options": [
-      "Sodium bicarbonate",
-      "Continue infusion and repeat reflex examination in four hours",
-      "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
-      "Administer additional magnesium sulfate to restore reflexes"
+      "Stop the magnesium sulfate infusion and administer intravenous calcium gluconate",
+      "Administer intravenous furosemide to accelerate renal magnesium clearance",
+      "Intravenous calcium gluconate",
+      "Increase the magnesium sulfate infusion rate to prevent eclamptic convulsions"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Absent deep-tendon reflexes, respiratory depression, and oliguria are warning signs of magnesium accumulation and toxicity. Stop the magnesium infusion immediately, summon help, assess and support airway and ventilation, and administer IV calcium gluconate as the antidote. Check renal function and magnesium concentration when available; do not restart the infusion until toxicity has resolved and the indication has been reassessed.",
+      "text": "Intravenous calcium gluconate antagonizes the neuromuscular and cardiac effects of magnesium toxicity. Stop the infusion, support ventilation and circulation, assess renal function, and administer calcium gluconate promptly when toxicity is clinically significant.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8385,17 +8385,17 @@
     "id": "MD205-2NDSHIFT-B-075",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 34 weeks gestation with preeclampsia has persistent severe-range blood pressure of 170/115 mmHg. Which medication regimen is appropriate for urgent treatment of acute severe hypertension in pregnancy?",
+    "question": "A woman on postpartum day 1 has persistent severe hypertension and cannot tolerate labetalol because of bronchospasm. She is alert, can take oral medication, and has no contraindication to calcium-channel blockers. Which medication is an appropriate acute alternative?",
     "questionImage": null,
     "options": [
-      "Oral methyldopa",
-      "Subcutaneous insulin",
-      "Oral aspirin",
-      "IV labetalol or intravenous hydralazine"
+      "Intravenous labetalol or intravenous hydralazine",
+      "Continuous intravenous sodium nitroprusside infusion",
+      "Oral immediate-release nifedipine",
+      "Oral spironolactone combined with hydrochlorothiazide"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Persistent severe-range blood pressure in pregnancy requires urgent treatment to reduce the risk of maternal stroke. First-line acute options include intravenous labetalol, intravenous hydralazine, or oral immediate-release nifedipine. Methyldopa is not an appropriate rescue medication for an acute severe-range episode.",
+      "text": "Immediate-release oral nifedipine is an accepted first-line option for acute severe hypertension in pregnancy and postpartum, particularly when IV access is unavailable or labetalol is unsuitable. Blood pressure must be reassessed promptly.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8410,17 +8410,17 @@
     "id": "MD205-2NDSHIFT-B-076",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A pregnant patient undergoes the two-step screening approach for gestational diabetes. Her 50-g, 1-hour glucose challenge result is 146 mg/dL. Using a 140-mg/dL screening cutoff, how should this result be interpreted?",
+    "question": "A pregnant patient undergoes a 100-g, 3-hour oral glucose tolerance test. Her 1-hour plasma glucose is 184 mg/dL. Which Carpenter-Coustan threshold is exceeded by this result?",
     "questionImage": null,
     "options": [
-      "Positive screen; confirm with a diagnostic oral glucose tolerance test",
-      "Diagnose gestational diabetes from this screening value alone",
-      "The result is normal because only values above 200 mg/dL are positive",
-      "Skip fasting testing and treat without diagnostic confirmation"
+      "110 mg/dL",
+      "125 mg/dL",
+      "140 mg/dL",
+      "180 mg/dL"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "The 50-g, 1-hour glucose challenge is a screening test, not a diagnostic test. With a 140-mg/dL cutoff, a value of 146 mg/dL is screen-positive and should be followed by the institution's diagnostic oral glucose tolerance test. Some protocols use lower screening cutoffs, such as 130 or 135 mg/dL.",
+      "text": "The Carpenter-Coustan 1-hour threshold for the 100-g oral glucose tolerance test is 180 mg/dL. A value of 184 mg/dL exceeds this threshold. This is distinct from the 50-g 1-hour screening challenge, which uses a lower screening cutoff.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 60, Diabetes Mellitus (chapter starts p. 1068)",
@@ -8435,17 +8435,17 @@
     "id": "MD205-2NDSHIFT-B-077",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which maternal cardiovascular condition associated with fixed, severe pulmonary vascular disease is considered a major contraindication to pregnancy because of the very high risk of maternal morbidity and mortality?",
+    "question": "A pregnant patient with a congenital heart defect has a harsh systolic ejection murmur, right ventricular hypertrophy, an overriding aorta, and a ventricular septal defect. Which diagnosis best explains these findings?",
     "questionImage": null,
     "options": [
-      "Isolated patent ductus arteriosus without pulmonary hypertension",
       "Eisenmenger syndrome",
-      "Atrial septal defect without pulmonary hypertension",
-      "Mild mitral valve prolapse with normal ventricular function"
+      "Uncorrected tetralogy of Fallot",
+      "Isolated mild mitral valve prolapse",
+      "Bicuspid aortic valve without stenosis"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Eisenmenger syndrome represents advanced pulmonary vascular disease with shunt reversal and severe pulmonary hypertension. Pregnancy is associated with exceptionally high maternal risk and is generally contraindicated. It is a hemodynamic syndrome arising from congenital heart disease with longstanding shunting, not a single congenital malformation itself; avoid quoting one fixed mortality percentage as universal.",
+      "text": "Tetralogy of Fallot consists of a ventricular septal defect, overriding aorta, right ventricular outflow tract obstruction, and right ventricular hypertrophy. Eisenmenger syndrome refers to pulmonary vascular disease with shunt reversal.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 52, Cardiovascular Disorders (chapter starts p. 915)",
@@ -8460,17 +8460,17 @@
     "id": "MD205-2NDSHIFT-B-078",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 at 8 weeks gestation presents with heat intolerance, tremor, weight loss, and tachycardia. Laboratory testing confirms overt primary hyperthyroidism. Which antithyroid medication is preferred during the first trimester?",
+    "question": "A 30-year-old at 24 weeks gestation has overt Graves hyperthyroidism requiring antithyroid therapy. She is beyond the first trimester and has no contraindication to thionamides. Which medication is generally preferred after the first trimester?",
     "questionImage": null,
     "options": [
-      "Radioactive iodine ablation during pregnancy",
-      "Levothyroxine",
       "Propylthiouracil",
-      "Methimazole"
+      "Radioactive iodine-131",
+      "Methimazole",
+      "Potassium iodide drops"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Propylthiouracil is preferred during the first trimester because methimazole exposure during early organogenesis is associated with a characteristic pattern of embryopathy. After the first trimester, clinicians commonly consider switching to methimazole because prolonged PTU use carries a risk of serious hepatotoxicity. Use the lowest effective dose and monitor maternal thyroid function to avoid fetal hypothyroidism from overtreatment.",
+      "text": "Methimazole is generally preferred after the first trimester because propylthiouracil carries a risk of severe hepatotoxicity. PTU is preferred during the first trimester because methimazole is associated with characteristic embryopathy. Radioactive iodine is contraindicated in pregnancy.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 61, Endocrine Disorders (chapter starts p. 1089)",
@@ -8485,17 +8485,17 @@
     "id": "MD205-2NDSHIFT-B-079",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 33 weeks gestation presents with severe nocturnal pruritus, especially on the palms and soles, without a primary skin rash. Her total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. Which medication is commonly used as first-line treatment for maternal symptoms?",
+    "question": "A pregnant patient with intrahepatic cholestasis has persistent pruritus despite first-line therapy. The clinician considers an adjunct medication that binds bile acids in the intestine but may impair absorption of fat-soluble vitamins. Which medication has this mechanism?",
     "questionImage": null,
     "options": [
-      "Cholestyramine",
-      "Systemic corticosteroids",
-      "Deliver immediately at diagnosis, regardless of gestational age or bile acids",
-      "Oral ursodeoxycholic acid"
+      "Oral cholestyramine resin",
+      "Oral ursodeoxycholic acid",
+      "Intravenous diphenhydramine",
+      "Oral dexamethasone"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Ursodeoxycholic acid is the usual first-line medication for maternal symptoms in intrahepatic cholestasis of pregnancy and may improve biochemical measures. However, relief of pruritus does not establish that fetal risk has been eliminated. Risk assessment and delivery planning are guided particularly by the peak total bile-acid concentration and gestational age, alongside current guideline recommendations and shared decision-making.",
+      "text": "Cholestyramine is a bile-acid sequestrant that binds bile acids in the gut. It is not first-line therapy for intrahepatic cholestasis of pregnancy and can impair absorption of fat-soluble vitamins, including vitamin K. Ursodeoxycholic acid is commonly used for maternal symptoms.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8510,17 +8510,17 @@
     "id": "MD205-2NDSHIFT-B-080",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A fetus of a mother with poorly controlled pregestational diabetes has a caudal developmental defect. Which congenital anomaly is classically associated with diabetic embryopathy?",
+    "question": "A newborn of a mother with poorly controlled pregestational diabetes has a congenital cardiac defect. Which of the following is a recognized congenital cardiovascular anomaly associated with maternal diabetes?",
     "questionImage": null,
     "options": [
-      "Sacral agenesis",
-      "Congenital cardiac septal defect as the most specific anomaly",
-      "Cleft lip and palate as the defining anomaly",
-      "Esophageal atresia as the characteristic diabetic embryopathy"
+      "Ventricular septal defect",
+      "Duodenal atresia",
+      "Anencephaly",
+      "Sacral agenesis"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Caudal regression syndrome, including sacral agenesis, has a strong association with pregestational maternal diabetes, particularly with poor glycemic control during early embryogenesis. Diabetes also increases the risk of several other congenital anomalies, including cardiac and neural-tube defects, but caudal regression is the classic association tested here.",
+      "text": "Maternal pregestational diabetes increases the risk of congenital cardiac malformations, including ventricular septal defects and other structural cardiac anomalies. Sacral agenesis is a particularly characteristic, though rare, association with maternal diabetes.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 60, Diabetes Mellitus (chapter starts p. 1068)",
