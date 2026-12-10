@@ -6535,17 +6535,17 @@
     "id": "MD205-2NDSHIFT-B-001",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after uncomplicated placental expulsion, the nurse notes continuous, brisk bright-red vaginal bleeding. On examination, blood pressure is 94/58 mmHg, heart rate is 112 bpm, and palpation of the lower abdomen shows a soft, boggy, poorly contracted uterine fundus extending 3 cm above the umbilicus. Bimanual uterine massage is immediately initiated, and an intravenous bolus of oxytocin is infusing. Which uterotonic is the best next pharmacologic step if atony persists?",
+    "question": "A 33-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after placental delivery, she has brisk bleeding and a boggy uterus despite immediate massage and an oxytocin infusion. Her blood pressure is 118/76 mmHg, and she has no history of hypertension. She does, however, have physician-diagnosed moderate persistent asthma. Which additional uterotonic is the best next pharmacologic step?",
     "questionImage": null,
     "options": [
-      "Oxytocin infusion alone without reassessment",
-      "IM 15-methyl PGF2α 0.25 mg",
+      "Continue oxytocin alone without reassessment",
       "Methylergonovine 0.2 mg IM",
-      "Misoprostol 800–1,000 µg"
+      "IM 15-methyl PGF2α (carboprost) 0.25 mg",
+      "Misoprostol 200 µg orally as the preferred standard rescue dose"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "When uterine tone remains poor despite oxytocin and massage, add another uterotonic. Carboprost (15-methyl PGF2α) is an appropriate escalation after oxytocin when no contraindication such as asthma is present.",
+      "text": "Persistent uterine atony after massage and oxytocin requires an additional uterotonic. Carboprost is avoided in patients with asthma because it can provoke bronchospasm. In this normotensive patient, methylergonovine is an appropriate next option; it would instead be avoided in hypertension or preeclampsia.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6570,10 +6570,10 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Methylergonovine produces vasoconstriction and may precipitate dangerous blood-pressure elevation, so it should not be used in a patient with hypertension or preeclampsia.",
+      "text": "Methylergonovine causes sustained uterine and vascular smooth-muscle contraction and can produce a marked rise in blood pressure. It is contraindicated in patients with hypertension or preeclampsia, so it must be avoided here despite persistent atony. Select another appropriate uterotonic, such as carboprost when asthma is absent, or misoprostol, while continuing hemorrhage resuscitation.",
       "images": []
     },
-    "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
+    "source": "Williams Obstetrics, 26e, Ch. 44, Management of Obstetrical Hemorrhage (chapter starts p. 770)",
     "tags": [
       "2nd Shifting B"
     ],
@@ -6770,7 +6770,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Fibrinogen of 95 mg/dL in obstetric DIC is replaced with cryoprecipitate (or fibrinogen concentrate) alongside balanced red cell and plasma resuscitation; the usual target is above 200 mg/dL.",
+      "text": "A fibrinogen concentration of 95 mg/dL is critically low in obstetric hemorrhage and disseminated intravascular coagulation. Cryoprecipitate is rich in fibrinogen and is used for rapid replacement; fibrinogen concentrate is an alternative where available. Replace fibrinogen while continuing balanced massive-transfusion resuscitation, generally targeting a level above 200 mg/dL during ongoing obstetric bleeding.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -6870,7 +6870,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "For lactational mastitis, treat the likely bacterial infection when indicated while maintaining regular milk removal. Stopping breastfeeding abruptly can worsen milk stasis.",
+      "text": "The fever, malaise, and wedge-shaped tender erythema without fluctuance are consistent with lactational mastitis rather than an established abscess. Dicloxacillin is an appropriate empiric antistaphylococcal option when bacterial mastitis is suspected. Continue breastfeeding or expressing milk regularly because milk removal helps relieve stasis; abrupt cessation can worsen symptoms. Reassess if symptoms fail to improve or a focal collection develops.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 36–37, The Puerperium and Puerperal Infection (chapter starts pp. 634 and 649)",
@@ -7170,7 +7170,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Stable, unruptured ectopic pregnancy may be managed medically with methotrexate if eligibility criteria are met.",
+      "text": "This patient is stable and has a small, unruptured adnexal ectopic pregnancy without embryonic cardiac activity, making methotrexate a reasonable option if she has no other contraindication and can reliably complete follow-up. Medical management requires counseling, baseline laboratory assessment, and serial β-hCG measurements until resolution. Hemodynamic instability, suspected rupture, or inability to comply with follow-up favors surgical management rather than methotrexate.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7195,7 +7195,7 @@
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "Hemodynamic instability and peritoneal signs in ectopic pregnancy indicate rupture and emergency resuscitation/surgery.",
+      "text": "Hypotension, tachycardia, peritoneal signs, and extensive free intraperitoneal fluid indicate a ruptured ectopic pregnancy with hemorrhagic shock. Begin immediate resuscitation with large-bore IV access, blood products as needed, and urgent operative management. Methotrexate and expectant management are inappropriate because they do not control active intraperitoneal hemorrhage; do not delay surgery for additional testing in an unstable patient.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7295,7 +7295,7 @@
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "Painless bleeding with soft uterus suggests placenta previa; ultrasound localization before any digital exam is the safe directive.",
+      "text": "Painless bright-red bleeding with a soft, nontender uterus is characteristic of placenta previa, although clinical findings alone cannot establish placental location. Ultrasound, preferably transvaginal when needed and performed appropriately, localizes the placental edge accurately. Avoid digital cervical examination until previa has been excluded because manipulation may precipitate severe hemorrhage. Abruption more often causes painful bleeding and uterine tenderness or hypertonus.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7320,7 +7320,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Sudden severe abdominal pain, dark bleeding, a rigid hypertonic tender uterus, and fetal compromise in a patient with hypertension strongly indicate placental abruption.",
+      "text": "The combination of sudden severe abdominal pain, dark vaginal bleeding, uterine tenderness and hypertonus, and fetal compromise strongly supports placental abruption. Chronic hypertension is an important risk factor. Placenta previa usually causes painless bleeding with a soft uterus, while vasa previa classically causes fetal hemorrhage after membrane rupture rather than maternal pain and a hypertonic uterus.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7345,7 +7345,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Severe placental abruption can cause blood to infiltrate the myometrium and reach the uterine serosa, producing the characteristic dark ecchymotic appearance called a Couvelaire uterus.",
+      "text": "A Couvelaire uterus results when blood from a severe placental abruption dissects into the myometrium and may extend beneath the uterine serosa, creating a blue-purple ecchymotic appearance. It is a manifestation of severe abruption, not placenta accreta or simple uterine atony. The uterus may still contract, and the appearance alone does not automatically mandate hysterectomy if bleeding can otherwise be controlled.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7495,7 +7495,7 @@
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "PBM pillar 1 focuses on optimizing red-cell mass/hemoglobin and treating anemia before delivery/surgery.",
+      "text": "The first PBM pillar is optimization of the patient's red-cell mass before anticipated blood loss: screen for anemia, identify its cause, and treat iron deficiency or other deficiencies before delivery or surgery when time permits. The second pillar minimizes blood loss through appropriate obstetric, surgical, and anesthetic techniques. The third pillar supports tolerance of anemia and uses evidence-based transfusion decisions rather than transfusing routinely.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -7545,7 +7545,7 @@
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Hemodynamic instability, uncontrolled hemorrhage, or fetal compromise requires urgent delivery irrespective of gestational age.",
+      "text": "Persistent maternal hemodynamic instability from uncontrolled previa-related hemorrhage is an indication for urgent delivery after immediate resuscitation, regardless of gestational age. Persistent fetal compromise is another reason not to continue expectant management. A stable patient with a self-limited bleed may be managed differently according to gestational age, bleeding history, and maternal-fetal assessment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7588,14 +7588,14 @@
     "question": "Ultrasound in a twin pregnancy shows one shared chorion and two separate amniotic sacs. Which timing of monozygotic embryonic division most commonly produces this monochorionic-diamniotic arrangement?",
     "questionImage": null,
     "options": [
-      "Dichorionic diamniotic twins from early cleavage",
-      "Monochorionic monoamniotic twins from later cleavage",
-      "Conjoined twins from incomplete late embryonic separation",
-      "Monochorionic Diamniotic"
+      "Division within the first 3 days after fertilization, before chorion differentiation, producing dichorionic-diamniotic twins",
+      "Division approximately 4–8 days after fertilization, after chorion formation but before amnion formation, producing monochorionic-diamniotic twins",
+      "Division approximately 8–13 days after fertilization, after amnion formation, producing monochorionic-monoamniotic twins",
+      "Very late incomplete division after approximately day 13, which may result in conjoined twins"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Monozygotic cleavage around days 4–8 after fertilization, after chorion formation but before amnion formation, typically produces monochorionic diamniotic twins. Earlier cleavage generally produces dichorionic diamniotic twins, while later cleavage can produce monochorionic monoamniotic twins. These are typical developmental patterns rather than absolute rules.",
+      "text": "Division of a monozygotic embryo approximately 4–8 days after fertilization, after chorion formation but before amnion formation, typically produces monochorionic-diamniotic twins. Earlier division generally produces dichorionic-diamniotic twins; later division can produce monochorionic-monoamniotic twins, and very late incomplete separation may result in conjoined twins. These timing ranges are conventional embryologic approximations.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7770,7 +7770,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Monoamniotic twins have cord-entanglement risk; planned cesarean is typically recommended around 32–34 weeks, individualized to surveillance.",
+      "text": "A monoamniotic pregnancy has no intertwin membrane, creating a substantial risk of umbilical-cord entanglement and compression. For an otherwise uncomplicated pregnancy, planned cesarean delivery is generally recommended in the 32–34-week window, with antenatal corticosteroids when appropriate and timing individualized to surveillance and maternal-fetal status. Routine vaginal delivery or waiting beyond 36 weeks is not the usual approach.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -8070,10 +8070,10 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Antenatal corticosteroids accelerate fetal lung maturation, including surfactant synthesis and structural maturation of the lungs. This reduces the incidence and severity of neonatal respiratory distress syndrome and other complications of prematurity. They do not act by closing the ductus arteriosus or preventing fetal anemia.",
+      "text": "Antenatal corticosteroids accelerate fetal lung maturation, including surfactant production by type II pneumocytes and structural maturation of the lungs. When preterm birth is likely within the recommended treatment window, this reduces respiratory distress syndrome and several other complications of prematurity. The obstetric indication and timing are discussed in the chapter on preterm birth; neonatal consequences are addressed in the chapter on the preterm newborn.",
       "images": []
     },
-    "source": "Williams Obstetrics, 26e, Ch. 34, The Preterm Newborn (chapter starts p. 615)",
+    "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783); see also Ch. 34, The Preterm Newborn (chapter starts p. 615)",
     "tags": [
       "2nd Shifting B"
     ],
@@ -8213,14 +8213,14 @@
     "question": "A newborn delivered at 42 weeks and 3 days is thin, has loose peeling skin and long nails, and is stained with meconium. Which post-term complication pattern is represented?",
     "questionImage": null,
     "options": [
-      "Clifford syndrome",
+      "Postmaturity syndrome",
       "Fetal alcohol syndrome",
       "Neonatal respiratory distress syndrome",
       "Congenital infection with hydrops"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "The post-term infant has the classic postmaturity phenotype: thin/long appearance, peeling parchment-like skin, prominent nails, and meconium staining.",
+      "text": "This is the postmaturity syndrome phenotype associated with post-term birth: reduced subcutaneous fat, a thin or wasted appearance, dry peeling or parchment-like skin, long nails, and sometimes meconium staining. The term postmaturity syndrome is clearer than the less commonly used eponym Clifford syndrome. Not every post-term infant has these findings.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 46, Postterm Pregnancy (chapter starts p. 815)",
@@ -8310,17 +8310,17 @@
     "id": "MD205-2NDSHIFT-B-072",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with preeclampsia has persistent right upper-quadrant pain and AST/ALT values more than twice the upper limit of normal. Which diagnostic feature does this laboratory finding establish?",
+    "question": "A 31-year-old at 34 weeks has preeclampsia with blood pressures in the mild range and no proteinuria-related complications. Which additional finding, if present and attributable to preeclampsia, would independently establish a severe feature and prompt urgent reassessment?",
     "questionImage": null,
     "options": [
-      "Serum transaminases elevated to twice the upper limit of normal",
-      "Mild dependent edema without hypertension",
-      "Proteinuria alone in the absence of hypertension",
-      "A platelet count of 145,000/µL without other abnormalities"
+      "Persistent severe right upper-quadrant or epigastric pain not responsive to medication and not explained by another diagnosis",
+      "Mild dependent ankle edema after prolonged standing",
+      "A single episode of nausea after a meal",
+      "A platelet count of 175,000/µL with otherwise normal laboratory results"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "A transaminase level at least twice the upper limit of normal is a severe feature of preeclampsia when attributable to the disease. Edema is not a diagnostic criterion, and proteinuria alone does not establish severe features. Other severe features include severe-range blood pressure, thrombocytopenia, renal impairment, pulmonary edema, or persistent neurologic symptoms.",
+      "text": "Persistent severe right upper-quadrant or epigastric pain that is not responsive to medication and is not explained by another condition is a severe feature of preeclampsia, reflecting possible hepatic involvement. Peripheral edema and isolated nausea are nonspecific and are not diagnostic severe features. Assess liver enzymes, platelet count, renal function, symptoms, and maternal-fetal status promptly.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8335,17 +8335,17 @@
     "id": "MD205-2NDSHIFT-B-073",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A pregnant patient develops microangiopathic hemolysis, elevated aminotransferases, and thrombocytopenia. Which syndrome is defined by this triad?",
+    "question": "A 29-year-old at 34 weeks presents with malaise, nausea, and right upper-quadrant discomfort. Blood pressure is 150/96 mmHg. Laboratory studies show schistocytes, elevated lactate dehydrogenase and indirect bilirubin, AST 186 U/L, and platelets 68,000/µL. Glucose and coagulation studies are near normal, and there is no prominent neurologic deficit. Which diagnosis best unifies these findings?",
     "questionImage": null,
     "options": [
-      "Leukocytosis, fever, and uterine tenderness",
-      "Microangiopathic hemolytic anemia, elevated liver enzymes, and low platelet count",
-      "Elevated blood pressure, proteinuria, and edema",
-      "Hypoglycemia, jaundice, and hyperammonemia"
+      "Thrombotic thrombocytopenic purpura",
+      "HELLP syndrome",
+      "Acute fatty liver of pregnancy",
+      "Disseminated intravascular coagulation from massive obstetric hemorrhage"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "HELLP is defined by the triad of hemolysis, elevated liver enzymes, and low platelet count. Laboratory evidence of hemolysis may include schistocytes, elevated lactate dehydrogenase, and increased indirect bilirubin; AST/ALT are elevated, and thrombocytopenia is commonly defined as a platelet count below 100,000/µL in commonly used criteria. HELLP may occur with or without marked hypertension or proteinuria, so do not require the full classic preeclampsia presentation.",
+      "text": "HELLP syndrome is characterized by hemolysis, elevated liver enzymes, and low platelet count, often in the setting of preeclampsia. Schistocytes and biochemical evidence of hemolysis support the hemolysis component. TTP may also cause microangiopathic hemolysis and thrombocytopenia but often has prominent neurologic or renal involvement; acute fatty liver more typically features hypoglycemia, hepatic dysfunction, and coagulopathy.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8370,7 +8370,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "Absent reflexes and respiratory depression indicate magnesium toxicity; stop infusion and give calcium gluconate, support airway/breathing.",
+      "text": "Absent deep-tendon reflexes, respiratory depression, and oliguria are warning signs of magnesium accumulation and toxicity. Stop the magnesium infusion immediately, summon help, assess and support airway and ventilation, and administer IV calcium gluconate as the antidote. Check renal function and magnesium concentration when available; do not restart the infusion until toxicity has resolved and the indication has been reassessed.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 40–41, Preeclampsia Syndrome and Clinical Management (chapter starts pp. 688 and 711)",
@@ -8470,7 +8470,7 @@
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "PTU is preferred during first trimester due to methimazole-associated embryopathy; switch to methimazole after first trimester often considered.",
+      "text": "Propylthiouracil is preferred during the first trimester because methimazole exposure during early organogenesis is associated with a characteristic pattern of embryopathy. After the first trimester, clinicians commonly consider switching to methimazole because prolonged PTU use carries a risk of serious hepatotoxicity. Use the lowest effective dose and monitor maternal thyroid function to avoid fetal hypothyroidism from overtreatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 61, Endocrine Disorders (chapter starts p. 1089)",
@@ -8495,7 +8495,7 @@
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "Ursodeoxycholic acid is standard symptom/lab treatment for intrahepatic cholestasis; fetal risk management depends on bile acid level.",
+      "text": "Ursodeoxycholic acid is the usual first-line medication for maternal symptoms in intrahepatic cholestasis of pregnancy and may improve biochemical measures. However, relief of pruritus does not establish that fetal risk has been eliminated. Risk assessment and delivery planning are guided particularly by the peak total bile-acid concentration and gestational age, alongside current guideline recommendations and shared decision-making.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8588,10 +8588,10 @@
     "question": "A patient with intrahepatic cholestasis of pregnancy has a peak total serum bile acid concentration of 112 µmol/L. Which threshold places her in the category associated with substantially increased stillbirth risk?",
     "questionImage": null,
     "options": [
-      "Total bile acids of 20 µmol/L",
-      "Total bile acids of 40 µmol/L",
-      "Total bile acids of 60 µmol/L",
-      "100 µmol/L"
+      "Total bile acids below 20 µmol/L",
+      "Total bile acids of at least 40 µmol/L but below 100 µmol/L",
+      "Total bile acids of at least 60 µmol/L but below 100 µmol/L",
+      "Peak total bile acids of ≥100 µmol/L"
     ],
     "correctAnswer": 3,
     "rationale": {
@@ -8620,7 +8620,7 @@
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "AFLP is a maternal emergency: stabilize and expedite delivery; transplant is reserved for persistent severe hepatic failure.",
+      "text": "Acute fatty liver of pregnancy is a life-threatening maternal hepatic emergency. Initial care includes maternal stabilization, correction of hypoglycemia and coagulopathy, management of renal and other organ dysfunction, and multidisciplinary critical care, followed by prompt delivery because continuing the pregnancy can worsen maternal disease. Liver transplantation is not routine; it is considered only in selected patients with persistent severe hepatic failure despite delivery and supportive treatment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8714,9 +8714,9 @@
     "questionImage": null,
     "options": [
       "Graded-compression abdominal ultrasonography",
+      "MRI of the abdomen without gadolinium as the routine first study before ultrasound",
       "Plain abdominal radiography as the routine first test",
-      "Contrast-enhanced CT as the mandatory initial study in every pregnant patient",
-      "Hysterosalpingography"
+      "Contrast-enhanced CT as the mandatory initial study in every pregnant patient"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -8739,9 +8739,9 @@
     "questionImage": null,
     "options": [
       "Analgesia and discharge without reassessment of ovarian perfusion",
-      "Immediate surgical exploration via laparoscopy or laparotomy",
+      "Urgent surgical evaluation with laparoscopic or open detorsion, preserving the ovary when feasible",
       "Expectant observation until the adnexal mass resolves despite suspected torsion",
-      "Methotrexate to treat presumed tubal ectopic pregnancy"
+      "Emergency salpingectomy for presumed tubal ectopic pregnancy"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -8763,10 +8763,10 @@
     "question": "A 33-year-old G3P2 at 24 weeks gestation presents with severe right upper quadrant pain radiating to the right scapula after meals, accompanied by fever and leukocytosis. Ultrasonography confirms acute calculous cholecystitis with gallbladder wall thickening of 5 mm and pericholecystic fluid. Despite 48 hours of intravenous hydration and antibiotics, she develops intractable pain and peritoneal signs. What is the best management?",
     "questionImage": null,
     "options": [
-      "Percutaneous gallbladder drainage as routine first-line treatment in a stable patient",
-      "Cholecystectomy only after the puerperium regardless of severity",
-      "Emergent laparoscopic cholecystectomy",
-      "Expectant management with antibiotics alone until after delivery in every case"
+      "Continue inpatient antibiotics and observation despite worsening peritoneal signs",
+      "Percutaneous cholecystostomy as the preferred definitive treatment for every pregnant patient",
+      "Laparoscopic cholecystectomy during pregnancy after resuscitation and appropriate perioperative assessment",
+      "Defer all intervention until after delivery, even with clinical deterioration"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -8939,9 +8939,9 @@
     "questionImage": null,
     "options": [
       "First-degree laceration limited to vaginal mucosa and perineal skin",
-      "Third-degree perineal laceration",
+      "Third-degree, grade 3c obstetric anal sphincter injury (both external and internal anal sphincters disrupted)",
       "Second-degree laceration involving perineal muscles but sparing the sphincter",
-      "Fourth-degree laceration extending through rectal mucosa"
+      "Fourth-degree laceration extending through the anorectal mucosa"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -8990,7 +8990,7 @@
     "options": [
       "Low-transverse incision confined to the lower uterine segment",
       "Low-vertical incision confined to the lower uterine segment",
-      "Superficial extension of a low-transverse incision confined to the lower uterine segment",
+      "Lateral extension of a low-transverse incision that remains entirely within the lower uterine segment",
       "Classical vertical incision involving the upper uterine segment"
     ],
     "correctAnswer": 3,
