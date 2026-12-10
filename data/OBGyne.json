@@ -6760,7 +6760,7 @@
     "id": "MD205-2NDSHIFT-B-010",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with severe placental abruption develops diffuse oozing from venipuncture sites after delivery. Her fibrinogen is 95 mg/dL, platelet count is 42,000/µL, and INR is 2.4. The massive transfusion protocol is underway. Which blood component is most specifically needed to rapidly replenish fibrinogen?",
+    "question": "A patient with severe placental abruption develops diffuse oozing from venipuncture sites after delivery. Her fibrinogen is 95 mg/dL, platelet count is 42,000/µL, and INR is 2.4. The massive transfusion protocol is underway. Which blood component should be administered specifically to correct the severe hypofibrinogenemia?",
     "questionImage": null,
     "options": [
       "Platelet concentrate",
@@ -6810,7 +6810,7 @@
     "id": "MD205-2NDSHIFT-B-012",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old primipara undergoes cesarean delivery after prolonged labor, prelabor rupture of membranes, and repeated vaginal examinations. On postpartum day 2, she develops fever, chills, lower abdominal pain, foul-smelling lochia, and marked uterine tenderness. There is no wound erythema or costovertebral-angle tenderness. Which empiric intravenous regimen is a standard first-line treatment for postpartum endometritis?",
+    "question": "A 29-year-old primipara undergoes cesarean delivery after prolonged labor, prelabor rupture of membranes, and repeated vaginal examinations. On postpartum day 2, she develops fever, chills, lower abdominal pain, foul-smelling lochia, and marked uterine tenderness. There is no wound erythema or costovertebral-angle tenderness. Which empiric intravenous antibiotic regimen is the most appropriate initial treatment for postpartum endometritis?",
     "questionImage": null,
     "options": [
       "IV clindamycin 900 mg every 8 hours plus gentamicin",
@@ -6835,7 +6835,7 @@
     "id": "MD205-2NDSHIFT-B-013",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old woman is treated for acute post-cesarean endometritis with intravenous Clindamycin and Gentamicin. On postpartum Day 5 (after 72 hours of appropriate dual-agent antibiotic therapy), she remains febrile with erratic temperature spikes up to 39.4°C (103°F) accompanied by chills and tachycardia (HR 120 bpm). Repeated physical examination shows a non-tender abdomen, firm involuting uterus, clean healing Pfannenstiel incision, and clear breath sounds. Pelvic CT scan shows bilateral ovarian veins with luminal hypodense filling defects and vessel wall enhancement. What is the definitive management strategy for this patient?",
+    "question": "A 33-year-old woman is treated for acute post-cesarean endometritis with intravenous clindamycin and gentamicin. On postpartum day 5, after 72 hours of appropriate antibiotic therapy, she remains febrile with temperature spikes up to 39.4°C, chills, and tachycardia. Examination shows a nontender abdomen, a firm involuting uterus, a clean incision, and clear breath sounds. Pelvic CT demonstrates bilateral ovarian-vein filling defects with vessel-wall enhancement. Which management approach is most appropriate?",
     "questionImage": null,
     "options": [
       "Oral antibiotics alone",
@@ -6960,7 +6960,7 @@
     "id": "MD205-2NDSHIFT-B-018",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old postpartum woman presents on postpartum Day 2 with high fever (39.8°C), profound hypotension (BP 72/40 mmHg), diffuse scarlatiniform erythroderma, and rapid multiorgan decompensation. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). Which antimicrobial agent must be added to the broad-spectrum beta-lactam regimen specifically to halt ribosomal protein synthesis and suppress bacterial exotoxin production in severe streptococcal toxic shock syndrome?",
+    "question": "A 33-year-old postpartum woman presents on postpartum day 2 with fever, profound hypotension, diffuse scarlatiniform erythroderma, and rapidly progressive multiorgan dysfunction. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). In addition to a beta-lactam antibiotic, which antimicrobial agent should be given to suppress streptococcal exotoxin production?",
     "questionImage": null,
     "options": [
       "Vancomycin",
@@ -7035,7 +7035,7 @@
     "id": "MD205-2NDSHIFT-B-021",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 19-year-old G1P0 is seen for prenatal assessment at 10 weeks gestation with no vaginal bleeding or abdominal pain. A transvaginal ultrasound shows an intrauterine gestational sac containing a fetal pole with a crown-rump length of 12 mm, but there is complete absence of fetal cardiac motion confirmed by color Doppler over 60 seconds. The internal cervical os is tightly closed. The patient is diagnosed with a missed abortion and opts for medical management. Which option describes the recommended evidence-based pharmacologic regimen?",
+    "question": "A 19-year-old G1P0 at 10 weeks gestation has an intrauterine pregnancy with a fetal pole measuring 12 mm and no cardiac activity, confirmed by repeat assessment. The cervix is closed, and she chooses medical management of the early pregnancy loss. Which pharmacologic regimen is preferred?",
     "questionImage": null,
     "options": [
       "Oxytocin infusion",
@@ -7510,7 +7510,7 @@
     "id": "MD205-2NDSHIFT-B-040",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "In a postpartum hemorrhage protocol that uses tranexamic acid as an antifibrinolytic adjunct, which initial IV dose and administration time are commonly used?",
+    "question": "A patient develops postpartum hemorrhage after delivery and is receiving standard resuscitative and uterotonic measures. Tranexamic acid is indicated as an antifibrinolytic adjunct. What is the recommended initial intravenous dose and infusion time?",
     "questionImage": null,
     "options": [
       "Tranexamic acid 1 g IV infused over 10 minutes",
@@ -7885,7 +7885,7 @@
     "id": "MD205-2NDSHIFT-B-055",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. The maternal temperature is 36.8°C, white blood cell count is normal, and fetal monitoring is reassuring. Which antimicrobial regimen represents standard evidence-based latency therapy to prolong pregnancy and reduce neonatal morbidity?",
+    "question": "A 33-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. She is afebrile, has no clinical evidence of intra-amniotic infection, and fetal monitoring is reassuring. Expectant management is planned. Which latency-antibiotic regimen is recommended to prolong pregnancy and reduce neonatal morbidity?",
     "questionImage": null,
     "options": [
       "Amoxicillin-clavulanate",
@@ -8110,7 +8110,7 @@
     "id": "MD205-2NDSHIFT-B-064",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P0 at 28 weeks gestation presents with advanced cervical dilation of six centimeters and persistent contractions. Preterm delivery is anticipated within twelve hours. Which agent is indicated to provide fetal neuroprotection and reduce the risk of cerebral palsy?",
+    "question": "A 28-year-old G1P0 at 28 weeks gestation presents with cervical dilation of six centimeters and persistent contractions. Preterm delivery is expected within 12 hours. Which medication should be administered for fetal neuroprotection to reduce the risk of cerebral palsy?",
     "questionImage": null,
     "options": [
       "IV magnesium sulfate",
@@ -8360,7 +8360,7 @@
     "id": "MD205-2NDSHIFT-B-074",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving an intravenous magnesium sulfate infusion for seizure prophylaxis. During hourly assessment, the nurse notes absent patellar deep tendon reflexes and a respiratory rate of 9 breaths per minute. Urine output over the past two hours has been 15 mL per hour. What is the immediate priority action?",
+    "question": "A 30-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving intravenous magnesium sulfate for seizure prophylaxis. She develops absent patellar reflexes, a respiratory rate of 9 breaths/minute, and urine output of 15 mL/hour. Which immediate intervention, including the specific antidote, is indicated?",
     "questionImage": null,
     "options": [
       "Sodium bicarbonate",
@@ -8385,7 +8385,7 @@
     "id": "MD205-2NDSHIFT-B-075",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 34 weeks gestation with preeclampsia presents with persistent severe blood pressure measurements of 170/115 mmHg. Which first-line antihypertensive regimen is appropriate for the rapid acute reduction of severe pregnancy-induced hypertension?",
+    "question": "A 33-year-old G2P1 at 34 weeks gestation with preeclampsia has persistent severe-range blood pressure of 170/115 mmHg. Which medication regimen is appropriate for urgent treatment of acute severe hypertension in pregnancy?",
     "questionImage": null,
     "options": [
       "Oral methyldopa",
@@ -8460,7 +8460,7 @@
     "id": "MD205-2NDSHIFT-B-078",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 at 8 weeks gestation presents with heat intolerance, tremor, weight loss, and tachycardia. Laboratory evaluation confirms overt primary hyperthyroidism. Which antithyroid drug is the preferred first-line agent during the first trimester of pregnancy to avoid major teratogenic embryopathy?",
+    "question": "A 30-year-old G1P0 at 8 weeks gestation presents with heat intolerance, tremor, weight loss, and tachycardia. Laboratory testing confirms overt primary hyperthyroidism. Which antithyroid medication is preferred during the first trimester?",
     "questionImage": null,
     "options": [
       "Radioactive iodine ablation during pregnancy",
@@ -8485,7 +8485,7 @@
     "id": "MD205-2NDSHIFT-B-079",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 33 weeks gestation presents with generalized, severe nocturnal pruritus that predominantly affects the palms of her hands and soles of her feet. Visual inspection of the skin shows excoriations without primary dermatologic eruptions or rash. Total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. What is the standard medical therapy of choice for this condition?",
+    "question": "A 33-year-old G2P1 at 33 weeks gestation presents with severe nocturnal pruritus, especially on the palms and soles, without a primary skin rash. Her total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. Which medication is commonly used as first-line treatment for maternal symptoms?",
     "questionImage": null,
     "options": [
       "Cholestyramine",
@@ -8960,7 +8960,7 @@
     "id": "MD205-2NDSHIFT-B-098",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "After repair of a third- or fourth-degree obstetric anal sphincter injury, which adjunctive measure is recommended to reduce postoperative wound infection?",
+    "question": "A patient undergoes repair of a third- or fourth-degree obstetric anal sphincter injury. Which perioperative antibiotic-prophylaxis approach is recommended to reduce postoperative wound infection?",
     "questionImage": null,
     "options": [
       "Give one dose of broad-spectrum antibiotic during repair",
