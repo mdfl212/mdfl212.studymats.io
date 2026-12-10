@@ -7435,17 +7435,17 @@
     "id": "MD205-2NDSHIFT-B-037",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient develops sudden hypoxemia, hypotension, and coagulopathy during labor, raising concern for amniotic fluid embolism. A proposed adjunctive drug combination has appeared in case reports but is not established as standard treatment. Which combination is referred to as the A-OK regimen?",
+    "question": "A laboring patient develops sudden hypoxemia, hypotension, and disseminated intravascular coagulation consistent with amniotic fluid embolism. Which management approach is most appropriate?",
     "questionImage": null,
     "options": [
-      "Alteplase, oxytocin, and potassium chloride",
-      "Atropine, ondansetron, and ketorolac",
-      "Adenosine, oxygen, and ketamine",
-      "Amiodarone, octreotide, and ketoprofen"
+      "Immediate multidisciplinary resuscitation with oxygenation and ventilation, hemodynamic support, and prompt correction of coagulopathy",
+      "Use the proposed A-OK drug combination as the sole treatment and defer standard resuscitation",
+      "Administer therapeutic anticoagulation routinely to reverse the coagulopathy",
+      "Delay cardiovascular support until after delivery, regardless of maternal condition"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "A-OK refers to atropine, ondansetron, and ketorolac. It has been proposed as an adjunct based on limited reports, but it is not an established evidence-based protocol for amniotic fluid embolism. Management remains immediate multidisciplinary resuscitation, support of oxygenation and circulation, treatment of coagulopathy, and delivery when indicated.",
+      "text": "Amniotic fluid embolism is a clinical emergency managed with immediate supportive care: secure oxygenation and ventilation, support circulation with appropriate fluids and vasoactive agents, initiate CPR if cardiac arrest occurs, and rapidly treat coagulopathy with blood components and fibrinogen replacement as indicated. Delivery may be required depending on maternal status and gestational circumstances. The proposed A-OK combination (atropine, ondansetron, and ketorolac) is not established standard therapy and must never replace resuscitation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage (chapter starts pp. 731 and 770)",
@@ -8963,14 +8963,14 @@
     "question": "After repair of a third- or fourth-degree obstetric anal sphincter injury, which adjunctive measure is recommended to reduce postoperative wound infection?",
     "questionImage": null,
     "options": [
-      "Suppress lactation with bromocriptine",
-      "Daily prophylactic uterine curettage until lochia resolves",
-      "A single dose of broad-spectrum prophylactic antibiotics",
-      "Routine therapeutic anticoagulation for 6 weeks"
+      "A single dose of broad-spectrum prophylactic antibiotics at the time of repair",
+      "A routine 7-day course of broad-spectrum antibiotics for every repaired injury",
+      "Topical antibiotic ointment alone without systemic prophylaxis",
+      "Withhold prophylactic antibiotics and treat only if wound infection develops"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "A single dose of broad-spectrum antibiotic prophylaxis is recommended after repair of an obstetric anal sphincter injury to reduce wound infection and breakdown. Postoperative care also commonly includes a bowel regimen to avoid constipation and straining, along with follow-up assessment of healing and continence symptoms.",
+      "text": "A single dose of broad-spectrum antibiotic prophylaxis at the time of obstetric anal sphincter injury repair is recommended to reduce postoperative wound infection and breakdown. Postoperative care also includes a bowel regimen to avoid constipation and straining, wound review, and follow-up for pain or continence symptoms. Routine prolonged antibiotic courses are not required for every uncomplicated repair.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery (chapter starts p. 498)",
