@@ -6538,10 +6538,10 @@
     "question": "A 33-year-old G2P2 gives birth vaginally to a 4,150 g infant following an augmented 14-hour labor. Ten minutes after placental delivery, she has brisk bleeding and a boggy uterus despite immediate massage and an oxytocin infusion. Her blood pressure is 118/76 mmHg, and she has no history of hypertension. She does, however, have physician-diagnosed moderate persistent asthma. Which additional uterotonic is the best next pharmacologic step?",
     "questionImage": null,
     "options": [
-      "Continue oxytocin alone without reassessment",
+      "Oxytocin infusion",
       "Methylergonovine 0.2 mg IM",
-      "IM 15-methyl PGF2α (carboprost) 0.25 mg",
-      "Misoprostol 200 µg orally as the preferred standard rescue dose"
+      "Carboprost 0.25 mg IM",
+      "Misoprostol 200 µg orally"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6563,10 +6563,10 @@
     "question": "A 30-year-old G1P1 with chronic hypertension experiences postpartum hemorrhage secondary to uterine atony refractory to continuous intravenous oxytocin infusion. Her blood pressure is 168/104 mmHg, heart rate is 108 bpm, and respiratory rate is 18 breaths/min with clear breath sounds bilaterally. Which uterotonic agent is strictly CONTRAINDICATED in this patient due to her underlying medical conditions?",
     "questionImage": null,
     "options": [
-      "Misoprostol, which has no comparable hypertension contraindication",
-      "Oxytocin, which remains an appropriate first-line uterotonic",
+      "Misoprostol",
+      "Oxytocin",
       "Methylergonovine maleate",
-      "Carboprost, because of bronchospasm risk in asthma"
+      "Carboprost"
     ],
     "correctAnswer": 2,
     "rationale": {
