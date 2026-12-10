@@ -7535,17 +7535,17 @@
     "id": "MD205-2NDSHIFT-B-041",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with placenta previa develops ongoing heavy vaginal bleeding despite initial resuscitation. Her blood pressure remains unstable and the fetal tracing becomes persistently abnormal. Which finding makes immediate delivery necessary regardless of gestational age?",
+    "question": "A patient with placenta previa has one episode of light spotting at 31 weeks. Bleeding stops, maternal vital signs are stable, and fetal monitoring is reassuring. Which finding alone does NOT mandate immediate delivery?",
     "questionImage": null,
     "options": [
-      "A low-lying placenta without bleeding or maternal compromise",
-      "Refractory maternal hemodynamic instability",
-      "A single self-limited bleed with stable mother and fetus",
-      "Mild contractions with reassuring maternal hemodynamics"
+      "Persistent spotting with a reassuring category I fetal heart tracing",
+      "Gestational age reaching 34 weeks in an asymptomatic patient",
+      "Visualization of a marginal sinus lake without active bleeding",
+      "Refractory maternal hemodynamic instability"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Persistent maternal hemodynamic instability from uncontrolled previa-related hemorrhage is an indication for urgent delivery after immediate resuscitation, regardless of gestational age. Persistent fetal compromise is another reason not to continue expectant management. A stable patient with a self-limited bleed may be managed differently according to gestational age, bleeding history, and maternal-fetal assessment.",
+      "text": "A self-limited bleed with stable maternal and fetal status does not automatically require immediate delivery. Refractory maternal instability does.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7560,17 +7560,17 @@
     "id": "MD205-2NDSHIFT-B-042",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with extensive placental separation develops diffuse bleeding and laboratory evidence of consumptive coagulopathy. Which obstetric event is the classic precipitating cause of this acute DIC?",
+    "question": "A pregnant patient has an uncomplicated dichorionic twin gestation without hemorrhage, fetal demise, infection, or hypertensive disease. Which condition is least likely to precipitate acute consumptive DIC?",
     "questionImage": null,
     "options": [
-      "Intrahepatic cholestasis without coagulopathy",
-      "Physiologic thrombocytopenia of pregnancy",
+      "Placenta previa totalis",
+      "Intrahepatic cholestasis of pregnancy",
       "Severe abruptio placentae",
-      "Uncomplicated placenta previa"
+      "Uncomplicated twin gestation"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Severe placental abruption can release substantial tissue factor from the decidua and placenta into the maternal circulation, activating coagulation and consuming platelets and clotting factors. This can produce acute disseminated intravascular coagulation, especially with extensive abruption and fetal demise. Monitor coagulation studies and fibrinogen while treating the underlying obstetric emergency and replacing depleted blood components as indicated.",
+      "text": "Uncomplicated twin gestation is not a typical trigger of acute consumptive DIC. Severe placental abruption is a recognized obstetric cause.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7585,17 +7585,17 @@
     "id": "MD205-2NDSHIFT-B-043",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Ultrasound in a twin pregnancy shows one shared chorion and two separate amniotic sacs. Which timing of monozygotic embryonic division most commonly produces this monochorionic-diamniotic arrangement?",
+    "question": "A monozygotic twin pregnancy is diagnosed as monochorionic-monoamniotic. Which timing of embryonic division is classically associated with this configuration?",
     "questionImage": null,
     "options": [
-      "Division by day 3: dichorionic-diamniotic twins",
-      "Division on days 4–8: monochorionic-diamniotic twins",
-      "Division on days 8–13: monochorionic-monoamniotic twins",
-      "Division after day 13 may produce conjoined twins"
+      "Dichorionic Diamniotic",
+      "Monochorionic Diamniotic",
+      "Monochorionic Monoamniotic",
+      "Conjoined twins"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Division of a monozygotic embryo approximately 4–8 days after fertilization, after chorion formation but before amnion formation, typically produces monochorionic-diamniotic twins. Earlier division generally produces dichorionic-diamniotic twins; later division can produce monochorionic-monoamniotic twins, and very late incomplete separation may result in conjoined twins. These timing ranges are conventional embryologic approximations.",
+      "text": "Division around days 8–13 classically produces monochorionic-monoamniotic twins. Earlier division produces dichorionic-diamniotic or monochorionic-diamniotic twins; very late incomplete division may produce conjoined twins.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7635,17 +7635,17 @@
     "id": "MD205-2NDSHIFT-B-045",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old G1P0 at 20 weeks gestation with a monochorionic diamniotic twin pregnancy has routine sonographic evaluation. Twin A has a single deepest vertical fluid pocket of 1.2 cm, and the fetal bladder is not visualized. Twin B has a single deepest vertical fluid pocket of 9.4 cm, an enlarged distended bladder, and cardiomegaly. Umbilical artery Doppler waveforms in Twin A reveal preserved forward end-diastolic flow. What is the Quintero stage of this condition?",
+    "question": "A monochorionic-diamniotic twin pregnancy is assessed at 20 weeks. Twin A has a deepest pocket of 1.5 cm, but the bladder remains visible and Doppler studies are normal. Twin B has a deepest pocket of 8.5 cm. There is no hydrops. What is the Quintero stage?",
     "questionImage": null,
     "options": [
-      "Quintero Stage IV, defined by hydrops in one or both twins",
+      "Stage I",
+      "Stage III",
       "Stage II",
-      "Quintero Stage I, because the donor bladder remains visible",
-      "Quintero Stage III, requiring critically abnormal Doppler findings"
+      "Stage IV"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "This is Quintero stage II twin-to-twin transfusion syndrome: the donor bladder is not visualized, while the recipient has polyhydramnios. Stage III requires critically abnormal Doppler findings, and stage IV requires hydrops. The presence or absence of the donor bladder is the distinguishing clue in this vignette.",
+      "text": "Quintero stage I TTTS is the oligo-polyhydramnios sequence with the donor bladder still visible and no critical Doppler abnormalities or hydrops.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7660,17 +7660,17 @@
     "id": "MD205-2NDSHIFT-B-046",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which intervention is the definitive first-line treatment for Quintero Stage II to IV Twin-to-Twin Transfusion Syndrome diagnosed between 16 and 26 weeks gestation?",
+    "question": "A 20-week monochorionic-diamniotic pregnancy has Quintero stage I TTTS. The patient is asymptomatic, cervical length is normal, and there are no maternal or fetal complications. Which initial approach is reasonable in this selected stage I case?",
     "questionImage": null,
     "options": [
-      "Immediate delivery at 20 weeks as the routine treatment",
-      "Maternal anticoagulation to reverse placental vascular connections",
-      "Fetoscopic laser photocoagulation",
-      "Serial amnioreduction as definitive therapy for Stage II–IV disease"
+      "Close surveillance with frequent ultrasound assessment",
+      "Fetoscopic laser photocoagulation in every stage I case regardless of progression",
+      "Aggressive digital amniotomy of the intervening septum",
+      "Immediate preterm delivery via emergent classical cesarean section"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "For suitable monochorionic diamniotic pregnancies with Quintero stage II–IV TTTS diagnosed in the mid-trimester, fetoscopic laser photocoagulation of placental vascular anastomoses is the definitive treatment. It treats the underlying placental connections rather than simply reducing amniotic fluid. Referral to an experienced fetal therapy center is important.",
+      "text": "Selected asymptomatic stage I TTTS cases may be managed with close surveillance in a fetal therapy center, with intervention if disease progresses or symptoms develop.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7685,17 +7685,17 @@
     "id": "MD205-2NDSHIFT-B-047",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A monochorionic twin pregnancy develops unequal fetal blood volumes because one twin transfers blood through a deep placental vessel connection to the other. Which type of anastomosis is the principal mechanism underlying TTTS?",
+    "question": "A monochorionic twin pregnancy has evidence of chronic intertwin transfusion. Which placental vascular connection can permit bidirectional compensation and is generally not the primary unbalanced pathway responsible for classic TTTS?",
     "questionImage": null,
     "options": [
-      "Superficial arterio-arterial anastomoses as the main mechanism",
-      "Venovenous connections alone with no arterial component",
-      "Separate placental circulations with no vascular communication",
-      "Deep, unidirectional cotyledonary artery-to-vein anastomoses"
+      "Deep, unidirectional cotyledonary artery-to-vein anastomoses",
+      "Superficial, bidirectional artery-to-artery anastomoses",
+      "Superficial, low-resistance vein-to-vein anastomoses",
+      "Direct villous syncytiotrophoblast fusion bridges"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "TTTS results from an imbalance in blood transfer through placental vascular anastomoses, particularly deep unidirectional arterio-venous connections. Superficial arterio-arterial or veno-venous connections may partially counterbalance net flow. The clinical syndrome reflects unequal circulating blood volume and amniotic-fluid production.",
+      "text": "Deep unidirectional artery-to-vein anastomoses contribute to net transfusion imbalance. Superficial bidirectional artery-to-artery anastomoses can provide compensatory flow.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7710,17 +7710,17 @@
     "id": "MD205-2NDSHIFT-B-048",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "In a monochorionic diamniotic gestation, Doppler ultrasound shows Middle Cerebral Artery Peak Systolic Velocity of 1.65 MoM in Twin A and 0.75 MoM in Twin B. Amniotic fluid volume is completely concordant between both sacs, with no polyhydramnios or oligohydramnios present. What is the definitive diagnosis?",
+    "question": "A monochorionic-diamniotic pregnancy has oligohydramnios in the donor sac and polyhydramnios in the recipient sac. The donor bladder is not visualized, and the recipient bladder is distended. MCA velocities are not suggestive of anemia-polycythemia. What is the most likely diagnosis?",
     "questionImage": null,
     "options": [
-      "Twin Anemia-Polycythemia Sequence",
-      "TTTS with the classic oligo-polyhydramnios sequence",
-      "Selective fetal growth restriction without intertwin anemia",
-      "Maternal alloimmunization affecting both fetuses equally"
+      "Twin Reversed Arterial Perfusion Sequence",
+      "Twin-to-Twin Transfusion Syndrome",
+      "Congenital parvovirus B19 infection",
+      "Twin Anemia-Polycythemia Sequence"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "In monochorionic twins, discordant MCA peak systolic velocities (donor anemia with elevated MCA-PSV and recipient polycythemia with low MCA-PSV) without the amniotic-fluid discordance of TTTS is characteristic of TAPS. The reported values, 1.65 MoM and 0.75 MoM, support this diagnosis.",
+      "text": "The classic oligo-polyhydramnios sequence in a monochorionic pregnancy is characteristic of TTTS. TAPS is primarily characterized by intertwin hemoglobin discordance and abnormal MCA velocities without defining fluid discordance.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7735,17 +7735,17 @@
     "id": "MD205-2NDSHIFT-B-049",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A twin pregnancy is assessed for fetal growth discordance. Which estimated fetal-weight difference is commonly used as a threshold for clinically significant discordance, while recognizing that published definitions vary?",
+    "question": "A twin growth assessment reports estimated fetal weights of 1,800 g and 1,600 g, a difference of approximately 11%. Which commonly used threshold is sufficient to flag intertwin growth disparity for closer assessment?",
     "questionImage": null,
     "options": [
-      "A difference greater than 50% is required",
-      "A difference of about 20–25% is significant",
-      "A difference of exactly 5% in estimated fetal weight",
-      "Any difference greater than 100 g, regardless of gestational age"
+      "Birthweight difference exceeding 10%",
+      "Abdominal circumference difference exceeding 5 mm",
+      "Birthweight difference exceeding 20% to 25%",
+      "Absolute birthweight difference of at least 250 g"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Twin growth discordance is commonly expressed as the larger-minus-smaller estimated fetal weight divided by the larger estimated fetal weight. A threshold above about 20% is widely used, while some protocols use 25%. Definitions and management thresholds vary, so one cutoff should not be described as universally accepted.",
+      "text": "A discordance above 10% is commonly used to flag intertwin growth disparity, while 20–25% is often used for more clinically significant discordance. Thresholds vary by guideline.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7760,17 +7760,17 @@
     "id": "MD205-2NDSHIFT-B-050",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 carries an uncomplicated, normally growing monochorionic monoamniotic twin pregnancy. Fetal monitoring and growth remain completely reassuring. Which option describes the recommended delivery timing and route for this pregnancy?",
+    "question": "A 31-year-old with an uncomplicated dichorionic-diamniotic twin pregnancy reaches 38 weeks. Both twins are cephalic, growth is concordant, and there are no complications. Which delivery plan is reasonable?",
     "questionImage": null,
     "options": [
-      "Expectant management until spontaneous labor after 36 weeks",
-      "Elective cesarean delivery at 28 weeks in every uncomplicated case",
-      "Planned cesarean at 32–34 weeks after antenatal corticosteroids",
-      "Planned vaginal delivery at 37–38 weeks if the first twin is cephalic"
+      "Elective cesarean delivery at 32 0/7 to 34 0/7 weeks following antenatal corticosteroids",
+      "Induction of labor for vaginal delivery at 38 0/7 to 38 6/7 weeks",
+      "Expectant outpatient management until spontaneous labor occurs after 40 weeks",
+      "Planned vaginal breech extraction of both twins at 36 0/7 weeks"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "A monoamniotic pregnancy has no intertwin membrane, creating a substantial risk of umbilical-cord entanglement and compression. For an otherwise uncomplicated pregnancy, planned cesarean delivery is generally recommended in the 32–34-week window, with antenatal corticosteroids when appropriate and timing individualized to surveillance and maternal-fetal status. Routine vaginal delivery or waiting beyond 36 weeks is not the usual approach.",
+      "text": "For uncomplicated dichorionic-diamniotic twins, planned birth is generally recommended around 37–38 weeks. With both twins cephalic and no contraindication, vaginal birth can be considered with an experienced team.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -7785,17 +7785,17 @@
     "id": "MD205-2NDSHIFT-B-051",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which ultrasound measurement and cutoff define polyhydramnios when performing an objective assessment of amniotic fluid volume?",
+    "question": "A 30-week pregnant patient has a single deepest vertical amniotic fluid pocket of 1.4 cm. Which threshold defines oligohydramnios using the single deepest pocket method?",
     "questionImage": null,
     "options": [
-      "Amniotic fluid index of at least 5 cm",
-      "Single deepest pocket below 2 cm",
-      "A deepest pocket of 6 cm as the diagnostic cutoff",
-      "Single deepest pocket at or above eight centimeters"
+      "Single deepest pocket at or above eight centimeters",
+      "Single deepest pocket under two centimeters",
+      "Amniotic fluid index between five and twenty-four centimeters",
+      "Total amniotic fluid volume calculated under five hundred milliliters"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Polyhydramnios is commonly defined by a single deepest vertical pocket of at least 8 cm or an amniotic fluid index of approximately 24–25 cm or greater, depending on the guideline used. The single deepest pocket threshold is the one tested here; interpret fluid measurements in the context of gestational age and fetal assessment.",
+      "text": "A single deepest vertical pocket below 2 cm is the standard ultrasound criterion for oligohydramnios. A pocket of at least 8 cm is used as a threshold for polyhydramnios.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 18, Fetal Disorders (chapter starts p. 352)",
@@ -7810,17 +7810,17 @@
     "id": "MD205-2NDSHIFT-B-052",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G1P0 at 30 weeks has symptomatic polyhydramnios. Indomethacin is being considered only as a short-term intervention. Which fetal adverse effect is specifically assessed by fetal echocardiography because of this medication?",
+    "question": "A pregnant patient receives indomethacin for short-term tocolysis. Follow-up ultrasound shows new oligohydramnios, but fetal echocardiography shows no ductal constriction. Which fetal effect most directly explains the reduced fluid?",
     "questionImage": null,
     "options": [
-      "Premature constriction of the fetal ductus arteriosus",
-      "Reduced fetal urine output causing oligohydramnios",
-      "Fetal renal hyperperfusion with severe polyuria",
-      "Persistent fetal tachycardia from β-agonist exposure"
+      "Severe pulmonary hypoplasia with thoracic collapse",
+      "Premature closure of the foramen ovale",
+      "Premature constriction of the ductus arteriosus",
+      "Reduced fetal renal perfusion and urine production"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Indomethacin inhibits prostaglandin synthesis and can constrict or prematurely close the fetal ductus arteriosus; fetal echocardiography can assess ductal flow. It can also reduce fetal renal perfusion and urine output, causing oligohydramnios, so duration and gestational age matter. It is not routine long-term treatment for polyhydramnios.",
+      "text": "Indomethacin can reduce fetal renal perfusion and urine output, causing oligohydramnios. It can also constrict the ductus arteriosus, particularly with later gestational age or prolonged exposure.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 18, Fetal Disorders (chapter starts p. 352)",
@@ -7835,17 +7835,17 @@
     "id": "MD205-2NDSHIFT-B-053",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 24-year-old primigravida at 19 weeks gestation is diagnosed with bilateral fetal renal agenesis and anhydramnios. The parents are counseled regarding the severe neonatal prognosis. Which physiologic mechanism directly produces the lethal pulmonary hypoplasia characteristic of the Potter sequence?",
+    "question": "A fetus with bilateral renal agenesis develops severe oligohydramnios. Which immediate fetal physiologic consequence is primarily responsible for the low amniotic fluid volume?",
     "questionImage": null,
     "options": [
-      "Congenital diaphragmatic hernia caused by excess amniotic fluid",
-      "Reduced lung expansion and airway development during prolonged anhydramnios",
-      "Excessive fetal lung fluid caused by maternal hyperglycemia",
-      "Respiratory distress caused only by surfactant deficiency"
+      "Direct compressive thoracic remodeling from abnormal fetal diaphragmatic elevation",
+      "Severe biochemical surfactant destruction induced by retained maternal metabolites",
+      "Absence of fluid inhalation and lack of mechanical thoracic expansion",
+      "Marked reduction or absence of fetal urine production"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "In bilateral renal agenesis, severe oligohydramnios or anhydramnios limits normal fetal lung expansion and airway development. The resulting pulmonary hypoplasia is a major component of Potter sequence and is distinct from surfactant-deficiency respiratory distress, which is a different neonatal disorder.",
+      "text": "Fetal urine is the major source of amniotic fluid during the second half of pregnancy. Bilateral renal agenesis causes absent or markedly reduced urine production and anhydramnios.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 18, Fetal Disorders (chapter starts p. 352)",
@@ -7860,17 +7860,17 @@
     "id": "MD205-2NDSHIFT-B-054",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G2P1 at 31 weeks gestation presents reporting sudden, painless clear fluid leaking from her vagina. Her vital signs are stable and the fetal heart tracing is reassuring. What is the mandatory initial diagnostic approach?",
+    "question": "A patient at 31 weeks is admitted with suspected PPROM. Which examination should be avoided because it increases ascending infection risk and may shorten latency?",
     "questionImage": null,
     "options": [
-      "Use routine nitrazine testing alone without visual assessment",
-      "Proceed to immediate amniocentesis in every suspected case",
-      "Examine the vaginal fornix with a sterile speculum; avoid digital examination",
-      "Perform a digital cervical examination to confirm membrane rupture"
+      "Perform an immediate digital examination to determine cervical effacement",
+      "Administer an intravenous bolus of oxytocin and perform artificial rupture of membranes",
+      "Insert an intrauterine pressure catheter to evaluate baseline resting tone",
+      "Inspect the vaginal fornix via sterile speculum examination and avoid digital exam"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Suspected PPROM is initially evaluated with a sterile speculum examination to look for pooling and, when needed, appropriate bedside or laboratory tests. Avoid digital cervical examinations because they can increase infection risk and shorten latency. Assess maternal temperature, uterine tenderness, fetal status, and signs of labor or intra-amniotic infection.",
+      "text": "Digital cervical examinations should generally be avoided in suspected PPROM unless delivery is imminent or the result changes immediate management. A sterile speculum examination can assess pooling and obtain diagnostic samples.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -7885,17 +7885,17 @@
     "id": "MD205-2NDSHIFT-B-055",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. She is afebrile, has no clinical evidence of intra-amniotic infection, and fetal monitoring is reassuring. Expectant management is planned. Which latency-antibiotic regimen is recommended to prolong pregnancy and reduce neonatal morbidity?",
+    "question": "A patient with PPROM at 29 weeks is being considered for latency antibiotics. The team wishes to avoid a regimen associated with increased neonatal necrotizing enterocolitis. Which regimen should be avoided?",
     "questionImage": null,
     "options": [
-      "Amoxicillin-clavulanate",
-      "No antibiotics unless maternal fever develops",
-      "Immediate delivery solely because PPROM is diagnosed at 29 weeks",
-      "IV ampicillin plus erythromycin for 48 hours, then oral therapy to complete 7 days"
+      "Oral ciprofloxacin combined with oral metronidazole for fourteen days",
+      "Intravenous vancomycin combined with oral clindamycin for forty-eight hours",
+      "Intravenous amoxicillin-clavulanic acid monotherapy for seven days",
+      "Intravenous ampicillin and erythromycin"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "For PPROM before 34 weeks when expectant management is appropriate and there is no intra-amniotic infection, a 7-day latency-antibiotic course is commonly used: IV ampicillin plus erythromycin for 48 hours, followed by oral amoxicillin plus erythromycin for 5 days. Azithromycin may replace erythromycin in some protocols. Avoid amoxicillin-clavulanate in this setting because of the association with neonatal necrotizing enterocolitis. Regimens should follow local guidance and availability.",
+      "text": "Amoxicillin-clavulanate is generally avoided for PPROM latency therapy because trials associated its use with increased neonatal necrotizing enterocolitis. A commonly used regimen begins with IV ampicillin plus erythromycin.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -7910,17 +7910,17 @@
     "id": "MD205-2NDSHIFT-B-056",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old G1P0 at 32 weeks gestation with ruptured membranes for 36 hours develops a temperature of 38.6°C, maternal pulse of 118 bpm, fetal heart rate of 172 bpm, and foul-smelling vaginal discharge. The uterus is tender to light palpation. Which option best represents the management plan?",
+    "question": "A patient at 30 weeks with PPROM is afebrile, has no uterine tenderness or foul discharge, and fetal monitoring is reassuring. Expectant management is planned. Which intervention reduces neonatal respiratory morbidity if preterm birth is anticipated?",
     "questionImage": null,
     "options": [
-      "Give IV ampicillin plus gentamicin and expedite delivery",
-      "Continue expectant care to 37 weeks despite suspected intra-amniotic infection",
-      "Use tocolysis to suppress contractions and postpone delivery",
-      "Give corticosteroids alone and defer antimicrobial therapy"
+      "Administer high-dose tocolytics and defer delivery until thirty-four weeks",
+      "Administer intramuscular betamethasone and observe for forty-eight hours",
+      "Perform urgent therapeutic amnioinfusion and place the patient on bed rest",
+      "Initiate broad-spectrum intravenous ampicillin plus gentamicin and expedite delivery"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Maternal fever, maternal and fetal tachycardia, uterine tenderness, and foul-smelling fluid after PPROM suggest intra-amniotic infection. Start broad-spectrum intravenous antibiotics and proceed toward delivery; do not continue expectant management or delay indicated delivery to complete corticosteroids. The route of delivery depends on obstetric indications, not infection alone.",
+      "text": "Antenatal corticosteroids such as betamethasone are indicated at this gestational age when preterm delivery is likely, provided there is no need for immediate delivery due to infection or fetal compromise.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
@@ -7935,17 +7935,17 @@
     "id": "MD205-2NDSHIFT-B-057",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A growth-restricted fetus with chronic placental insufficiency has increased resistance in the umbilical artery and reduced resistance in the middle cerebral artery. What fetal circulatory adaptation explains this Doppler pattern?",
+    "question": "A fetus with chronic placental insufficiency has reduced renal and splanchnic perfusion while cerebral blood flow is relatively preserved. Which hemodynamic response accounts for this redistribution?",
     "questionImage": null,
     "options": [
-      "Reduced fetal cardiac output with selective hepatic hyperperfusion",
-      "Redistribute cardiac output to the fetal brain, heart, and adrenal glands",
-      "Redistribute blood flow away from the brain to preserve renal perfusion",
-      "Increased placental resistance causing preferential flow to the fetal limbs"
+      "Preferential constriction of the cerebral vasculature to minimize intracranial hemorrhage",
+      "Redistribution of cardiac output toward the fetal brain, myocardium, and adrenal glands",
+      "Vasoconstriction of renal and splanchnic beds with preferential preservation of cerebral perfusion",
+      "Selective peripheral vasodilation with shunting of cardiac output toward the fetal kidneys"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "With chronic uteroplacental insufficiency, fetal hypoxemia triggers peripheral vasoconstriction and cerebral vasodilation, redistributing cardiac output toward the brain and other vital organs. This adaptive response is called brain sparing. It is a marker of fetal adaptation to placental disease, not proof that fetal compromise is absent.",
+      "text": "The brain-sparing response redistributes cardiac output toward the brain, myocardium, and adrenal glands while reducing perfusion to less immediately essential vascular beds.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 47, Fetal-Growth Disorders (chapter starts p. 823)",
@@ -7960,17 +7960,17 @@
     "id": "MD205-2NDSHIFT-B-058",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "At 33 weeks, a fetus with severe growth restriction has an estimated weight below the third percentile. Umbilical artery Doppler demonstrates persistent absent end-diastolic velocity, but not reversed flow. Fetal testing is reassuring. Under the SMFM timing framework, what delivery window is recommended if no earlier indication develops?",
+    "question": "A 32-week pregnancy has fetal growth restriction with estimated fetal weight at the 5th percentile, normal umbilical artery Doppler, normal fluid, and reassuring antenatal testing. Which delivery timing is generally appropriate if surveillance remains reassuring?",
     "questionImage": null,
     "options": [
-      "37 0/7 to 38 0/7 weeks",
-      "Expectant management beyond 39 weeks if the NST remains reactive",
-      "33 0/7 to 34 0/7 weeks",
-      "Immediately at 28 weeks in every case"
+      "Immediate delivery via classical cesarean section within two hours",
+      "Delivery at thirty-three to thirty-four weeks",
+      "Outpatient surveillance until thirty-eight to thirty-nine weeks gestation",
+      "Weekly ultrasound with delivery deferred until forty completed weeks"
     ],
     "correctAnswer": 2,
     "rationale": {
-      "text": "For fetal growth restriction with persistent absent end-diastolic velocity in the umbilical artery, SMFM recommends delivery at 33 0/7 to 34 0/7 weeks, assuming no earlier maternal or fetal indication. Reversed end-diastolic flow carries greater risk and generally prompts earlier delivery, around 30 0/7 to 32 0/7 weeks. The Doppler distinction is essential.",
+      "text": "For fetal growth restriction between the 3rd and 10th percentiles with normal umbilical artery Doppler and reassuring surveillance, delivery around 38–39 weeks is generally recommended.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 47, Fetal-Growth Disorders (chapter starts p. 823)",
@@ -7985,17 +7985,17 @@
     "id": "MD205-2NDSHIFT-B-059",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During the vaginal delivery of a 4,400 g infant, the fetal head delivers over the perineum and immediately retracts tightly against the maternal vulva. Gentle downward traction fails to deliver the anterior shoulder. Which maneuver should be performed first to resolve this obstetric emergency?",
+    "question": "During vaginal birth complicated by shoulder dystocia, the initial McRoberts maneuver has not released the anterior shoulder. Which additional first-line maneuver should be applied while maintaining appropriate positioning?",
     "questionImage": null,
     "options": [
-      "McRoberts maneuver with suprapubic pressure",
-      "Rubin maneuver to rotate the shoulders",
-      "Delivery of the posterior arm",
-      "Woods screw maneuver to rotate the shoulders"
+      "Apply forceful fundal pressure directly to the superior uterine pole",
+      "Apply vigorous downward traction on the fetal head to dislodge the shoulder",
+      "Apply firm suprapubic pressure directed to dislodge the impacted anterior shoulder",
+      "Hyperflex and abduct the maternal hips firmly against the maternal abdomen"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "The turtle sign and failure of gentle traction indicate shoulder dystocia. Call for help, stop maternal pushing briefly if needed, and begin with McRoberts positioning plus suprapubic pressure. Do not apply fundal pressure or use excessive traction on the fetal head. If these initial maneuvers fail, proceed to internal rotational maneuvers or delivery of the posterior arm.",
+      "text": "Suprapubic pressure is a first-line maneuver used with McRoberts positioning to dislodge the impacted anterior shoulder. Fundal pressure and excessive traction should be avoided.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery (chapter starts p. 498)",
@@ -8010,17 +8010,17 @@
     "id": "MD205-2NDSHIFT-B-060",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A newborn is delivered at 30 weeks and 5 days of gestation. According to standard gestational-age categories, how should this birth be classified?",
+    "question": "A neonate is delivered at 35 weeks and 2 days of gestation. According to standard obstetric classification, how should this birth be categorized?",
     "questionImage": null,
     "options": [
-      "Birth occurring between twenty-eight and thirty-one weeks plus six days",
-      "Birth before 28 completed weeks",
-      "Birth from 32 through 36 weeks plus 6 days",
-      "Birth at 37 through 38 weeks plus 6 days"
+      "Birth occurring prior to twenty-four completed weeks of gestation",
+      "Birth occurring between thirty-four and thirty-six weeks plus six days",
+      "Birth occurring between thirty-seven and thirty-eight weeks plus six days",
+      "Birth occurring between twenty-eight and thirty-one weeks plus six days"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Very preterm birth is defined as birth from 28 weeks 0 days through 31 weeks 6 days. Extremely preterm is before 28 weeks, while moderate-to-late preterm spans 32 weeks 0 days through 36 weeks 6 days. These categories describe gestational age at birth, not fetal weight.",
+      "text": "Late preterm birth occurs from 34 weeks 0 days through 36 weeks 6 days. Very preterm birth is earlier, commonly 28 weeks 0 days through 31 weeks 6 days.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 45, Preterm Birth (chapter starts p. 783)",
