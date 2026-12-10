@@ -9013,12 +9013,12 @@
     "question": "A 30-year-old G2P1 at 39 weeks gestation with one prior low transverse cesarean delivery is in active labor attempting a Trial of Labor After Cesarean (TOLAC). Suddenly, the patient complains of a sharp, tearing lower abdominal pain that persists between contractions. The continuous fetal heart tracing abruptly shows prolonged fetal bradycardia of 60 bpm. Examination shows immediate loss of fetal station from plus one back to minus three, cessation of uterine contractions, and maternal hypovolemia. What is the definitive diagnosis?",
     "questionImage": null,
     "options": [
+      "Acute placental abruption with a concealed retroplacental clot",
+      "Umbilical cord prolapse causing acute fetal bradycardia",
       "Spontaneous symptomatic complete uterine rupture",
-      "High spinal block from epidural migration",
-      "Acute placental abruption with revealed hemorrhage",
-      "Normal transition to the second stage of labor"
+      "Uterine scar dehiscence without full-thickness disruption or fetal extrusion"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
       "text": "During TOLAC, tearing pain with persistent fetal bradycardia, loss of fetal station, cessation of contractions, and maternal hypovolemia strongly indicate complete uterine rupture.",
       "images": []
