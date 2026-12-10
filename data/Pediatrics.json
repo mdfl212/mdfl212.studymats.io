@@ -4207,9 +4207,9 @@
     "questionImage": null,
     "options": [
       "CD40 ligand deficiency",
-      "WAS protein defect",
+      "ADA deficiency",
       "BTK mutation",
-      "ADA deficiency"
+      "WAS protein defect"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -4233,11 +4233,11 @@
     "questionImage": null,
     "options": [
       "Rathke pouch",
-      "Third and fourth pharyngeal pouches",
+      "Second pharyngeal pouch",
       "First pharyngeal pouch",
-      "Second pharyngeal pouch"
+      "Third and fourth pharyngeal pouches"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "3rd/4th pouch: thymus, parathyroids\n\nWhy the other choices are incorrect:\nB: 1st pouch: middle ear\nC: 2nd pouch: tonsil\nD: Rathke: pituitary",
       "images": []
@@ -4258,12 +4258,12 @@
     "question": "A 4-month-old boy has persistent oral thrush, chronic diarrhea, failure to thrive and Pneumocystis jirovecii pneumonia. The absolute lymphocyte count is 400/microL, and the chest X-ray shows no thymic shadow. He is awaiting hematopoietic stem cell transplantation. Which step is the most important in the meantime?",
     "questionImage": null,
     "options": [
-      "Give scheduled live vaccines",
+      "Withhold live vaccines; irradiated blood",
       "IVIG and outpatient review",
       "Thymectomy",
-      "Withhold live vaccines; irradiated blood"
+      "Give scheduled live vaccines"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "SCID: no live vaccines, irradiated blood\n\nWhy the other choices are incorrect:\nB: Live vaccines: disseminate\nC: IVIG: T cells unfixed\nD: Thymectomy: no role",
       "images": []
@@ -4284,12 +4284,12 @@
     "question": "A 3-year-old boy has had a liver abscess due to Staphylococcus aureus, a lung infection caused by Aspergillus and a Serratia lymph node abscess. Immunoglobulin levels and CD4/CD8 counts are normal. Which test is most useful for confirming the diagnosis?",
     "questionImage": null,
     "options": [
-      "CD18/CD11 flow cytometry",
-      "Serum immunoglobulin levels",
+      "CH50 assay",
       "DHR flow cytometry",
-      "CH50 assay"
+      "CD18/CD11 flow cytometry",
+      "Serum immunoglobulin levels"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "CGD: no oxidative burst (DHR)\n\nWhy the other choices are incorrect:\nB: CH50: complement\nC: CD18: LAD\nD: IgG/IgA/IgM: antibody",
       "images": []
@@ -4310,12 +4310,12 @@
     "question": "A 2-week-old boy has an erythematous, oozing umbilical stump. The cord has not separated. White blood cell count is 48,000/microL with neutrophil predominance, but the wound has no pus. His mother reports that her sister's son died young from severe infections. Which mechanism explains this infant's disease?",
     "questionImage": null,
     "options": [
+      "LYST defect",
       "Myeloperoxidase deficiency",
-      "CD18 (beta-2 integrin) defect",
       "NADPH oxidase defect",
-      "LYST defect"
+      "CD18 (beta-2 integrin) defect"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "LAD-1: CD18 adhesion defect\n\nWhy the other choices are incorrect:\nB: CGD: pus forms\nC: Chediak-Higashi: albinism\nD: MPO: usually silent",
       "images": []
@@ -4336,12 +4336,12 @@
     "question": "A 5-year-old boy has silvery-gray hair, pale skin, photophobia with nystagmus and frequent pyogenic skin infections. A peripheral smear shows giant cytoplasmic granules in neutrophils. Which gene is most likely mutated?",
     "questionImage": null,
     "options": [
+      "LYST",
       "ITGB2",
-      "CYBB",
       "WAS",
-      "LYST"
+      "CYBB"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Chediak-Higashi: LYST\n\nWhy the other choices are incorrect:\nB: ITGB2: LAD-1\nC: CYBB: CGD\nD: WAS: eczema, low platelets",
       "images": []
@@ -4362,10 +4362,10 @@
     "question": "A 10-year-old boy has recurrent episodes of non-pruritic swelling of his face, hands and abdomen, once with hoarseness after a dental extraction. Antihistamines, epinephrine and glucocorticoids have had no effect. His father has similar episodes. Which laboratory pattern is expected between attacks?",
     "questionImage": null,
     "options": [
+      "Normal C4, high tryptase",
       "Low C3, C3 nephritic factor",
-      "Normal complement, eosinophilia",
       "Low C4, low C1 inhibitor",
-      "Normal C4, high tryptase"
+      "Normal complement, eosinophilia"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -4388,12 +4388,12 @@
     "question": "A 14-year-old girl has had a second episode of meningococcal meningitis. Immunoglobulin levels, C3, C4 and neutrophil function are normal, but CH50 is essentially undetectable. Which defect is most likely?",
     "questionImage": null,
     "options": [
-      "C2 or C4 deficiency",
-      "C5 to C9 deficiency",
+      "C1 inhibitor deficiency",
       "C3 deficiency",
-      "C1 inhibitor deficiency"
+      "C5 to C9 deficiency",
+      "C2 or C4 deficiency"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "MAC (C5-C9) deficiency: Neisseria\n\nWhy the other choices are incorrect:\nB: C3: pyogenic, low C3\nC: C1-INH: angioedema\nD: C2/C4: lupus-like",
       "images": []
@@ -4414,12 +4414,12 @@
     "question": "A 6-year-old girl with recurrent sinusitis, giardiasis and celiac disease develops urticaria, wheeze and hypotension minutes after starting a red blood cell transfusion. Serum IgA is under 7 mg/dL, with normal IgG and IgM. What is the best precaution for future transfusions?",
     "questionImage": null,
     "options": [
-      "Steroid and antihistamine premedication",
       "Leukoreduced red cells",
-      "IVIG before transfusion",
-      "Washed red cells"
+      "Washed red cells",
+      "Steroid and antihistamine premedication",
+      "IVIG before transfusion"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "IgA deficiency: washed cells\n\nWhy the other choices are incorrect:\nB: Premeds: unreliable\nC: Leukoreduction: IgA stays\nD: IVIG: contains IgA",
       "images": []
@@ -4440,12 +4440,12 @@
     "question": "A 9-year-old boy in a coastal city has year-round nasal itching, sneezing and clear rhinorrhea, worse at night and when bedding is changed. He rubs his nose upward, and has pale boggy nasal turbinates and infraorbital darkening. Symptoms occur most days and disturb his sleep. What is the best initial maintenance therapy?",
     "questionImage": null,
     "options": [
-      "Topical oxymetazoline",
       "Oral montelukast alone",
       "Intranasal corticosteroid",
-      "Oral first-generation antihistamine"
+      "Oral first-generation antihistamine",
+      "Topical oxymetazoline"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Nasal steroid: best for persistent rhinitis\n\nWhy the other choices are incorrect:\nB: Sedating: not first line\nC: Decongestant: rebound\nD: Montelukast: weaker",
       "images": []
@@ -4466,12 +4466,12 @@
     "question": "A 6-month-old girl has an itchy, weeping, erythematous eruption on the cheeks and extensor limbs. Her father has asthma and her mother has allergic rhinitis. Skin is dry, and her serum IgE is elevated. Loss of function in which gene is most strongly associated with this condition?",
     "questionImage": null,
     "options": [
-      "SERPING1",
       "FLG",
       "FOXP3",
+      "SERPING1",
       "CD40LG"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Filaggrin: skin barrier\n\nWhy the other choices are incorrect:\nB: FOXP3: IPEX\nC: CD40LG: hyper-IgM\nD: SERPING1: angioedema",
       "images": []
@@ -4492,8 +4492,8 @@
     "question": "A 6-year-old boy develops itchy raised wheals that migrate over his trunk and limbs and resolve within hours, 2 days after a cold. He has no lip or tongue swelling, wheeze or vomiting. Which is the most appropriate treatment?",
     "questionImage": null,
     "options": [
-      "IM epinephrine",
       "Oral prednisone",
+      "IM epinephrine",
       "Food-specific IgE panel",
       "Cetirizine"
     ],
@@ -4518,12 +4518,12 @@
     "question": "A 22-year-old woman has recurrent sinusitis and pneumonia since adolescence and chronic giardia diarrhea. IgG and IgA are low, B-cell count is normal, and she made no antibody response to pneumococcal vaccine. Diagnosis?",
     "questionImage": null,
     "options": [
+      "Common variable immunodeficiency",
       "Selective IgA deficiency",
       "Transient hypogammaglobulinemia of infancy",
-      "Common variable immunodeficiency",
       "X-linked agammaglobulinemia"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "CVID: low IgG/IgA, poor vaccine response\n\nWhy the other choices are incorrect:\nB: XLA: boys, no B cells\nC: Selective IgA: IgG normal\nD: Transient: infants only",
       "images": []
@@ -4544,12 +4544,12 @@
     "question": "A 7-month-old with mild, infrequent colds has IgG 150 mg/dL, normal IgA and IgM, normal B-cell count and normal antibody titers after vaccines. What course is expected?",
     "questionImage": null,
     "options": [
+      "Hematopoietic stem cell transplant",
       "Thymic transplant",
-      "Spontaneous recovery by 2 to 4 years",
       "Lifelong IVIG",
-      "Hematopoietic stem cell transplant"
+      "Spontaneous recovery by 2 to 4 years"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Transient hypogammaglobulinemia: self-resolves\n\nWhy the other choices are incorrect:\nB: IVIG: not needed\nC: HSCT: for SCID\nD: Thymus: complete DiGeorge",
       "images": []
@@ -4570,12 +4570,12 @@
     "question": "A 2-year-old boy has Pneumocystis pneumonia and recurrent sinopulmonary infections. IgM is high, IgG and IgA are very low, and B-cell number is normal. Defect?",
     "questionImage": null,
     "options": [
-      "BTK",
-      "ADA",
+      "CD40 ligand on T cells",
       "WAS protein",
-      "CD40 ligand on T cells"
+      "BTK",
+      "ADA"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "CD40L: no class switching\n\nWhy the other choices are incorrect:\nB: BTK: no B cells\nC: ADA: SCID\nD: WAS: eczema, low platelets",
       "images": []
@@ -4596,12 +4596,12 @@
     "question": "A 1-year-old boy has eczema, petechiae and recurrent otitis. Platelets are 25,000/microL with small platelet volume. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Atopic dermatitis alone",
-      "Hyper-IgE syndrome",
       "Wiskott-Aldrich syndrome",
-      "Immune thrombocytopenia"
+      "Immune thrombocytopenia",
+      "Hyper-IgE syndrome",
+      "Atopic dermatitis alone"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "WAS: eczema, small platelets, infections\n\nWhy the other choices are incorrect:\nB: ITP: large platelets, no eczema\nC: Atopic dermatitis: platelets normal\nD: Hyper-IgE: platelets normal",
       "images": []
@@ -4622,10 +4622,10 @@
     "question": "A newborn has lymphopenia. Flow cytometry: CD3 5% (low), CD19 60% (normal), CD16/56 35% (normal). Which SCID type?",
     "questionImage": null,
     "options": [
-      "T-B-NK- (ADA deficiency)",
+      "T-B+NK- (common gamma chain)",
       "T-B+NK+ (IL-7R alpha deficiency)",
-      "T-B-NK+ (RAG deficiency)",
-      "T-B+NK- (common gamma chain)"
+      "T-B-NK- (ADA deficiency)",
+      "T-B-NK+ (RAG deficiency)"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -4648,8 +4648,8 @@
     "question": "A newborn screening dried blood spot shows undetectable T-cell receptor excision circles (TRECs). Which condition is suspected?",
     "questionImage": null,
     "options": [
-      "X-linked agammaglobulinemia",
       "Chronic granulomatous disease",
+      "X-linked agammaglobulinemia",
       "Hereditary angioedema",
       "Severe combined immunodeficiency"
     ],
@@ -4674,12 +4674,12 @@
     "question": "An 18-month-old drinks 1 liter of cow's milk daily. Hb 7.5 g/dL, MCV 60 fL, RDW 20%, ferritin 5 ng/mL. Best management?",
     "questionImage": null,
     "options": [
+      "Oral iron and limit milk",
       "Vitamin B12 injection",
       "Hemoglobin electrophoresis first",
-      "Oral iron and limit milk",
       "Blood transfusion"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Iron deficiency: iron, cut milk\n\nWhy the other choices are incorrect:\nB: Transfusion: if unstable\nC: B12: macrocytic\nD: Electrophoresis: if no response",
       "images": []
@@ -4700,12 +4700,12 @@
     "question": "A 6-year-old has Hb 9.0 g/dL, RBC 5.8 x10^12/L, MCV 60 fL, normal ferritin. Mentzer index is 10. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Sideroblastic anemia",
       "Beta-thalassemia trait",
+      "Anemia of chronic disease",
       "Iron deficiency",
-      "Anemia of chronic disease"
+      "Sideroblastic anemia"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Mentzer under 13: thalassemia trait\n\nWhy the other choices are incorrect:\nB: Iron deficiency: Mentzer over 13\nC: ACD: ferritin high\nD: Sideroblastic: ringed sideroblasts",
       "images": []
@@ -4726,12 +4726,12 @@
     "question": "A 9-year-old with juvenile arthritis has Hb 9.5, MCV 78, serum iron 25 (low), TIBC 200 (low), ferritin 300 (high). Diagnosis?",
     "questionImage": null,
     "options": [
-      "Iron deficiency anemia",
       "Beta-thalassemia trait",
+      "Anemia of chronic disease",
       "Lead poisoning",
-      "Anemia of chronic disease"
+      "Iron deficiency anemia"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Low TIBC, high ferritin: inflammation\n\nWhy the other choices are incorrect:\nB: Iron deficiency: TIBC high\nC: Thal trait: iron normal\nD: Lead: stippling",
       "images": []
@@ -4752,12 +4752,12 @@
     "question": "A 9-month-old has pallor, hepatosplenomegaly, Hb 5 g/dL, MCV 55 fL, target cells, nucleated red cells and HbF 90% with no HbA. Diagnosis?",
     "questionImage": null,
     "options": [
+      "Alpha-thalassemia trait",
       "Hemoglobin H disease",
       "Sickle cell disease",
-      "Beta-thalassemia major",
-      "Alpha-thalassemia trait"
+      "Beta-thalassemia major"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "No HbA: beta-zero homozygote\n\nWhy the other choices are incorrect:\nB: Alpha trait: mild, no anemia\nC: HbH: milder, HbA present\nD: Sickle: sickled cells",
       "images": []
@@ -4778,12 +4778,12 @@
     "question": "A stillborn at 32 weeks has hydrops fetalis and 90% Hb Barts. Both parents, of Southeast Asian descent, have microcytosis. Fetal genotype?",
     "questionImage": null,
     "options": [
+      "Two alpha-gene deletion in cis",
       "Homozygous beta-zero",
-      "Four alpha-gene deletion",
       "Three alpha-gene deletion",
-      "Two alpha-gene deletion in cis"
+      "Four alpha-gene deletion"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "No alpha chains: gamma-4 (Barts)\n\nWhy the other choices are incorrect:\nB: Three: HbH disease\nC: Two: trait\nD: Beta-zero: not hydrops",
       "images": []
@@ -4804,12 +4804,12 @@
     "question": "A 9-month-old with sickle cell anemia has painful swelling of the hands and feet. Which prophylaxis is most important?",
     "questionImage": null,
     "options": [
-      "Iron supplementation",
       "Splenectomy",
-      "Aspirin",
-      "Penicillin"
+      "Penicillin",
+      "Iron supplementation",
+      "Aspirin"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Functional asplenia: penicillin to age 5\n\nWhy the other choices are incorrect:\nB: Iron: overload risk\nC: Splenectomy: not prophylaxis\nD: Aspirin: no role",
       "images": []
@@ -4830,12 +4830,12 @@
     "question": "A 6-year-old with sickle cell disease has fever, chest pain and a new infiltrate. SpO2 is 88%. Best management?",
     "questionImage": null,
     "options": [
-      "Diuretics",
       "Aspirin",
-      "Antibiotics, oxygen and transfusion",
-      "Observation"
+      "Observation",
+      "Diuretics",
+      "Antibiotics, oxygen and transfusion"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Acute chest: antibiotics, oxygen, transfuse\n\nWhy the other choices are incorrect:\nB: Observation: dangerous\nC: Diuretics: not cardiac\nD: Aspirin: no role",
       "images": []
@@ -4856,12 +4856,12 @@
     "question": "A 5-year-old with sickle cell anemia has transcranial Doppler velocity above 200 cm/s on two studies. Next step?",
     "questionImage": null,
     "options": [
-      "Splenectomy",
-      "Chronic transfusion program",
       "Aspirin prophylaxis",
-      "Repeat screening in 5 years"
+      "Repeat screening in 5 years",
+      "Chronic transfusion program",
+      "Splenectomy"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "High TCD: transfuse to prevent stroke\n\nWhy the other choices are incorrect:\nB: Aspirin: no proof\nC: Repeat later: stroke risk\nD: Splenectomy: no role",
       "images": []
@@ -4884,10 +4884,10 @@
     "options": [
       "Hemoglobin electrophoresis",
       "G6PD assay",
-      "Direct Coombs test",
-      "Eosin-5-maleimide binding"
+      "Eosin-5-maleimide binding",
+      "Direct Coombs test"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Band 3 dye binding: low in HS\n\nWhy the other choices are incorrect:\nB: Electrophoresis: hemoglobinopathy\nC: G6PD: oxidant hemolysis\nD: Coombs: already negative",
       "images": []
@@ -4908,12 +4908,12 @@
     "question": "A 4-year-old boy passes dark urine after eating fava beans. Which finding on supravital stain supports the diagnosis?",
     "questionImage": null,
     "options": [
-      "Basophilic stippling",
       "Schistocytes",
       "Heinz bodies",
+      "Basophilic stippling",
       "Howell-Jolly bodies"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "G6PD: denatured hemoglobin\n\nWhy the other choices are incorrect:\nB: Howell-Jolly: asplenia\nC: Stippling: lead, thalassemia\nD: Schistocytes: MAHA",
       "images": []
@@ -4934,10 +4934,10 @@
     "question": "A mother with blood group O delivers an infant with group A. The infant is jaundiced at 12 hours, with spherocytes and a weakly positive direct Coombs test. Cause?",
     "questionImage": null,
     "options": [
-      "Physiologic jaundice",
+      "G6PD deficiency",
       "ABO incompatibility",
       "Rh incompatibility",
-      "G6PD deficiency"
+      "Physiologic jaundice"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -4960,9 +4960,9 @@
     "question": "An Rh-negative mother with no antibodies delivers an Rh-positive infant. Which measure prevents sensitization?",
     "questionImage": null,
     "options": [
-      "Maternal corticosteroids",
       "Maternal phototherapy",
       "Infant iron supplement",
+      "Maternal corticosteroids",
       "Anti-D immunoglobulin within 72 hours"
     ],
     "correctAnswer": 3,
@@ -4986,12 +4986,12 @@
     "question": "An 8-year-old has jaundice and Hb 5 g/dL two weeks after a viral illness. Direct Coombs is positive for IgG. First-line treatment?",
     "questionImage": null,
     "options": [
-      "Rituximab",
-      "Oral iron",
       "Corticosteroids",
+      "Oral iron",
+      "Rituximab",
       "Splenectomy"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Warm AIHA: steroids first\n\nWhy the other choices are incorrect:\nB: Splenectomy: refractory\nC: Rituximab: second line\nD: Iron: no role",
       "images": []
@@ -5012,12 +5012,12 @@
     "question": "A 10-month-old fed only goat's milk has Hb 6 g/dL, MCV 110 fL and hypersegmented neutrophils. Most likely deficiency?",
     "questionImage": null,
     "options": [
-      "Vitamin K",
-      "Folate",
       "Iron",
-      "Vitamin B12"
+      "Vitamin B12",
+      "Folate",
+      "Vitamin K"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Goat's milk: low folate\n\nWhy the other choices are incorrect:\nB: Iron: microcytic\nC: B12: less likely here\nD: Vitamin K: bleeding",
       "images": []
@@ -5038,12 +5038,12 @@
     "question": "A 6-year-old with short stature, cafe-au-lait spots and absent thumbs has pancytopenia. Which test confirms the diagnosis?",
     "questionImage": null,
     "options": [
-      "Bone marrow aspirate alone",
-      "Hemoglobin electrophoresis",
+      "Chromosome breakage test",
       "Direct Coombs test",
-      "Chromosome breakage test"
+      "Hemoglobin electrophoresis",
+      "Bone marrow aspirate alone"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Fanconi: DNA repair defect\n\nWhy the other choices are incorrect:\nB: Marrow: not specific\nC: Electrophoresis: hemoglobinopathy\nD: Coombs: autoimmune",
       "images": []
@@ -5064,10 +5064,10 @@
     "question": "A 2-month-old with a triphalangeal thumb has Hb 5 g/dL, macrocytosis, low reticulocytes, and normal white cells and platelets. First-line treatment?",
     "questionImage": null,
     "options": [
-      "Vitamin B12",
       "Splenectomy",
+      "Oral iron",
       "Corticosteroids",
-      "Oral iron"
+      "Vitamin B12"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -5090,12 +5090,12 @@
     "question": "A previously healthy 2-year-old has pallor after a viral illness. Hb 6 g/dL, MCV normal, reticulocytes low, white cells and platelets normal. Expected course?",
     "questionImage": null,
     "options": [
-      "Chronic transfusion",
       "Spontaneous recovery",
+      "Chronic transfusion",
       "Corticosteroids",
       "Stem cell transplant"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Transient erythroblastopenia: self-limited\n\nWhy the other choices are incorrect:\nB: Steroids: not needed\nC: HSCT: not needed\nD: Chronic transfusion: not needed",
       "images": []
@@ -5116,9 +5116,9 @@
     "question": "A 4-year-old has petechiae and bruising two weeks after a viral illness. Platelets 12,000/microL, no mucosal bleeding, otherwise well, normal smear. Management?",
     "questionImage": null,
     "options": [
-      "Platelet transfusion",
       "Splenectomy",
       "Chemotherapy",
+      "Platelet transfusion",
       "Observation"
     ],
     "correctAnswer": 3,
@@ -5142,10 +5142,10 @@
     "question": "A 9-month-old boy has a swollen painful knee after a minor fall. aPTT is prolonged, PT and platelets normal, factor VIII is 3%. Treatment?",
     "questionImage": null,
     "options": [
-      "Aspirin",
+      "Fresh frozen plasma",
       "Vitamin K",
       "Factor VIII concentrate",
-      "Fresh frozen plasma"
+      "Aspirin"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -5170,8 +5170,8 @@
     "options": [
       "Factor VII",
       "Factor IX",
-      "Factor VIII",
-      "Factor XI"
+      "Factor XI",
+      "Factor VIII"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -5194,12 +5194,12 @@
     "question": "A 13-year-old girl has heavy menses and frequent nosebleeds. Bleeding time is prolonged, aPTT mildly prolonged, platelets normal. Initial therapy for mild disease?",
     "questionImage": null,
     "options": [
-      "Factor VIII concentrate",
       "Platelet transfusion",
-      "Vitamin K",
-      "Desmopressin"
+      "Desmopressin",
+      "Factor VIII concentrate",
+      "Vitamin K"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "vWD type 1: desmopressin\n\nWhy the other choices are incorrect:\nB: Factor VIII: severe disease\nC: Platelets: normal count\nD: Vitamin K: no role",
       "images": []
@@ -5221,11 +5221,11 @@
     "questionImage": null,
     "options": [
       "Fresh frozen plasma",
-      "Anti-D immunoglobulin",
       "Intramuscular vitamin K at birth",
-      "Oral iron"
+      "Oral iron",
+      "Anti-D immunoglobulin"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Vitamin K deficiency bleeding\n\nWhy the other choices are incorrect:\nB: Iron: no role\nC: FFP: treatment, not prevention\nD: Anti-D: Rh disease",
       "images": []
@@ -5246,12 +5246,12 @@
     "question": "A 3-year-old with meningococcal sepsis has widespread purpura. Which laboratory pattern fits DIC?",
     "questionImage": null,
     "options": [
-      "High fibrinogen",
       "Low fibrinogen, high D-dimer",
       "Low platelets only",
-      "Prolonged aPTT only"
+      "Prolonged aPTT only",
+      "High fibrinogen"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "DIC: consumed factors, fibrin breakdown\n\nWhy the other choices are incorrect:\nB: Platelets only: ITP\nC: aPTT only: hemophilia\nD: Fibrinogen high: inflammation",
       "images": []
@@ -5273,11 +5273,11 @@
     "questionImage": null,
     "options": [
       "Appropriate hemolysis response",
-      "Acute blood loss response",
+      "Inadequate marrow response",
       "Normal erythropoiesis",
-      "Inadequate marrow response"
+      "Acute blood loss response"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "RPI under 2: hypoproliferative\n\nWhy the other choices are incorrect:\nB: Hemolysis: RPI over 3\nC: Blood loss: RPI up\nD: Normal: no anemia",
       "images": []
@@ -5298,12 +5298,12 @@
     "question": "A 3-year-old has bloody diarrhea followed by pallor and oliguria. Smear shows schistocytes, platelets are 40,000/microL and creatinine is elevated. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Disseminated intravascular coagulation",
+      "Immune thrombocytopenia",
       "Hereditary spherocytosis",
-      "Hemolytic uremic syndrome",
-      "Immune thrombocytopenia"
+      "Disseminated intravascular coagulation",
+      "Hemolytic uremic syndrome"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "STEC: schistocytes, kidney injury\n\nWhy the other choices are incorrect:\nB: ITP: no hemolysis\nC: DIC: PT prolonged\nD: HS: no kidney injury",
       "images": []
@@ -5325,11 +5325,11 @@
     "questionImage": null,
     "options": [
       "Transfusion",
+      "Iron alone",
       "Succimer chelation",
-      "Observation only",
-      "Iron alone"
+      "Observation only"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Lead above 45: chelate\n\nWhy the other choices are incorrect:\nB: Observation: unsafe\nC: Iron alone: not enough\nD: Transfusion: no role",
       "images": []
@@ -5350,12 +5350,12 @@
     "question": "A 4-month-old fed well-water formula is cyanotic with SpO2 85% unresponsive to oxygen. Blood is chocolate-brown and PaO2 is normal. Treatment?",
     "questionImage": null,
     "options": [
-      "Hyperbaric oxygen",
-      "Exchange transfusion first",
+      "Methylene blue",
       "Hydroxocobalamin",
-      "Methylene blue"
+      "Hyperbaric oxygen",
+      "Exchange transfusion first"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Methemoglobinemia: methylene blue\n\nWhy the other choices are incorrect:\nB: Hyperbaric: not needed\nC: Exchange: last resort\nD: Hydroxocobalamin: cyanide",
       "images": []
@@ -5377,11 +5377,11 @@
     "questionImage": null,
     "options": [
       "Burkitt lymphoma",
-      "Aplastic anemia",
       "Precursor B-cell acute lymphoblastic leukemia",
-      "Acute myeloid leukemia"
+      "Acute myeloid leukemia",
+      "Aplastic anemia"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "TdT, CD10: precursor B-ALL\n\nWhy the other choices are incorrect:\nB: AML: MPO positive\nC: Burkitt: mature B cells\nD: Aplastic: marrow empty",
       "images": []
@@ -5402,12 +5402,12 @@
     "question": "Which cytogenetic finding in childhood B-ALL carries the worst prognosis?",
     "questionImage": null,
     "options": [
+      "Hyperdiploidy",
       "Age 4 years at diagnosis",
       "t(9;22) Philadelphia chromosome",
-      "t(12;21) ETV6-RUNX1",
-      "Hyperdiploidy"
+      "t(12;21) ETV6-RUNX1"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Philadelphia: poor risk\n\nWhy the other choices are incorrect:\nB: t(12;21): favorable\nC: Hyperdiploidy: favorable\nD: Age 1 to 10: favorable",
       "images": []
@@ -5428,12 +5428,12 @@
     "question": "An 8-year-old with T-cell ALL and a mediastinal mass starts chemotherapy and develops potassium 6.8, phosphate 9, calcium 6.5 and uric acid 14 mg/dL. Which agent most rapidly lowers uric acid?",
     "questionImage": null,
     "options": [
-      "Allopurinol",
-      "Probenecid",
       "Furosemide",
-      "Rasburicase"
+      "Rasburicase",
+      "Allopurinol",
+      "Probenecid"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Urate oxidase: breaks down uric acid\n\nWhy the other choices are incorrect:\nB: Allopurinol: prevents formation only\nC: Probenecid: not effective\nD: Furosemide: not first-line",
       "images": []
@@ -5454,12 +5454,12 @@
     "question": "A child with ALL in remission relapses at sites where chemotherapy penetrates poorly. Which are the classic sanctuary sites?",
     "questionImage": null,
     "options": [
-      "Kidney and bladder",
-      "Lung and pleura",
       "Central nervous system and testes",
-      "Spleen and liver"
+      "Lung and pleura",
+      "Spleen and liver",
+      "Kidney and bladder"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Blood barriers: CNS and testes\n\nWhy the other choices are incorrect:\nB: Spleen, liver: reached\nC: Kidney, bladder: reached\nD: Lung, pleura: reached",
       "images": []
@@ -5480,12 +5480,12 @@
     "question": "An 18-month-old with Down syndrome has pancytopenia and blasts with platelet-type markers (CD41, CD61). Most likely diagnosis?",
     "questionImage": null,
     "options": [
-      "T-cell ALL",
-      "Acute megakaryoblastic leukemia",
+      "Chronic myeloid leukemia",
       "Precursor B-cell ALL",
-      "Chronic myeloid leukemia"
+      "T-cell ALL",
+      "Acute megakaryoblastic leukemia"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Down under 3 years: AML-M7\n\nWhy the other choices are incorrect:\nB: B-ALL: more common after age 3\nC: CML: rare in toddlers\nD: T-ALL: not platelet markers",
       "images": []
@@ -5507,8 +5507,8 @@
     "questionImage": null,
     "options": [
       "Imatinib",
-      "Rituximab",
       "Methotrexate alone",
+      "Rituximab",
       "ATRA plus arsenic trioxide"
     ],
     "correctAnswer": 3,
@@ -5532,12 +5532,12 @@
     "question": "A 15-year-old has splenomegaly, WBC 200,000/microL with full myeloid maturation, low leukocyte alkaline phosphatase and t(9;22). Targeted therapy?",
     "questionImage": null,
     "options": [
-      "Rituximab",
       "Asparaginase",
-      "Imatinib",
-      "ATRA"
+      "Rituximab",
+      "ATRA",
+      "Imatinib"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "BCR-ABL: tyrosine kinase inhibitor\n\nWhy the other choices are incorrect:\nB: ATRA: APL\nC: Rituximab: CD20\nD: Asparaginase: ALL",
       "images": []
@@ -5558,12 +5558,12 @@
     "question": "A 14-year-old has painless cervical nodes, fever and weight loss. Biopsy shows binucleate cells with owl-eye nucleoli. Which markers are expected?",
     "questionImage": null,
     "options": [
-      "CD34 and MPO",
       "CD15 and CD30",
       "CD20 and CD3",
-      "CD10 and TdT"
+      "CD10 and TdT",
+      "CD34 and MPO"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Reed-Sternberg: CD15+, CD30+\n\nWhy the other choices are incorrect:\nB: CD20, CD3: not RS cells\nC: CD10, TdT: lymphoblasts\nD: CD34, MPO: myeloblasts",
       "images": []
@@ -5585,11 +5585,11 @@
     "questionImage": null,
     "options": [
       "BCL2",
+      "MYC",
       "ALK",
-      "BCR-ABL",
-      "MYC"
+      "BCR-ABL"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Burkitt: MYC and IgH\n\nWhy the other choices are incorrect:\nB: BCL2: follicular\nC: ALK: anaplastic large cell\nD: BCR-ABL: CML",
       "images": []
@@ -5610,12 +5610,12 @@
     "question": "A 12-year-old has cough, orthopnea and facial swelling, with a large anterior mediastinal mass. What is the safest approach to diagnosis?",
     "questionImage": null,
     "options": [
-      "Radiotherapy before any tissue",
       "Wait for tumor markers",
-      "Biopsy under local anesthesia, avoiding general anesthesia",
-      "Intubate and perform general anesthesia for biopsy"
+      "Radiotherapy before any tissue",
+      "Intubate and perform general anesthesia for biopsy",
+      "Biopsy under local anesthesia, avoiding general anesthesia"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Airway collapse risk with sedation\n\nWhy the other choices are incorrect:\nB: Intubation: collapse risk\nC: Radiotherapy first: loses diagnosis\nD: Markers: delay",
       "images": []
@@ -5636,10 +5636,10 @@
     "question": "A 6-year-old has morning headaches, vomiting and ataxia. MRI shows a midline cerebellar vermis mass. Biopsy shows small blue cells with Homer Wright rosettes. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Craniopharyngioma",
+      "Ependymoma",
       "Medulloblastoma",
-      "Pilocytic astrocytoma",
-      "Ependymoma"
+      "Craniopharyngioma",
+      "Pilocytic astrocytoma"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -5662,12 +5662,12 @@
     "question": "An 8-year-old has a cystic cerebellar hemisphere mass with an enhancing mural nodule. Which histologic feature is expected?",
     "questionImage": null,
     "options": [
-      "Homer Wright rosettes",
       "Perivascular pseudorosettes",
-      "Psammoma bodies",
-      "Rosenthal fibers"
+      "Rosenthal fibers",
+      "Homer Wright rosettes",
+      "Psammoma bodies"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Pilocytic astrocytoma: Rosenthal fibers\n\nWhy the other choices are incorrect:\nB: Homer Wright: medulloblastoma\nC: Pseudorosettes: ependymoma\nD: Psammoma: meningioma",
       "images": []
@@ -5688,12 +5688,12 @@
     "question": "A 10-year-old has headaches, bitemporal hemianopia and growth failure. CT shows a calcified cystic suprasellar mass. From which tissue does it arise?",
     "questionImage": null,
     "options": [
-      "Pineal parenchyma",
+      "Neural crest",
       "Arachnoid cap cells",
-      "Rathke pouch remnants",
-      "Neural crest"
+      "Pineal parenchyma",
+      "Rathke pouch remnants"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Craniopharyngioma: Rathke pouch\n\nWhy the other choices are incorrect:\nB: Neural crest: other tumors\nC: Pineal: germinoma\nD: Arachnoid: meningioma",
       "images": []
@@ -5716,8 +5716,8 @@
     "options": [
       "Craniopharyngioma",
       "Diffuse intrinsic pontine glioma",
-      "Medulloblastoma",
-      "Ependymoma"
+      "Ependymoma",
+      "Medulloblastoma"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -5741,11 +5741,11 @@
     "questionImage": null,
     "options": [
       "Serum AFP",
+      "Urine VMA and HVA",
       "Serum beta-hCG",
-      "Urine 5-HIAA",
-      "Urine VMA and HVA"
+      "Urine 5-HIAA"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Neuroblastoma: catecholamine metabolites\n\nWhy the other choices are incorrect:\nB: AFP: hepatoblastoma, yolk sac\nC: hCG: germ cell\nD: 5-HIAA: carcinoid",
       "images": []
@@ -5766,12 +5766,12 @@
     "question": "Which finding in neuroblastoma indicates the worst prognosis?",
     "questionImage": null,
     "options": [
-      "Stage 4S disease",
-      "High TrkA expression",
       "MYCN amplification",
-      "Age under 1 year"
+      "High TrkA expression",
+      "Age under 1 year",
+      "Stage 4S disease"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "MYCN: aggressive disease\n\nWhy the other choices are incorrect:\nB: Under 1 year: favorable\nC: Stage 4S: regresses\nD: TrkA: favorable",
       "images": []
@@ -5792,12 +5792,12 @@
     "question": "A 3-year-old has an asymptomatic flank mass that does not cross the midline, with hypertension and hematuria. What is the next step?",
     "questionImage": null,
     "options": [
-      "Observation",
-      "Imaging, then nephrectomy",
+      "Repeated deep palpation",
       "Percutaneous biopsy",
-      "Repeated deep palpation"
+      "Observation",
+      "Imaging, then nephrectomy"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Wilms: biopsy risks tumor spill\n\nWhy the other choices are incorrect:\nB: Biopsy: upstages\nC: Palpation: rupture risk\nD: Observation: delay",
       "images": []
@@ -5819,11 +5819,11 @@
     "questionImage": null,
     "options": [
       "Neuroblastoma",
-      "Hepatoblastoma",
       "Retinoblastoma",
-      "Wilms tumor"
+      "Wilms tumor",
+      "Hepatoblastoma"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "WAGR: WT1 deletion\n\nWhy the other choices are incorrect:\nB: Neuroblastoma: MYCN\nC: Hepatoblastoma: Beckwith-Wiedemann\nD: Retinoblastoma: RB1",
       "images": []
@@ -5844,12 +5844,12 @@
     "question": "A 4-year-old has proptosis from an orbital mass. Biopsy shows small round blue cells positive for desmin and myogenin. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Orbital cellulitis",
       "Metastatic neuroblastoma",
-      "Embryonal rhabdomyosarcoma",
-      "Retinoblastoma"
+      "Orbital cellulitis",
+      "Retinoblastoma",
+      "Embryonal rhabdomyosarcoma"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Desmin, myogenin: skeletal muscle\n\nWhy the other choices are incorrect:\nB: Retinoblastoma: leukocoria\nC: Cellulitis: infection\nD: Neuroblastoma: catecholamines",
       "images": []
@@ -5872,8 +5872,8 @@
     "options": [
       "Punched-out lytic lesions",
       "Sunburst periosteal reaction with Codman triangle",
-      "Onion-skin lamellar reaction",
-      "Soap-bubble lesion"
+      "Soap-bubble lesion",
+      "Onion-skin lamellar reaction"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -5896,9 +5896,9 @@
     "question": "A 12-year-old has femoral shaft pain, fever and an onion-skin periosteal reaction. Biopsy shows small round blue cells. Which translocation is expected?",
     "questionImage": null,
     "options": [
+      "t(9;22) BCR-ABL",
       "t(2;13) PAX3-FOXO1",
       "t(8;14) MYC-IGH",
-      "t(9;22) BCR-ABL",
       "t(11;22) EWSR1-FLI1"
     ],
     "correctAnswer": 3,
@@ -5923,11 +5923,11 @@
     "questionImage": null,
     "options": [
       "LDH only",
-      "Urine VMA",
       "Alpha-fetoprotein",
+      "Urine VMA",
       "Beta-hCG"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Yolk sac element: AFP\n\nWhy the other choices are incorrect:\nB: hCG: choriocarcinoma\nC: LDH: nonspecific\nD: VMA: neuroblastoma",
       "images": []
@@ -5950,8 +5950,8 @@
     "options": [
       "Humidified mist alone",
       "Single-dose dexamethasone",
-      "Oral amoxicillin",
-      "Codeine cough suppressant"
+      "Codeine cough suppressant",
+      "Oral amoxicillin"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -5974,12 +5974,12 @@
     "question": "What is the most common cause of croup?",
     "questionImage": null,
     "options": [
+      "Parainfluenza virus",
       "Respiratory syncytial virus",
-      "Haemophilus influenzae type b",
       "Corynebacterium diphtheriae",
-      "Parainfluenza virus"
+      "Haemophilus influenzae type b"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Parainfluenza types 1 and 2\n\nWhy the other choices are incorrect:\nB: RSV: bronchiolitis\nC: Hib: epiglottitis\nD: Diphtheria: rare, vaccine",
       "images": []
@@ -6002,10 +6002,10 @@
     "options": [
       "Lateral neck X-ray first",
       "Intramuscular steroids",
-      "Secure the airway with an experienced team",
-      "Throat swab for culture"
+      "Throat swab for culture",
+      "Secure the airway with an experienced team"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Epiglottitis: airway first\n\nWhy the other choices are incorrect:\nB: Swab: may obstruct\nC: X-ray: delays airway\nD: Steroids: not enough",
       "images": []
@@ -6026,10 +6026,10 @@
     "question": "A 2-year-old had sudden choking while eating peanuts, then unilateral wheeze. X-ray shows hyperinflation of the right lung on expiration. Next step?",
     "questionImage": null,
     "options": [
-      "Observation",
-      "Rigid bronchoscopy",
       "Bronchodilator trial",
-      "Oral antibiotics"
+      "Rigid bronchoscopy",
+      "Oral antibiotics",
+      "Observation"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6052,12 +6052,12 @@
     "question": "A child with croup has high fever, toxic appearance and thick purulent tracheal secretions, with no response to steroids. Most likely organism?",
     "questionImage": null,
     "options": [
-      "Parainfluenza virus alone",
       "Haemophilus influenzae type b",
-      "Respiratory syncytial virus",
-      "Staphylococcus aureus"
+      "Staphylococcus aureus",
+      "Parainfluenza virus alone",
+      "Respiratory syncytial virus"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Bacterial tracheitis: S. aureus\n\nWhy the other choices are incorrect:\nB: Parainfluenza: viral croup\nC: Hib: epiglottitis\nD: RSV: bronchiolitis",
       "images": []
@@ -6078,12 +6078,12 @@
     "question": "A 3-year-old has fever, neck stiffness, refusal to swallow and drooling. Lateral neck X-ray shows widened prevertebral space. Diagnosis?",
     "questionImage": null,
     "options": [
+      "Retropharyngeal abscess",
       "Croup",
       "Foreign body ingestion",
-      "Retropharyngeal abscess",
       "Epiglottitis"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Widened prevertebral space\n\nWhy the other choices are incorrect:\nB: Epiglottitis: thumb sign\nC: Croup: steeple sign\nD: Foreign body: radiopaque or history",
       "images": []
@@ -6104,12 +6104,12 @@
     "question": "A thriving 2-month-old has inspiratory stridor that is worse when supine or crying and better prone. Management?",
     "questionImage": null,
     "options": [
-      "Immediate surgery",
-      "Reassurance",
+      "Systemic steroids",
       "Tracheostomy",
-      "Systemic steroids"
+      "Reassurance",
+      "Immediate surgery"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Laryngomalacia: resolves by 12-18 months\n\nWhy the other choices are incorrect:\nB: Tracheostomy: severe only\nC: Steroids: no role\nD: Surgery: only if severe",
       "images": []
@@ -6130,8 +6130,8 @@
     "question": "A 6-month-old in December has rhinorrhea, wheeze, retractions and hyperinflation on chest X-ray. Which management is appropriate?",
     "questionImage": null,
     "options": [
-      "Routine nebulized salbutamol",
       "Systemic corticosteroids",
+      "Routine nebulized salbutamol",
       "Antibiotics",
       "Oxygen, hydration and suctioning"
     ],
@@ -6156,12 +6156,12 @@
     "question": "A former 28-week premature infant still needs supplemental oxygen at 36 weeks postmenstrual age. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Transient tachypnea of the newborn",
-      "Pulmonary hypoplasia",
+      "Respiratory distress syndrome",
       "Bronchopulmonary dysplasia",
-      "Respiratory distress syndrome"
+      "Transient tachypnea of the newborn",
+      "Pulmonary hypoplasia"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Oxygen at 36 weeks: BPD\n\nWhy the other choices are incorrect:\nB: RDS: acute, early\nC: TTN: resolves in days\nD: Hypoplasia: present at birth",
       "images": []
@@ -6182,12 +6182,12 @@
     "question": "A 30-week premature infant has grunting and retractions at 2 hours. Chest X-ray shows ground-glass opacities with air bronchograms. Cause?",
     "questionImage": null,
     "options": [
-      "Group B streptococcal pneumonia",
       "Surfactant deficiency",
+      "Meconium aspiration",
       "Retained fetal lung fluid",
-      "Meconium aspiration"
+      "Group B streptococcal pneumonia"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Immature type II pneumocytes\n\nWhy the other choices are incorrect:\nB: Fluid retention: TTN\nC: Meconium: post-term\nD: GBS: may mimic, but term",
       "images": []
@@ -6208,12 +6208,12 @@
     "question": "A term infant born by cesarean section is tachypneic at 2 hours. X-ray shows fluid in the fissures and perihilar streaking. Symptoms resolve in 48 hours. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Respiratory distress syndrome",
+      "Transient tachypnea of the newborn",
       "Meconium aspiration syndrome",
-      "Neonatal pneumonia",
-      "Transient tachypnea of the newborn"
+      "Respiratory distress syndrome",
+      "Neonatal pneumonia"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Retained lung fluid: self-limited\n\nWhy the other choices are incorrect:\nB: RDS: preterm\nC: Meconium: stained fluid\nD: Pneumonia: sepsis signs",
       "images": []
@@ -6234,12 +6234,12 @@
     "question": "A post-term infant with meconium-stained fluid is cyanotic. SpO2 is higher in the right hand than the foot, and lung fields are clear. Best treatment?",
     "questionImage": null,
     "options": [
-      "Surfactant only",
       "Digoxin",
-      "Inhaled nitric oxide",
-      "Prostaglandin E1"
+      "Prostaglandin E1",
+      "Surfactant only",
+      "Inhaled nitric oxide"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "PPHN: pulmonary vasodilator\n\nWhy the other choices are incorrect:\nB: PGE1: ductal-dependent lesions\nC: Surfactant: lung disease\nD: Digoxin: heart failure",
       "images": []
@@ -6261,11 +6261,11 @@
     "questionImage": null,
     "options": [
       "Chest CT",
-      "Sweat chloride test",
       "Serum IgE",
-      "Hemoglobin electrophoresis"
+      "Hemoglobin electrophoresis",
+      "Sweat chloride test"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Cystic fibrosis: sweat chloride over 60\n\nWhy the other choices are incorrect:\nB: IgE: allergy\nC: Electrophoresis: hemoglobin\nD: CT: not diagnostic",
       "images": []
@@ -6286,9 +6286,9 @@
     "question": "Which CFTR mutation is the most common worldwide?",
     "questionImage": null,
     "options": [
+      "R117H",
       "G551D",
       "W1282X",
-      "R117H",
       "F508del"
     ],
     "correctAnswer": 3,
@@ -6313,11 +6313,11 @@
     "questionImage": null,
     "options": [
       "Streptococcus pyogenes",
-      "Escherichia coli",
       "Pseudomonas aeruginosa",
+      "Escherichia coli",
       "Haemophilus influenzae type b"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Mucoid Pseudomonas in older CF\n\nWhy the other choices are incorrect:\nB: Hib: vaccine-preventable\nC: Strep pyogenes: pharyngitis\nD: E. coli: not typical",
       "images": []
@@ -6338,9 +6338,9 @@
     "question": "A 5-month-old with cystic fibrosis in hot weather has sodium 125, chloride 85, potassium 3.0 mEq/L. Which acid-base disorder is expected?",
     "questionImage": null,
     "options": [
-      "Respiratory acidosis",
-      "Hypochloremic metabolic alkalosis",
       "Hyperchloremic metabolic acidosis",
+      "Hypochloremic metabolic alkalosis",
+      "Respiratory acidosis",
       "Respiratory alkalosis"
     ],
     "correctAnswer": 1,
@@ -6364,12 +6364,12 @@
     "question": "A tall, thin 16-year-old has sudden pleuritic chest pain and dyspnea. Exam shows hyperresonance and absent breath sounds on the left. X-ray shows a 40% pneumothorax. Management?",
     "questionImage": null,
     "options": [
-      "Observation only",
       "Thoracotomy",
       "Antibiotics",
-      "Needle aspiration or chest tube"
+      "Needle aspiration or chest tube",
+      "Observation only"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Large symptomatic: drain\n\nWhy the other choices are incorrect:\nB: Observation: small only\nC: Thoracotomy: recurrent\nD: Antibiotics: no role",
       "images": []
@@ -6390,12 +6390,12 @@
     "question": "A trauma patient has hypotension, distended neck veins, tracheal deviation and absent breath sounds on one side. Immediate action?",
     "questionImage": null,
     "options": [
-      "Chest CT",
-      "Endotracheal intubation first",
+      "Chest X-ray first",
       "Needle decompression",
-      "Chest X-ray first"
+      "Chest CT",
+      "Endotracheal intubation first"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Tension pneumothorax: decompress\n\nWhy the other choices are incorrect:\nB: X-ray: delays\nC: CT: delays\nD: Intubation: worsens",
       "images": []
@@ -6417,11 +6417,11 @@
     "questionImage": null,
     "options": [
       "Repeated needle thoracentesis only",
-      "Chest tube drainage with antibiotics",
+      "Diuretics",
       "Antibiotics alone",
-      "Diuretics"
+      "Chest tube drainage with antibiotics"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Empyema: drain\n\nWhy the other choices are incorrect:\nB: Antibiotics alone: fails\nC: Diuretics: not cardiac\nD: Needle only: loculates",
       "images": []
@@ -6442,12 +6442,12 @@
     "question": "Which pleural fluid finding indicates an exudate?",
     "questionImage": null,
     "options": [
+      "Pleural-to-serum protein ratio above 0.5",
       "Pleural LDH below 200 U/L",
-      "Pleural-to-serum LDH ratio below 0.6",
       "Fluid pH of 7.6",
-      "Pleural-to-serum protein ratio above 0.5"
+      "Pleural-to-serum LDH ratio below 0.6"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Light criteria: protein over 0.5\n\nWhy the other choices are incorrect:\nB: LDH low: transudate\nC: LDH ratio low: transudate\nD: pH 7.6: transudate",
       "images": []
@@ -6468,12 +6468,12 @@
     "question": "Which is the most common congenital chest wall deformity?",
     "questionImage": null,
     "options": [
-      "Poland syndrome",
-      "Scoliosis",
       "Pectus excavatum",
-      "Pectus carinatum"
+      "Pectus carinatum",
+      "Scoliosis",
+      "Poland syndrome"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Pectus excavatum: sunken sternum\n\nWhy the other choices are incorrect:\nB: Carinatum: less common\nC: Poland: rare\nD: Scoliosis: spine",
       "images": []
@@ -6494,12 +6494,12 @@
     "question": "A 7-year-old has recurrent night cough, wheeze with exercise and a family history of atopy. Which test best confirms the diagnosis?",
     "questionImage": null,
     "options": [
+      "Chest CT",
       "Bronchoscopy",
       "Spirometry with bronchodilator response",
-      "Chest CT",
       "Sweat chloride test"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Reversible airflow obstruction\n\nWhy the other choices are incorrect:\nB: CT: not diagnostic\nC: Sweat chloride: CF\nD: Bronchoscopy: invasive",
       "images": []
@@ -6520,12 +6520,12 @@
     "question": "A 9-year-old with asthma has severe dyspnea and retractions. Peak flow is 50% of predicted. First-line treatment?",
     "questionImage": null,
     "options": [
-      "Antibiotics",
+      "Inhaled salbutamol and systemic corticosteroid",
       "Intravenous aminophylline first",
-      "Oral antihistamine",
-      "Inhaled salbutamol and systemic corticosteroid"
+      "Antibiotics",
+      "Oral antihistamine"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Beta agonist plus steroid\n\nWhy the other choices are incorrect:\nB: Antibiotics: viral trigger\nC: Aminophylline: toxic, second line\nD: Antihistamine: no role",
       "images": []
@@ -6546,10 +6546,10 @@
     "question": "A 10-year-old has asthma symptoms more than twice weekly and wakes at night twice monthly. Preferred controller?",
     "questionImage": null,
     "options": [
+      "Oral montelukast alone",
       "Long-acting beta agonist alone",
-      "Daily oral prednisone",
       "Low-dose inhaled corticosteroid",
-      "Oral montelukast alone"
+      "Daily oral prednisone"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6573,11 +6573,11 @@
     "questionImage": null,
     "options": [
       "It shows metabolic compensation",
-      "It signals impending respiratory failure",
       "It is normal and reassuring",
+      "It signals impending respiratory failure",
       "It shows hyperventilation"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Should be low: fatigue\n\nWhy the other choices are incorrect:\nB: Normal: misleading\nC: Hyperventilation: PaCO2 low\nD: Metabolic: not here",
       "images": []
@@ -6599,11 +6599,11 @@
     "questionImage": null,
     "options": [
       "Intravenous ceftriaxone admission",
-      "Azithromycin and chest CT",
+      "Oral amoxicillin at home",
       "Observation without antibiotics",
-      "Oral amoxicillin at home"
+      "Azithromycin and chest CT"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Fast-breathing pneumonia: oral amoxicillin\n\nWhy the other choices are incorrect:\nB: Ceftriaxone: severe cases\nC: Azithromycin, CT: unnecessary\nD: No antibiotics: bacterial risk",
       "images": []
@@ -6624,12 +6624,12 @@
     "question": "A 3-year-old has cough, fever and tachypnea. SpO2 is 97% on room air, there is no chest indrawing or danger sign, and he feeds well. His mother can bring him back for review. How is this classified and managed under the Philippine pCAP guideline?",
     "questionImage": null,
     "options": [
-      "Very severe pCAP (D): ICU admission",
-      "Non-severe pCAP: chest X-ray and macrolide first",
       "Non-severe pCAP (A or B): outpatient oral amoxicillin",
-      "Severe pCAP (C): admit for IV ampicillin"
+      "Non-severe pCAP: chest X-ray and macrolide first",
+      "Severe pCAP (C): admit for IV ampicillin",
+      "Very severe pCAP (D): ICU admission"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "pCAP A or B: outpatient amoxicillin\n\nWhy the other choices are incorrect:\nB: Severe pCAP: needs indrawing, hypoxia\nC: pCAP D: respiratory failure\nD: A or B: no X-ray, amoxicillin first",
       "images": []
@@ -6650,9 +6650,9 @@
     "question": "A 2-year-old with complete Hib vaccination has chest indrawing, SpO2 91% and cannot feed (pCAP C). Which empiric antibiotic is recommended?",
     "questionImage": null,
     "options": [
-      "Ceftriaxone plus vancomycin",
-      "Penicillin G",
       "Ampicillin",
+      "Penicillin G",
+      "Ceftriaxone plus vancomycin",
       "Oral amoxicillin"
     ],
     "correctAnswer": 1,
@@ -6676,12 +6676,12 @@
     "question": "A 14-month-old with chest indrawing and hypoxia (pCAP C) has not completed Hib vaccination. Which empiric antibiotic is recommended?",
     "questionImage": null,
     "options": [
-      "Penicillin G",
-      "Oral amoxicillin",
       "Oral azithromycin",
-      "Ampicillin"
+      "Ampicillin",
+      "Penicillin G",
+      "Oral amoxicillin"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "pCAP C, Hib incomplete: ampicillin\n\nWhy the other choices are incorrect:\nB: Penicillin G: Hib complete\nC: Oral amoxicillin: non-severe only\nD: Azithromycin: not first-line",
       "images": []
@@ -6702,12 +6702,12 @@
     "question": "Which finding in a child with pneumonia indicates severe pCAP requiring admission?",
     "questionImage": null,
     "options": [
+      "Cyanosis",
       "Cough with clear rhinorrhea",
       "Mild tachypnea with normal SpO2",
-      "Cyanosis",
       "Fever alone"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Cyanosis: respiratory failure sign\n\nWhy the other choices are incorrect:\nB: Fever alone: not severity\nC: Rhinorrhea: not severity\nD: Mild tachypnea: non-severe",
       "images": []
@@ -6728,12 +6728,12 @@
     "question": "A 4-year-old with non-severe pCAP is still febrile after 72 hours of oral amoxicillin. What is appropriate?",
     "questionImage": null,
     "options": [
-      "Continue the same dose for two weeks",
-      "Reevaluate and change or add an antibiotic",
+      "Repeat CRP to judge response",
       "Stop all antibiotics",
-      "Repeat CRP to judge response"
+      "Reevaluate and change or add an antibiotic",
+      "Continue the same dose for two weeks"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "No response at 72 hours: reassess\n\nWhy the other choices are incorrect:\nB: Stopping: untreated\nC: CRP: not for response\nD: Same dose: no benefit",
       "images": []
@@ -6754,12 +6754,12 @@
     "question": "A 4-year-old has high fever, chills and lobar consolidation. Most common bacterial cause?",
     "questionImage": null,
     "options": [
-      "Staphylococcus aureus",
-      "Mycoplasma pneumoniae",
+      "Streptococcus pneumoniae",
       "Klebsiella pneumoniae",
-      "Streptococcus pneumoniae"
+      "Mycoplasma pneumoniae",
+      "Staphylococcus aureus"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Pneumococcus: lobar pneumonia\n\nWhy the other choices are incorrect:\nB: S. aureus: post-influenza\nC: Mycoplasma: interstitial\nD: Klebsiella: rare",
       "images": []
@@ -6780,12 +6780,12 @@
     "question": "A 12-year-old has a gradual dry cough, headache and low-grade fever. X-ray shows patchy infiltrates worse than exam findings. Cold agglutinins are positive. Treatment?",
     "questionImage": null,
     "options": [
+      "Amoxicillin",
       "Ceftriaxone",
       "Oseltamivir",
-      "Azithromycin",
-      "Amoxicillin"
+      "Azithromycin"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Mycoplasma: no cell wall\n\nWhy the other choices are incorrect:\nB: Amoxicillin: beta-lactam fails\nC: Ceftriaxone: beta-lactam fails\nD: Oseltamivir: influenza",
       "images": []
@@ -6806,12 +6806,12 @@
     "question": "A child's spirometry shows FVC 55%, FEV1 58%, FEV1/FVC 0.95 and low total lung capacity. Pattern?",
     "questionImage": null,
     "options": [
-      "Mixed",
       "Restrictive",
+      "Normal",
       "Obstructive",
-      "Normal"
+      "Mixed"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Low volumes, high ratio\n\nWhy the other choices are incorrect:\nB: Obstructive: ratio low\nC: Normal: values low\nD: Mixed: ratio low",
       "images": []
@@ -6833,8 +6833,8 @@
     "questionImage": null,
     "options": [
       "Plain chest X-ray",
-      "Sputum culture",
       "Spirometry",
+      "Sputum culture",
       "High-resolution CT"
     ],
     "correctAnswer": 3,
@@ -6858,10 +6858,10 @@
     "question": "Which is the most common congenital heart defect?",
     "questionImage": null,
     "options": [
-      "Patent ductus arteriosus",
       "Tetralogy of Fallot",
+      "Atrial septal defect",
       "Ventricular septal defect",
-      "Atrial septal defect"
+      "Patent ductus arteriosus"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6886,8 +6886,8 @@
     "options": [
       "Indomethacin",
       "Furosemide and caloric support",
-      "Immediate surgery at 1 week",
-      "Prostaglandin E1"
+      "Prostaglandin E1",
+      "Immediate surgery at 1 week"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6911,11 +6911,11 @@
     "questionImage": null,
     "options": [
       "Ventricular septal defect",
+      "Secundum atrial septal defect",
       "Patent ductus arteriosus",
-      "Coarctation of the aorta",
-      "Secundum atrial septal defect"
+      "Coarctation of the aorta"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Fixed split S2: ASD\n\nWhy the other choices are incorrect:\nB: VSD: holosystolic\nC: PDA: continuous murmur\nD: Coarctation: weak femoral pulses",
       "images": []
@@ -6936,12 +6936,12 @@
     "question": "A premature infant has a continuous machinery murmur, bounding pulses and a wide pulse pressure. Which drug promotes closure?",
     "questionImage": null,
     "options": [
-      "Digoxin",
-      "Propranolol",
       "Indomethacin or ibuprofen",
-      "Prostaglandin E1"
+      "Prostaglandin E1",
+      "Propranolol",
+      "Digoxin"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Prostaglandin inhibitors close PDA\n\nWhy the other choices are incorrect:\nB: PGE1: keeps duct open\nC: Digoxin: failure\nD: Propranolol: no effect",
       "images": []
@@ -6962,10 +6962,10 @@
     "question": "Which congenital heart defect is most associated with Down syndrome?",
     "questionImage": null,
     "options": [
-      "Transposition of the great arteries",
+      "Coarctation of the aorta",
       "Atrioventricular septal defect",
-      "Tetralogy of Fallot",
-      "Coarctation of the aorta"
+      "Transposition of the great arteries",
+      "Tetralogy of Fallot"
     ],
     "correctAnswer": 1,
     "rationale": {
@@ -6988,12 +6988,12 @@
     "question": "A 10-day-old collapses with shock, absent femoral pulses and arm blood pressure higher than leg. Immediate treatment?",
     "questionImage": null,
     "options": [
-      "Indomethacin",
-      "Digoxin",
+      "Prostaglandin E1 infusion",
       "Oral beta blocker",
-      "Prostaglandin E1 infusion"
+      "Indomethacin",
+      "Digoxin"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Coarctation: reopen the duct\n\nWhy the other choices are incorrect:\nB: Indomethacin: closes duct\nC: Digoxin: too slow\nD: Beta blocker: worsens shock",
       "images": []
@@ -7015,9 +7015,9 @@
     "questionImage": null,
     "options": [
       "Snowman sign",
-      "Egg-on-a-string heart",
+      "Boot-shaped heart",
       "Rib notching and a 3 sign",
-      "Boot-shaped heart"
+      "Egg-on-a-string heart"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -7040,12 +7040,12 @@
     "question": "A 2-year-old has an ejection click and a crescendo-decrescendo systolic murmur at the left upper sternal border. Echo shows severe valvar pulmonary stenosis. Treatment?",
     "questionImage": null,
     "options": [
+      "Indomethacin",
       "Prostaglandin E1",
-      "Balloon valvuloplasty",
       "Surgical VSD closure",
-      "Indomethacin"
+      "Balloon valvuloplasty"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Pulmonary stenosis: dilate valve\n\nWhy the other choices are incorrect:\nB: VSD closure: wrong lesion\nC: Indomethacin: PDA\nD: PGE1: duct-dependent",
       "images": []
@@ -7066,12 +7066,12 @@
     "question": "A 12-year-old with an uncorrected large VSD develops cyanosis and clubbing, with right-to-left flow on echo. Mechanism?",
     "questionImage": null,
     "options": [
-      "Aortic override",
-      "Coronary artery anomaly",
       "Valve regurgitation",
-      "Reversal of shunt from pulmonary vascular disease"
+      "Coronary artery anomaly",
+      "Reversal of shunt from pulmonary vascular disease",
+      "Aortic override"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Eisenmenger syndrome\n\nWhy the other choices are incorrect:\nB: Override: Tetralogy\nC: Coronary: other disease\nD: Regurgitation: not shunt",
       "images": []
@@ -7092,10 +7092,10 @@
     "question": "A healthy 4-year-old has a soft, vibratory, musical systolic murmur at the left lower sternal border that changes with position. ECG and echo are normal. Diagnosis?",
     "questionImage": null,
     "options": [
+      "Ventricular septal defect",
       "Hypertrophic cardiomyopathy",
-      "Aortic stenosis",
       "Innocent (Still) murmur",
-      "Ventricular septal defect"
+      "Aortic stenosis"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -7118,12 +7118,12 @@
     "question": "What is the most common presentation of heart failure in infants?",
     "questionImage": null,
     "options": [
-      "Orthopnea",
-      "Tachypnea and feeding difficulty with sweating",
+      "Ascites",
       "Peripheral edema",
-      "Ascites"
+      "Tachypnea and feeding difficulty with sweating",
+      "Orthopnea"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Infants: feeding and breathing\n\nWhy the other choices are incorrect:\nB: Edema: late\nC: Ascites: late\nD: Orthopnea: older children",
       "images": []
@@ -7146,10 +7146,10 @@
     "options": [
       "Digoxin",
       "Furosemide",
-      "Hydrochlorothiazide",
-      "ACE inhibitor"
+      "ACE inhibitor",
+      "Hydrochlorothiazide"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "ACE inhibitor: afterload reduction\n\nWhy the other choices are incorrect:\nB: Digoxin: symptoms only\nC: Furosemide: symptoms only\nD: Thiazide: symptoms only",
       "images": []
@@ -7170,12 +7170,12 @@
     "question": "A 9-year-old has fever and migratory polyarthritis two weeks after a sore throat. Which is a major Jones criterion?",
     "questionImage": null,
     "options": [
-      "Elevated ESR",
-      "Prolonged PR interval",
       "Migratory polyarthritis",
-      "Fever"
+      "Elevated ESR",
+      "Fever",
+      "Prolonged PR interval"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Major: carditis, arthritis, chorea\n\nWhy the other choices are incorrect:\nB: Fever: minor\nC: ESR: minor\nD: PR interval: minor",
       "images": []
@@ -7196,12 +7196,12 @@
     "question": "Which valve is most often affected in acute rheumatic carditis?",
     "questionImage": null,
     "options": [
+      "Tricuspid valve",
       "Pulmonic valve",
-      "Mitral valve",
       "Aortic valve",
-      "Tricuspid valve"
+      "Mitral valve"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Mitral first\n\nWhy the other choices are incorrect:\nB: Aortic: second\nC: Tricuspid: rare\nD: Pulmonic: rare",
       "images": []
@@ -7224,10 +7224,10 @@
     "options": [
       "Tourette syndrome",
       "Huntington disease",
-      "Wilson disease",
-      "Sydenham chorea"
+      "Sydenham chorea",
+      "Wilson disease"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Late rheumatic major criterion\n\nWhy the other choices are incorrect:\nB: Tourette: stereotyped tics\nC: Huntington: adult\nD: Wilson: liver signs",
       "images": []
@@ -7248,12 +7248,12 @@
     "question": "Which is the preferred secondary prophylaxis after rheumatic fever?",
     "questionImage": null,
     "options": [
-      "Monthly azithromycin",
-      "Weekly oral erythromycin",
       "Benzathine penicillin G every 3 to 4 weeks",
-      "Daily oral amoxicillin"
+      "Monthly azithromycin",
+      "Daily oral amoxicillin",
+      "Weekly oral erythromycin"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Prevents recurrence\n\nWhy the other choices are incorrect:\nB: Amoxicillin: not standard\nC: Azithromycin: monthly not used\nD: Erythromycin: not standard",
       "images": []
@@ -7274,12 +7274,12 @@
     "question": "Which drug is first-line for the arthritis of acute rheumatic fever?",
     "questionImage": null,
     "options": [
-      "Colchicine",
-      "Aspirin or naproxen",
+      "Methotrexate",
       "Corticosteroids",
-      "Methotrexate"
+      "Colchicine",
+      "Aspirin or naproxen"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Anti-inflammatory: NSAIDs\n\nWhy the other choices are incorrect:\nB: Steroids: severe carditis\nC: Methotrexate: no role\nD: Colchicine: gout",
       "images": []
@@ -7300,12 +7300,12 @@
     "question": "A 4-year-old after a viral illness has an enlarged heart with ejection fraction 25%. What is the most common cause of dilated cardiomyopathy in children?",
     "questionImage": null,
     "options": [
-      "Chronic hypertension",
+      "Viral myocarditis or idiopathic",
       "Alcohol",
       "Doxorubicin",
-      "Viral myocarditis or idiopathic"
+      "Chronic hypertension"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Usually post-viral\n\nWhy the other choices are incorrect:\nB: Hypertension: adults\nC: Alcohol: adults\nD: Doxorubicin: cancer survivors",
       "images": []
@@ -7326,12 +7326,12 @@
     "question": "A 15-year-old athlete has exertional syncope, a systolic murmur that increases with Valsalva and a family history of sudden death. Underlying cause?",
     "questionImage": null,
     "options": [
-      "Coxsackie B myocarditis",
       "Anthracycline toxicity",
       "Beta-myosin heavy chain mutation",
+      "Coxsackie B myocarditis",
       "Dystrophin mutation"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
       "text": "HCM: sarcomere gene\n\nWhy the other choices are incorrect:\nB: Dystrophin: Duchenne\nC: Coxsackie: dilated\nD: Anthracycline: dilated",
       "images": []
@@ -7352,12 +7352,12 @@
     "question": "Which drug is first-line in symptomatic hypertrophic obstructive cardiomyopathy?",
     "questionImage": null,
     "options": [
+      "Furosemide",
       "Nitroglycerin",
       "Beta blocker",
-      "Digoxin",
-      "Furosemide"
+      "Digoxin"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Slows rate, relaxes ventricle\n\nWhy the other choices are incorrect:\nB: Digoxin: worsens\nC: Furosemide: worsens\nD: Nitroglycerin: worsens",
       "images": []
@@ -7378,12 +7378,12 @@
     "question": "A child has dyspnea, hepatomegaly and ascites. Echo shows normal ventricular size and ejection fraction with biatrial enlargement and diastolic dysfunction. Diagnosis?",
     "questionImage": null,
     "options": [
-      "Dilated cardiomyopathy",
-      "Hypertrophic cardiomyopathy",
+      "Restrictive cardiomyopathy",
       "Constrictive pericarditis",
-      "Restrictive cardiomyopathy"
+      "Hypertrophic cardiomyopathy",
+      "Dilated cardiomyopathy"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Stiff ventricle, large atria\n\nWhy the other choices are incorrect:\nB: Dilated: low EF\nC: HCM: thick septum\nD: Constrictive: calcified pericardium",
       "images": []
@@ -7404,12 +7404,12 @@
     "question": "A 12-year-old has sharp chest pain worse when supine and better leaning forward, a friction rub and diffuse ST elevation with PR depression. Treatment?",
     "questionImage": null,
     "options": [
+      "Ibuprofen plus colchicine",
       "Thrombolysis",
       "Immediate pericardiocentesis",
-      "Ibuprofen plus colchicine",
       "Antibiotics"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Viral pericarditis: anti-inflammatory\n\nWhy the other choices are incorrect:\nB: Antibiotics: viral\nC: Thrombolysis: infarct\nD: Pericardiocentesis: tamponade only",
       "images": []
@@ -7430,12 +7430,12 @@
     "question": "A child with a pericardial effusion has hypotension, muffled heart sounds, distended neck veins and pulsus paradoxus. Next step?",
     "questionImage": null,
     "options": [
-      "Digoxin",
       "Pericardiocentesis",
       "Diuretics",
-      "Fluid restriction"
+      "Fluid restriction",
+      "Digoxin"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Tamponade: drain\n\nWhy the other choices are incorrect:\nB: Diuretics: lower preload\nC: Fluid restriction: harmful\nD: Digoxin: no benefit",
       "images": []
@@ -7456,12 +7456,12 @@
     "question": "Which ECG finding is characteristic of an atrioventricular septal defect?",
     "questionImage": null,
     "options": [
-      "Right axis deviation only",
+      "Superior (left) axis deviation",
       "Delta wave",
-      "Peaked T waves",
-      "Superior (left) axis deviation"
+      "Right axis deviation only",
+      "Peaked T waves"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
       "text": "Displaced conduction tissue\n\nWhy the other choices are incorrect:\nB: Right axis: ASD secundum\nC: Delta wave: WPW\nD: Peaked T: hyperkalemia",
       "images": []
@@ -7483,11 +7483,11 @@
     "questionImage": null,
     "options": [
       "CT angiography",
+      "Cardiac MRI",
       "Cardiac catheterization",
-      "Echocardiography",
-      "Cardiac MRI"
+      "Echocardiography"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "Echo: noninvasive, detailed\n\nWhy the other choices are incorrect:\nB: MRI: advanced\nC: CT: advanced, radiation\nD: Catheter: invasive",
       "images": []
@@ -7509,11 +7509,11 @@
     "questionImage": null,
     "options": [
       "Myoglobin",
+      "LDH",
       "Troponin I or T",
-      "CK-MB",
-      "LDH"
+      "CK-MB"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
       "text": "Cardiac-specific\n\nWhy the other choices are incorrect:\nB: CK-MB: less specific\nC: LDH: nonspecific\nD: Myoglobin: nonspecific",
       "images": []
@@ -7534,12 +7534,12 @@
     "question": "An infant with respiratory distress has markedly elevated BNP. What does this suggest?",
     "questionImage": null,
     "options": [
-      "Asthma",
       "Pneumonia alone",
+      "Heart failure",
       "Foreign body aspiration",
-      "Heart failure"
+      "Asthma"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
       "text": "Wall stretch releases BNP\n\nWhy the other choices are incorrect:\nB: Asthma: BNP normal\nC: Pneumonia: BNP normal\nD: Foreign body: BNP normal",
       "images": []
@@ -7560,12 +7560,12 @@
     "question": "Which test best defines aortic arch and collateral anatomy in an older child with suspected coarctation, without ionizing radiation?",
     "questionImage": null,
     "options": [
+      "CT angiography",
       "Chest X-ray",
       "Cardiac catheterization",
-      "Cardiac MRI",
-      "CT angiography"
+      "Cardiac MRI"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
       "text": "MRI: no radiation\n\nWhy the other choices are incorrect:\nB: CT: radiation\nC: X-ray: limited\nD: Catheter: invasive",
       "images": []
