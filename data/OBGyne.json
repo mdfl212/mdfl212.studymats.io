@@ -7035,17 +7035,17 @@
     "id": "MD205-2NDSHIFT-B-021",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 19-year-old G1P0 at 10 weeks gestation has an intrauterine pregnancy with a fetal pole measuring 12 mm and no cardiac activity, confirmed by repeat assessment. The cervix is closed, and she chooses medical management of the early pregnancy loss. Which pharmacologic regimen is preferred?",
+    "question": "A 24-year-old woman at 9 weeks gestation presents with heavy vaginal bleeding and cramping. The cervical os is open, and ultrasound shows an irregular gestational sac with heterogeneous tissue extending into the cervical canal. She is stable and chooses medical management. Which medication can be used alone for medical evacuation of an early pregnancy loss when mifepristone is unavailable?",
     "questionImage": null,
     "options": [
-      "Oxytocin infusion",
-      "Mifepristone 200 mg orally, then misoprostol 800 µg after 24–48 hours",
-      "Misoprostol alone",
-      "Methotrexate for a confirmed intrauterine pregnancy loss"
+      "Oral mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg (vaginal or buccal)",
+      "Oral Misoprostol 800 µg",
+      "Intramuscular Methotrexate 50 mg/m²",
+      "Oral Medroxyprogesterone acetate 10 mg daily for 10 days."
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "Embryonic demise with a closed cervix is a missed abortion. The most effective evidence-based medical regimen is mifepristone 200 mg followed 24–48 hours later by misoprostol 800 µg vaginally or buccally. Misoprostol alone is an acceptable but less effective alternative.",
+      "text": "Misoprostol is a prostaglandin E1 analogue that induces cervical ripening and uterine contractions and can be used alone for medical management of early pregnancy loss. Combined mifepristone-misoprostol is generally more effective when mifepristone is available. Methotrexate is used for selected ectopic pregnancies, not intrauterine pregnancy loss.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 11, First- and Second-Trimester Pregnancy Loss (chapter starts p. 198)",
@@ -7060,17 +7060,17 @@
     "id": "MD205-2NDSHIFT-B-022",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G2P1 arrives at the labor and delivery unit with fever of 38.9°C (102°F), foul-smelling vaginal bleeding, and severe pelvic pain 3 days following an unsafe clandestine instrumentation of the uterus at 10 weeks gestation. Physical examination shows guarding, rebound tenderness, a patulous foul-smelling cervical os, and extreme uterine tenderness. Her blood pressure is 88/54 mmHg, HR is 124 bpm. Which management sequence is mandatory?",
+    "question": "A 25-year-old woman presents with septic shock after an unsafe abortion. Ultrasound shows retained infected products of conception. She is hypotensive, febrile, and has received initial broad-spectrum intravenous antibiotics and fluid resuscitation. What is the next essential step for source control?",
     "questionImage": null,
     "options": [
-      "Give oral antibiotics and defer source control until outpatient review",
-      "Use uterotonics alone without antimicrobial treatment",
-      "IV antibiotics and resuscitation, followed by prompt uterine evacuation",
-      "Perform uterine evacuation before antibiotics and resuscitation"
+      "Initiate broad-spectrum parenteral antibiotics immediately, perform fluid resuscitation",
+      "Administer high-dose intravenous oxytocin infusion and observe for 48 hours before considering curettage",
+      "Discharge home on oral amoxicillin-clavulanic acid and schedule elective curettage in 1 week",
+      "Perform prompt uterine evacuation after resuscitation and initiation of broad-spectrum antibiotics"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "This is septic abortion with systemic instability and peritonitis. Begin immediate resuscitation and broad-spectrum intravenous antibiotics, obtain cultures if this does not delay treatment, and arrange prompt uterine evacuation for source control once initial stabilization and antibiotic therapy are underway. Do not delay antibiotics until after instrumentation.",
+      "text": "Septic abortion requires immediate broad-spectrum intravenous antibiotics and resuscitation, followed by prompt evacuation of retained infected tissue for source control. Evacuation should not be delayed for days, but antibiotics and stabilization should be initiated promptly rather than withheld until after instrumentation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 11, First- and Second-Trimester Pregnancy Loss (chapter starts p. 198)",
@@ -7085,17 +7085,17 @@
     "id": "MD205-2NDSHIFT-B-023",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old G1P0 at 11 weeks gestation has suction curettage for a complete hydatidiform mole. Histopathologic analysis confirms marked, generalized trophoblastic hyperplasia, diffuse hydropic swelling of chorionic villi with cistern formation, and complete absence of fetal or embryonic tissues. Which immunohistochemical staining marker is completely ABSENT (negative) in the villous stroma and cytotrophoblast of a complete hydatidiform mole due to the absence of maternal genomic contribution?",
+    "question": "A patient undergoes evacuation of a suspected gestational trophoblastic neoplasm. Immunohistochemistry is requested to confirm trophoblastic epithelial differentiation in the sampled tissue. Which marker is a broad epithelial cytokeratin expressed by trophoblastic cells?",
     "questionImage": null,
     "options": [
-      "β-hCG, which is produced by syncytiotrophoblast",
-      "Cytokeratin-7, an epithelial marker",
-      "Human placental lactogen, a trophoblastic product",
-      "p57"
+      "Beta-hCG",
+      "Human Placental Lactogen",
+      "p57",
+      "Cytokeratin-7"
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "p57(KIP2) is a paternally imprinted, maternally expressed gene product. A complete mole is androgenetic (paternal DNA only), so villous cytotrophoblast and stromal cells lack p57 nuclear staining; partial moles and non-molar abortions are p57-positive.",
+      "text": "Cytokeratin-7 is an epithelial cytokeratin expressed by trophoblastic cells and can support trophoblastic differentiation. p57 is used primarily to distinguish complete mole, which lacks maternal genomic contribution and is typically p57-negative, from partial mole and nonmolar gestations.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 13, Gestational Trophoblastic Disease (chapter starts p. 235)",
@@ -7110,17 +7110,17 @@
     "id": "MD205-2NDSHIFT-B-024",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "After evacuation of a complete hydatidiform mole, which serial serum β-hCG pattern meets the FIGO criterion for a postmolar plateau and supports a diagnosis of gestational trophoblastic neoplasia?",
+    "question": "A patient is followed after evacuation of a complete hydatidiform mole. Her weekly β-hCG concentrations steadily decline and become undetectable within 8 weeks, with no clinical evidence of persistent disease. Which pattern is most consistent with an uncomplicated post-evacuation course?",
     "questionImage": null,
     "options": [
-      "hCG plateau: <10% change across 4 weekly values over at least 3 weeks",
-      "A consistent decline in β-hCG on serial measurements",
-      "A single detectable β-hCG value during the first post-evacuation week",
-      "Normalization of β-hCG without a plateau or rise"
+      "A 15% drop in β-hCG levels over 2 consecutive weeks",
+      "A progressive decline in β-hCG levels reaching normal non-pregnant levels within 8 weeks",
+      "Any detectable β-hCG titer at 4 weeks post-evacuation",
+      "A plateau of β-hCG levels across 4 consecutive measurements over at least 3 weeks"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "The FIGO plateau criterion is a plateau in β-hCG, defined as less than 10% variation across 4 consecutive measurements over at least 3 weeks. A qualifying rise is a separate criterion and is defined by a greater than 10% increase across 3 consecutive weekly measurements over at least 2 weeks. A single early detectable result is not sufficient; continue serial surveillance and interpret results using the full postmolar criteria.",
+      "text": "A progressive decline to the nonpregnant range is the expected course after successful evacuation. A plateau across four measurements over at least three weeks or a sustained rise on serial measurements meets criteria for postmolar gestational trophoblastic neoplasia and requires further evaluation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 13, Gestational Trophoblastic Disease (chapter starts p. 235)",
@@ -7135,17 +7135,17 @@
     "id": "MD205-2NDSHIFT-B-025",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G2P1 at 9 weeks gestation presents with persistent severe nausea, vomiting, and bilateral lower abdominal fullness. Pelvic ultrasound shows a 'snowstorm' intracavitary appearance consistent with a hydatidiform mole, along with bilateral, multi-cystic, enlarged ovaries measuring 9 cm × 8 cm each. Which pathophysiologic mechanism directly causes the development of these bilateral ovarian theca lutein cysts?",
+    "question": "A woman with a large unilateral ovarian mass presents with sudden severe pelvic pain and vomiting. Ultrasound shows an enlarged ovary with peripheral follicles and reduced venous flow. Which mechanism best explains the acute pain and ovarian enlargement?",
     "questionImage": null,
     "options": [
-      "Obstruction of ovarian venous drainage by the enlarged uterus",
-      "Excess β-hCG overstimulates ovarian LH receptors",
-      "Direct ovarian invasion by trophoblastic tumor cells",
-      "Autoimmune destruction of ovarian follicles"
+      "Direct neoplastic metastasis of syncytiotrophoblastic cells to the ovarian cortex",
+      "Primary autoimmune oophoritis triggered by fetal antigen exposure",
+      "Acute torsion and infarction of the ovarian vascular pedicle",
+      "Hyperstimulation of ovarian LH receptors by massive circulating concentrations of β-hCG"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Very high circulating β-hCG can stimulate ovarian LH receptors, producing bilateral theca-lutein cysts. These are functional ovarian cysts associated with molar pregnancy and usually regress as hCG levels normalize after evacuation. They are not caused by direct ovarian invasion.",
+      "text": "Ovarian torsion twists the vascular pedicle, initially obstructing venous and lymphatic outflow and causing ovarian congestion and enlargement; arterial compromise and infarction may follow. This is an acute surgical emergency and differs from bilateral theca-lutein cysts associated with high β-hCG.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 13, Gestational Trophoblastic Disease (chapter starts p. 235)",
@@ -7160,17 +7160,17 @@
     "id": "MD205-2NDSHIFT-B-026",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 is evaluated in the obstetric unit with sharp left lower quadrant pain and light vaginal spotting. Her vital signs are stable: blood pressure 118/74 mmHg, heart rate 76 bpm. Transvaginal ultrasound shows an empty uterine cavity with a double decidual sign absent, normal right ovary, and a well-defined 2.8 cm unruptured tubal ring clearly separate from the left ovary. No embryonic cardiac motion is visualized. Serum beta-hCG is 2,400 mIU/mL, and baseline renal and hepatic panels are completely normal. Which clinical management strategy is indicated?",
+    "question": "A clinically stable patient with a suspected tubal ectopic pregnancy has minimal pain, no hemoperitoneum, no embryonic cardiac activity, and a low serum β-hCG that is already falling substantially on serial testing. She can reliably return for follow-up. Which management option may be appropriate after shared decision-making?",
     "questionImage": null,
     "options": [
-      "Perform salpingectomy despite stability and eligibility for medical treatment",
-      "Uterine evacuation as definitive treatment for a tubal pregnancy",
-      "IM methotrexate 50 mg/m² body surface area",
-      "Expectant follow-up without monitoring despite a measurable adnexal mass"
+      "Emergent exploratory laparotomy with left salpingo-oophorectomy",
+      "Intramuscular methotrexate 50 mg/m² body surface area",
+      "Diagnostic hysteroscopy with sharp uterine curettage",
+      "Expectant outpatient observation with serial serum β-hCG and ultrasound as indicated"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "This patient is stable and has a small, unruptured adnexal ectopic pregnancy without embryonic cardiac activity, making methotrexate a reasonable option if she has no other contraindication and can reliably complete follow-up. Medical management requires counseling, baseline laboratory assessment, and serial β-hCG measurements until resolution. Hemodynamic instability, suspected rupture, or inability to comply with follow-up favors surgical management rather than methotrexate.",
+      "text": "Expectant management may be considered in carefully selected, stable patients with a small unruptured ectopic pregnancy, low and declining β-hCG, minimal symptoms, and reliable follow-up. Provide emergency precautions and serial β-hCG monitoring until resolution.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7185,17 +7185,17 @@
     "id": "MD205-2NDSHIFT-B-027",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 7 weeks gestation presents with acute, agonizing pelvic pain and faintness. On examination, she is pale and diaphoretic with a blood pressure of 82/46 mmHg and heart rate of 128 bpm. The abdomen exhibits involuntary guarding, rigidity, and severe rebound tenderness. Digital vaginal examination produces severe cervical motion tenderness. Point-of-care transvaginal ultrasound shows an empty uterus, an ill-defined heterogeneous 4.5 cm left adnexal mass, and large-volume echogenic fluid filling the cul-de-sac and extending into Morison's pouch. Which option best represents the management?",
+    "question": "A 29-year-old woman at 6 weeks gestation has a confirmed unruptured tubal ectopic pregnancy measuring 2.2 cm. She is hemodynamically stable, has no significant pain or hemoperitoneum, has no embryonic cardiac activity, and has normal renal and hepatic function. She prefers medical treatment and can comply with follow-up. Which treatment is appropriate?",
     "questionImage": null,
     "options": [
-      "Methotrexate followed by outpatient serial β-hCG testing",
-      "Expectant observation until spontaneous resolution",
-      "Diagnostic curettage before stabilizing the patient",
-      "Resuscitate, then urgently explore by laparoscopy or laparotomy"
+      "Perform an immediate culdocentesis in the triage room",
+      "Administer intramuscular methotrexate with appropriate β-hCG follow-up",
+      "Rapid volume resuscitation and emergent surgical exploration via laparoscopy or laparotomy",
+      "Prescribe oral mifepristone"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Hypotension, tachycardia, peritoneal signs, and extensive free intraperitoneal fluid indicate a ruptured ectopic pregnancy with hemorrhagic shock. Begin immediate resuscitation with large-bore IV access, blood products as needed, and urgent operative management. Methotrexate and expectant management are inappropriate because they do not control active intraperitoneal hemorrhage; do not delay surgery for additional testing in an unstable patient.",
+      "text": "Methotrexate is appropriate for selected stable patients with an unruptured ectopic pregnancy who meet clinical and laboratory eligibility criteria and can comply with serial β-hCG monitoring. Instability or rupture requires surgery.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7210,17 +7210,17 @@
     "id": "MD205-2NDSHIFT-B-028",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient receiving single-dose methotrexate for a stable tubal ectopic pregnancy returns for scheduled biochemical follow-up. Which two post-treatment days are used to assess the initial β-hCG response, with a required decline of at least 15% between measurements?",
+    "question": "A patient with an ectopic pregnancy is treated using a single-dose methotrexate protocol. Her β-hCG declines by more than 15% between days 4 and 7. Which subsequent schedule is used to document continued resolution after this initial response?",
     "questionImage": null,
     "options": [
       "Day 4 and Day 7",
-      "Day 1 and Day 3 after methotrexate",
-      "Day 7 and Day 14 only",
-      "Weekly testing beginning one month after treatment"
+      "Day 7 and Day 14",
+      "Day 1 and Day 3",
+      "Weekly β-hCG measurements until the level becomes undetectable"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "With the single-dose methotrexate protocol, measure serum β-hCG on treatment days 4 and 7. A decline of at least 15% from day 4 to day 7 indicates an adequate initial response; if the decline is smaller, reassess the patient and consider another dose or surgery according to clinical status. Continue weekly β-hCG monitoring until negative.",
+      "text": "After the required decline of at least 15% from day 4 to day 7, β-hCG is monitored weekly until it becomes undetectable. Persistent or rising values require reassessment for treatment failure.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7235,17 +7235,17 @@
     "id": "MD205-2NDSHIFT-B-029",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Where does implantation most commonly occur for ectopic tubal blastocyst implantation, accounting for more than 70% of all tubal pregnancies?",
+    "question": "A patient with a history of pelvic inflammatory disease presents with a tubal ectopic pregnancy. Imaging localizes implantation to the narrow segment of the tube traversing the uterine wall. Which anatomic site is involved?",
     "questionImage": null,
     "options": [
-      "Fimbrial end of the tube",
       "Ampullary segment",
-      "Interstitial portion of the tube",
-      "Isthmic portion of the tube"
+      "Interstitial portion",
+      "Isthmic portion",
+      "Fimbrial end"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "The ampullary portion of the fallopian tube is the most common site of tubal ectopic implantation. The isthmic and interstitial portions are less common, and implantation at the fimbrial end is also less frequent. A suspected ectopic pregnancy still requires assessment of stability, ultrasound findings, and serial β-hCG rather than location alone.",
+      "text": "The interstitial portion is the segment of the fallopian tube traversing the myometrium. Interstitial ectopic pregnancies can expand substantially before rupture and may cause severe hemorrhage. The ampulla remains the most common site overall.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 12, Ectopic Pregnancy (chapter starts p. 220)",
@@ -7260,17 +7260,17 @@
     "id": "MD205-2NDSHIFT-B-030",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G2P1 at 32 weeks gestation has a targeted obstetric ultrasound. The sonographer notes that the umbilical cord inserts directly into the fetal membranes rather than the central placental disc. The umbilical vessels subsequently travel unsupported between the amnion and chorion across the lower uterine segment, directly traversing the internal cervical os below the fetal vertex. Which anomaly is described?",
+    "question": "A third-trimester ultrasound shows a normally located placenta. The umbilical cord inserts at the extreme placental margin rather than centrally, but the vessels remain protected within the placental disc and do not cross the internal cervical os. Which abnormality is present?",
     "questionImage": null,
     "options": [
-      "Furcate cord insertion without vessels crossing the internal os",
-      "Placenta circumvallata",
       "Vasa previa",
-      "Marginal (battledore) cord insertion"
+      "Furcate cord insertion",
+      "Placenta circumvallata",
+      "Battledore placenta"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Velamentous insertion is the underlying cord anatomy, but the stem specifically states that unprotected fetal vessels traverse the internal cervical os. That finding defines vasa previa and is the diagnosis asked for.",
+      "text": "A battledore placenta describes marginal insertion of the umbilical cord at the placental edge. Vasa previa involves unprotected fetal vessels coursing through the membranes over or near the internal cervical os.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7285,17 +7285,17 @@
     "id": "MD205-2NDSHIFT-B-031",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G3P2 at 33 weeks gestation presents to the labor unit with painless, bright red vaginal bleeding that started spontaneously while resting. She reports no uterine contractions or abdominal pain. Fetal heart tones are reassuring at 144 bpm. Abdominal examination shows a soft, relaxed, non-tender uterus. What is the most critical initial diagnostic directive?",
+    "question": "A 30-year-old at 34 weeks presents with painless vaginal bleeding. Transvaginal ultrasound confirms that the placental edge is 5 cm from the internal os, excluding placenta previa. She is stable and requires assessment of cervical dilation because labor is suspected. Which examination can now be performed with appropriate precautions?",
     "questionImage": null,
     "options": [
-      "Perform a digital cervical examination to determine placental location",
-      "Proceed directly to amniotomy to identify the bleeding source",
-      "Assume placental abruption and avoid ultrasound",
-      "Localize the placenta by transvaginal ultrasound before digital examination"
+      "Perform a gentle digital vaginal examination to assess cervical dilation",
+      "Place the patient in a steep Trendelenburg position and perform an immediate artificial rupture of membranes",
+      "Administer an intravenous bolus of oxytocin to control lower segment bleeding",
+      "Perform a transvaginal ultrasound to localize the placenta before any digital examination"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Painless bright-red bleeding with a soft, nontender uterus is characteristic of placenta previa, although clinical findings alone cannot establish placental location. Ultrasound, preferably transvaginal when needed and performed appropriately, localizes the placental edge accurately. Avoid digital cervical examination until previa has been excluded because manipulation may precipitate severe hemorrhage. Abruption more often causes painful bleeding and uterine tenderness or hypertonus.",
+      "text": "Digital cervical examination is avoided until placenta previa has been excluded because it can provoke severe hemorrhage. Once ultrasound has reliably excluded previa and examination is clinically indicated, a careful digital examination may be performed.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7310,17 +7310,17 @@
     "id": "MD205-2NDSHIFT-B-032",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 32-year-old G2P1 at 35 weeks gestation with chronic hypertension presents with sudden, agonizing, unrelenting lower abdominal pain and dark vaginal bleeding. Physical examination shows a rigid, exquisitely tender, hypertonic uterus that fails to relax between contractions. Fetal heart tracing shows recurrent late decelerations and persistent bradycardia of 90 bpm. Her blood pressure is 158/104 mmHg, heart rate is 114 bpm. What is the most likely diagnosis?",
+    "question": "A 35-year-old at 36 weeks with a prior cesarean delivery develops sudden tearing abdominal pain during labor. The fetal heart rate becomes profoundly bradycardic, contractions cease, and the presenting part that had been engaged is no longer palpable at the same station. What is the most likely diagnosis?",
     "questionImage": null,
     "options": [
+      "Vasa previa",
+      "Placenta previa",
       "Abruptio placentae",
-      "Placenta previa, typically painless bleeding without uterine hypertonus",
-      "Vasa previa, with fetal rather than maternal blood loss",
-      "Uterine rupture, which requires a different clinical context and signs"
+      "Incomplete uterine rupture"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "The combination of sudden severe abdominal pain, dark vaginal bleeding, uterine tenderness and hypertonus, and fetal compromise strongly supports placental abruption. Chronic hypertension is an important risk factor. Placenta previa usually causes painless bleeding with a soft uterus, while vasa previa classically causes fetal hemorrhage after membrane rupture rather than maternal pain and a hypertonic uterus.",
+      "text": "Sudden abdominal pain, fetal bradycardia, cessation of contractions, loss of fetal station, and maternal instability during labor in a patient with a uterine scar are warning signs of uterine rupture. Immediate laparotomy and delivery are required.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7335,17 +7335,17 @@
     "id": "MD205-2NDSHIFT-B-033",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "At cesarean delivery for severe placental abruption, the surgeon finds the uterine surface diffusely blue-purple and ecchymotic because blood has infiltrated the myometrium and extended beneath the serosa. What is this uterine manifestation called?",
+    "question": "A patient with prolonged obstructed labor has a pathological retraction ring palpable between the thickened upper uterine segment and the markedly thinned lower segment. Which named finding is present?",
     "questionImage": null,
     "options": [
-      "Amniotic fluid embolism with isolated pulmonary vascular collapse",
       "Couvelaire uterus",
-      "Uterine atony with a globally soft, poorly contracted myometrium",
-      "Placenta accreta spectrum without myometrial hemorrhagic infiltration"
+      "Asherman syndrome",
+      "Uterine sacculation",
+      "Bandl retraction ring"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "A Couvelaire uterus results when blood from a severe placental abruption dissects into the myometrium and may extend beneath the uterine serosa, creating a blue-purple ecchymotic appearance. It is a manifestation of severe abruption, not placenta accreta or simple uterine atony. The uterus may still contract, and the appearance alone does not automatically mandate hysterectomy if bleeding can otherwise be controlled.",
+      "text": "Bandl's ring is a pathological retraction ring associated with obstructed labor, reflecting a marked distinction between the thickened, retracted upper segment and the distended, thinned lower segment. It signals risk of uterine rupture.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7360,17 +7360,17 @@
     "id": "MD205-2NDSHIFT-B-034",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 24-year-old G1P0 at 39 weeks gestation in active labor has spontaneous rupture of membranes. The amniotic fluid is clear, but within 10 seconds, bright red vaginal hemorrhage of approximately 150 mL ensues. Simultaneously, the fetal heart tracing abruptly develops severe, sustained bradycardia of 70 bpm that rapidly shifts into a classic sinusoidal pattern. The maternal uterine tone remains completely soft and relaxed, and the mother's vital signs are normal. What is the immediate management?",
+    "question": "During labor, a patient with oligohydramnios develops recurrent variable fetal heart-rate decelerations. There is no vaginal bleeding, maternal vital signs are stable, and the tracing has preserved moderate variability. Which intervention may relieve recurrent cord compression when conservative measures are insufficient?",
     "questionImage": null,
     "options": [
-      "Apply fetal scalp electrode and observe for spontaneous recovery",
-      "Administer tocolysis and delay delivery until the bleeding stops",
+      "Perform an amnioinfusion with warmed isotonic saline",
+      "Administer intravenous terbutaline and encourage maternal lateral repositioning",
       "Immediate delivery via emergent cesarean section",
-      "Continue labor and attempt operative vaginal birth despite fetal bradycardia"
+      "Obtain maternal blood for qualitative Apt testing and await results"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Bleeding at the moment of membrane rupture, abrupt fetal bradycardia or a sinusoidal pattern, a soft uterus and normal maternal vital signs point to fetal exsanguination from ruptured vasa previa (velamentous vessels). Immediate cesarean delivery is the life-saving step; do not wait for confirmatory tests.",
+      "text": "Amnioinfusion may reduce recurrent variable decelerations caused by umbilical cord compression, particularly with oligohydramnios. It is not a treatment for fetal-vessel hemorrhage or persistent severe fetal compromise.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7385,17 +7385,17 @@
     "id": "MD205-2NDSHIFT-B-035",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which test can distinguish fetal hemoglobin from adult maternal hemoglobin in a sample of vaginal blood by exploiting the intrinsic resistance of fetal erythrocytes to alkaline denaturation?",
+    "question": "After blunt abdominal trauma in pregnancy, a Kleihauer-Betke test is requested to estimate the volume of fetomaternal hemorrhage and guide Rh immune globulin dosing in an Rh-negative patient. Which test is being used?",
     "questionImage": null,
     "options": [
-      "Kleihauer-Betke test as the definitive alkali-denaturation bedside test",
-      "Direct Coombs test to distinguish fetal from maternal hemoglobin",
-      "Nonstress testing to identify the source of vaginal blood",
-      "Apt alkali denaturation test"
+      "Kleihauer-Betke acid elution test",
+      "Apt alkali denaturation test",
+      "Direct antiglobulin test",
+      "Thrombin clot time test"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "The Apt-Downey test mixes the bloody sample with alkali. Adult hemoglobin denatures (brown), fetal hemoglobin resists denaturation and stays pink, so it identifies fetal blood in vaginal bleeding. Kleihauer-Betke is an acid-elution smear of maternal blood used to quantify fetomaternal hemorrhage.",
+      "text": "The Kleihauer-Betke acid-elution test identifies and quantifies fetal hemoglobin-containing cells in maternal blood and can estimate fetomaternal hemorrhage. The Apt test distinguishes fetal from adult hemoglobin in a blood sample.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 43, Hemorrhagic Placental Disorders (chapter starts p. 749)",
@@ -7410,17 +7410,17 @@
     "id": "MD205-2NDSHIFT-B-036",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G3P2 in advanced active labor suddenly gasps, clutches her chest, and experiences profound dyspnea, cyanosis, and grand mal seizures followed immediately by cardiovascular collapse. Cardiopulmonary resuscitation is initiated. The arterial blood gas shows severe hypoxemia, and bedside echocardiography confirms acute pulmonary hypertension, profound right ventricular dilatation, and left ventricular failure. Within minutes, continuous dark oozing begins from her IV sites and venipuncture wounds. What is the underlying diagnosis?",
+    "question": "A woman on postpartum day 4 develops sudden pleuritic chest pain, dyspnea, tachycardia, and hypoxemia. Echocardiography shows right ventricular strain. There is no seizure, labor-associated collapse, or evidence of disseminated intravascular coagulation. Which diagnosis is most likely?",
     "questionImage": null,
     "options": [
+      "Acute myocardial infarction",
       "Amniotic fluid embolism",
-      "Massive pulmonary thromboembolism",
-      "Eclamptic seizure with isolated postictal hypoxia",
-      "High spinal anesthesia without coagulopathy"
+      "Pulmonary thromboembolism",
+      "Eclamptic encephalopathy"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "The abrupt peripartum respiratory and cardiovascular collapse with acute pulmonary hypertension/right ventricular strain, left ventricular failure, seizures, and rapidly developing coagulopathy is the classic clinical pattern of amniotic fluid embolism (AFE).",
+      "text": "The postpartum state is hypercoagulable. Sudden dyspnea, pleuritic chest pain, hypoxemia, tachycardia, and right ventricular strain are concerning for pulmonary thromboembolism. Amniotic fluid embolism typically occurs during labor or shortly after delivery and may cause cardiovascular collapse and coagulopathy.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage (chapter starts pp. 731 and 770)",
@@ -7435,17 +7435,17 @@
     "id": "MD205-2NDSHIFT-B-037",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A laboring patient develops sudden hypoxemia, hypotension, and disseminated intravascular coagulation consistent with amniotic fluid embolism. Which management approach is most appropriate?",
+    "question": "During suspected amniotic fluid embolism, a patient develops cardiac arrest. Which immediate management principle has the strongest evidence and should take priority over unproven drug combinations?",
     "questionImage": null,
     "options": [
-      "Begin multidisciplinary resuscitation, support circulation, and correct coagulopathy",
-      "Use the A-OK drug combination alone; defer standard resuscitation",
-      "Give therapeutic anticoagulation to reverse the coagulopathy",
-      "Delay cardiovascular support until after delivery"
+      "Ampicillin, Oxytocin, and Ketamine",
+      "Atropine, Ondansetron, and Ketorolac",
+      "Adenosine, Oxygen, and Potassium chloride",
+      "Immediate high-quality CPR, oxygenation, vasopressor support, and coordinated resuscitation"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Amniotic fluid embolism is a clinical emergency managed with immediate supportive care: secure oxygenation and ventilation, support circulation with appropriate fluids and vasoactive agents, initiate CPR if cardiac arrest occurs, and rapidly treat coagulopathy with blood components and fibrinogen replacement as indicated. Delivery may be required depending on maternal status and gestational circumstances. The proposed A-OK combination (atropine, ondansetron, and ketorolac) is not established standard therapy and must never replace resuscitation.",
+      "text": "Amniotic fluid embolism is managed with immediate high-quality CPR, oxygenation and ventilation, hemodynamic support, correction of coagulopathy, and coordinated multidisciplinary care. The so-called A-OK combination is not an established evidence-based substitute for standard resuscitation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44, Causes and Management of Obstetrical Hemorrhage (chapter starts pp. 731 and 770)",
@@ -7460,17 +7460,17 @@
     "id": "MD205-2NDSHIFT-B-038",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During severe obstetric hemorrhage, which laboratory finding is an important early warning of severe bleeding and should prompt consideration of fibrinogen replacement?",
+    "question": "A pregnant patient with severe preeclampsia develops hemolysis, elevated liver enzymes, and a platelet count of 78,000/µL. Which laboratory parameter establishes the thrombocytopenia component of HELLP syndrome?",
     "questionImage": null,
     "options": [
-      "An isolated prolongation of prothrombin time with normal fibrinogen",
-      "An elevated D-dimer level as the sole transfusion target",
-      "A fibrinogen concentration below 200 mg/dL",
-      "Use platelet count <100,000/µL as a specific measure of fibrinogen depletion"
+      "Prothrombin time exceeding 18 seconds",
+      "Serum fibrinogen concentration falling below 200 mg/dL",
+      "Activated partial thromboplastin time exceeding 45 seconds",
+      "Platelet count dropping below 100,000/µL"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Fibrinogen normally rises during pregnancy, so a concentration below 200 mg/dL during major obstetric hemorrhage is concerning and is associated with progression to severe bleeding. Replace fibrinogen with cryoprecipitate or fibrinogen concentrate according to the local massive-hemorrhage protocol, and interpret the result alongside the clinical picture and other coagulation tests. No single laboratory value should replace ongoing clinical assessment.",
+      "text": "The thrombocytopenia component of HELLP is generally defined by a platelet count below 100,000/µL. HELLP also requires evidence of hemolysis and elevated liver enzymes.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -7485,17 +7485,17 @@
     "id": "MD205-2NDSHIFT-B-039",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A hospital is implementing the three-pillar Patient Blood Management framework for obstetric patients. Which activity belongs to the first pillar, performed before delivery or surgery?",
+    "question": "A patient with placenta accreta spectrum is scheduled for planned cesarean hysterectomy. The team plans to minimize allogeneic transfusion by using intraoperative cell salvage when appropriate. Which Patient Blood Management pillar does this strategy most directly support?",
     "questionImage": null,
     "options": [
-      "Preventing all cesarean deliveries to reduce operative blood loss",
-      "Routine transfusion of packed red cells during the third trimester",
-      "Reducing postpartum monitoring to avoid unnecessary phlebotomy",
-      "Identify and treat maternal anemia and iron deficiency before delivery"
+      "Minimizing perioperative diagnostic phlebotomy blood loss",
+      "Early prophylactic transfusion of uncrossmatched packed red blood cells to maintain hemoglobin above 12 g/dL",
+      "Use of intraoperative cell salvage in selected high-risk obstetric surgery to conserve autologous blood",
+      "Detection, evaluation, and optimization of maternal red cell mass and iron deficiency anemia before delivery"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "The first PBM pillar is optimization of the patient's red-cell mass before anticipated blood loss: screen for anemia, identify its cause, and treat iron deficiency or other deficiencies before delivery or surgery when time permits. The second pillar minimizes blood loss through appropriate obstetric, surgical, and anesthetic techniques. The third pillar supports tolerance of anemia and uses evidence-based transfusion decisions rather than transfusing routinely.",
+      "text": "Intraoperative cell salvage is a blood-conservation strategy that collects and returns the patient's own red cells during selected high-risk surgery. It supports minimizing blood loss and reducing exposure to allogeneic transfusion. Preoperative anemia treatment supports optimization of red-cell mass.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
@@ -7510,17 +7510,17 @@
     "id": "MD205-2NDSHIFT-B-040",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient develops postpartum hemorrhage after delivery and is receiving standard resuscitative and uterotonic measures. Tranexamic acid is indicated as an antifibrinolytic adjunct. What is the recommended initial intravenous dose and infusion time?",
+    "question": "A patient undergoing major obstetric surgery is prescribed tranexamic acid. Which proposed single intravenous bolus dose is clearly excessive compared with the commonly used 1-g dose infused over approximately 10 minutes?",
     "questionImage": null,
     "options": [
-      "Tranexamic acid 1 g IV infused over 10 minutes",
-      "Tranexamic acid 1 g IV pushed rapidly over 1 minute",
-      "Tranexamic acid 5 g IV bolus",
-      "Oral tranexamic acid only after all other hemorrhage interventions fail"
+      "Intravenous Tranexamic Acid 5 g bolus",
+      "Intravenous Tranexamic Acid 1 g infused over 10 minutes",
+      "Oral Tranexamic Acid 500 mg every 12 hours for 3 days",
+      "Intramuscular Tranexamic Acid 250 mg injected into the myometrium"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "For treatment of postpartum hemorrhage, give tranexamic acid 1 g IV over approximately 10 minutes as early as possible and within 3 hours after birth. If bleeding continues after 30 minutes or stops and restarts within 24 hours, a second 1-g IV dose may be given. Tranexamic acid is an antifibrinolytic adjunct, not a uterotonic, and should not be delayed until all other interventions fail.",
+      "text": "A 5-g intravenous bolus is not the standard initial obstetric dose and is excessive compared with the commonly used 1-g IV dose administered over about 10 minutes for postpartum hemorrhage. TXA should be used according to the clinical indication and protocol.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 42 and 44 (chapter starts pp. 731 and 770)",
