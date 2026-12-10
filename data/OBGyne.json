@@ -8535,17 +8535,17 @@
     "id": "MD205-2NDSHIFT-B-081",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P0 with type 1 diabetes mellitus presents for prenatal counseling at 6 weeks gestation. Which maternal glycemic target is recommended for fasting blood glucose during pregnancy to minimize adverse perinatal outcomes?",
+    "question": "A pregnant patient with pregestational diabetes is monitoring capillary glucose at home. Which target is recommended for the 1-hour postprandial glucose value during pregnancy?",
     "questionImage": null,
     "options": [
-      "Fasting glucose below 70 mg/dL at all times",
-      "Below 95 mg/dL",
-      "Fasting glucose below 110 mg/dL",
-      "Fasting glucose below 120 mg/dL"
+      "Between 110 and 125 mg/dL",
+      "Below 140 mg/dL",
+      "Between 140 and 160 mg/dL",
+      "Below 95 mg/dL"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "A commonly recommended fasting glucose target during pregnancy for patients with diabetes is below 95 mg/dL. Targets for the 1-hour and 2-hour postprandial measurements are also used, and management should balance glycemic control with avoidance of maternal hypoglycemia.",
+      "text": "A commonly recommended target is below 140 mg/dL at 1 hour after meals. The fasting target is below 95 mg/dL, while the 2-hour postprandial target is below 120 mg/dL.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 60, Diabetes Mellitus (chapter starts p. 1068)",
@@ -8560,17 +8560,17 @@
     "id": "MD205-2NDSHIFT-B-082",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with a mechanical heart valve becomes pregnant while taking warfarin. She asks why the anticoagulation plan requires urgent specialist review, particularly during early organogenesis. Which fetal risk is the principal reason warfarin exposure is avoided when possible during this period?",
+    "question": "A pregnant patient with a history of venous thromboembolism requires therapeutic anticoagulation. Which anticoagulant is preferred during pregnancy because it does not cross the placenta?",
     "questionImage": null,
     "options": [
-      "Fetal neural-tube defects caused by folate antagonism",
-      "Neonatal opioid withdrawal syndrome",
-      "Warfarin embryopathy, including nasal hypoplasia and stippled epiphyses",
-      "Maternal thyroid storm caused by inhibition of thyroid peroxidase"
+      "Subcutaneous low-molecular-weight heparin",
+      "Intravenous unfractionated heparin",
+      "Subcutaneous fondaparinux",
+      "Oral warfarin sodium"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Warfarin crosses the placenta and exposure during the embryopathy-sensitive period can cause fetal abnormalities, classically nasal hypoplasia and stippled epiphyses, as well as other fetal and pregnancy risks. Mechanical-valve anticoagulation is a high-risk, individualized decision because maternal valve thrombosis can be fatal. Do not infer a universal regimen from this fetal-risk question.",
+      "text": "Low-molecular-weight heparin does not cross the placenta and is commonly preferred for therapeutic anticoagulation during pregnancy. Warfarin crosses the placenta and can cause fetal harm, especially during organogenesis.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 55, Thromboembolic Disorders (chapter starts p. 975)",
@@ -8585,17 +8585,17 @@
     "id": "MD205-2NDSHIFT-B-083",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with intrahepatic cholestasis of pregnancy has a peak total serum bile acid concentration of 112 µmol/L. Which threshold places her in the category associated with substantially increased stillbirth risk?",
+    "question": "A pregnant patient with intrahepatic cholestasis has total bile acids of 55 µmol/L. Which threshold marks the beginning of the moderate bile-acid range, above which fetal risk is greater than in mild disease but below the severe category?",
     "questionImage": null,
     "options": [
-      "Total bile acids below 20 µmol/L",
-      "Total bile acids of at least 40 µmol/L but below 100 µmol/L",
-      "Total bile acids of at least 60 µmol/L but below 100 µmol/L",
-      "Peak total bile acids of ≥100 µmol/L"
+      "100 µmol/L",
+      "10 µmol/L",
+      "20 µmol/L",
+      "40 µmol/L"
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "A total bile acid concentration of at least 100 µmol/L identifies a group with a substantially increased risk of stillbirth in intrahepatic cholestasis of pregnancy. Risk assessment and delivery timing should consider the peak bile acid concentration, gestational age, symptoms, and current guideline recommendations; lower levels do not imply zero risk.",
+      "text": "Bile acid concentrations of 40–99 µmol/L are commonly categorized as moderate intrahepatic cholestasis. Concentrations of at least 100 µmol/L define severe disease and are associated with a substantially increased stillbirth risk.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8610,17 +8610,17 @@
     "id": "MD205-2NDSHIFT-B-084",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 32-year-old G3P2 at 32 weeks gestation presents with persistent vomiting, abdominal pain, jaundice, and polydipsia. Laboratory tests reveal blood glucose 48 mg/dL, AST 350 U/L, total bilirubin 6.2 mg/dL, platelet count 75,000/µL, fibrinogen 110 mg/dL, and elevated serum ammonia. What is the definitive life-saving management for Acute Fatty Liver of Pregnancy?",
+    "question": "A patient with acute fatty liver of pregnancy undergoes expedited delivery and intensive supportive management. Despite delivery, she develops progressive hepatic failure, encephalopathy, and persistent severe coagulopathy. Which escalation should be considered?",
     "questionImage": null,
     "options": [
+      "Urgent liver transplant evaluation if hepatic failure persists despite delivery and intensive support",
+      "High-dose systemic corticosteroid infusion and outpatient observation",
       "Prompt maternal stabilization followed by expedited delivery",
-      "Expectant management until spontaneous labor after normalization of glucose",
-      "Treat hypoglycemia and liver dysfunction but continue pregnancy to 39 weeks",
-      "Immediate cesarean hysterectomy as routine definitive treatment"
+      "Broad-spectrum intravenous antibiotics and plasmapheresis alone"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "Acute fatty liver of pregnancy is a life-threatening maternal hepatic emergency. Initial care includes maternal stabilization, correction of hypoglycemia and coagulopathy, management of renal and other organ dysfunction, and multidisciplinary critical care, followed by prompt delivery because continuing the pregnancy can worsen maternal disease. Liver transplantation is not routine; it is considered only in selected patients with persistent severe hepatic failure despite delivery and supportive treatment.",
+      "text": "Delivery is definitive management for acute fatty liver of pregnancy, but severe hepatic failure may persist or progress postpartum. In fulminant cases unresponsive to supportive care, urgent evaluation for liver transplantation is appropriate.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8635,17 +8635,17 @@
     "id": "MD205-2NDSHIFT-B-085",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A pregnant patient with established primary hypothyroidism requires a higher levothyroxine dose than before conception. Which pregnancy-related change is the principal explanation?",
+    "question": "A pregnant patient with hypothyroidism has increased thyroid hormone requirements. Which pregnancy-related process increases maternal thyroxine turnover through placental metabolism?",
     "questionImage": null,
     "options": [
-      "Placental deiodinase completely blocks maternal T4 synthesis",
+      "Increased placental type 3 deiodinase activity",
+      "Destruction of maternal thyroid hormone by placental transfer",
       "Increased estrogen-induced circulating thyroid-binding globulin",
-      "Reduced estrogen concentrations lower circulating thyroid-binding globulin",
-      "Pregnancy increases renal iodine excretion and eliminates thyroid hormone"
+      "Acceleration of gastric degradation of synthetic levothyroxine"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Estrogen increases hepatic production of thyroid-binding globulin, increasing the amount of circulating thyroid hormone bound to protein and often increasing levothyroxine requirements during pregnancy. Patients with established hypothyroidism commonly need an early dose increase and serial thyroid-function monitoring, with individualized adjustment to trimester-specific targets.",
+      "text": "Placental type 3 deiodinase inactivates thyroid hormones and contributes to increased maternal thyroid hormone requirements. Estrogen-induced increases in thyroid-binding globulin also raise total thyroxine requirements, but this item asks specifically about placental metabolism.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 61, Endocrine Disorders (chapter starts p. 1089)",
@@ -8660,17 +8660,17 @@
     "id": "MD205-2NDSHIFT-B-086",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G1P0 with asymptomatic bacteriuria identified on a clean-catch urine culture at 12 weeks gestation yields greater than 100,000 CFU/mL of Escherichia coli. Why is antimicrobial treatment mandatory even in the complete absence of maternal urinary symptoms?",
+    "question": "A pregnant patient with untreated asymptomatic bacteriuria is counseled about possible pregnancy complications. Besides pyelonephritis, which adverse pregnancy outcome is associated with untreated bacteriuria?",
     "questionImage": null,
     "options": [
-      "Reducing the risk of gestational diabetes",
-      "Preventing fetal hemolytic disease",
+      "Preventing fetal cardiac conduction defects",
+      "Preventing neonatal structural renal duplication",
       "Minimizing progression to acute maternal pyelonephritis",
-      "Preventing congenital urinary tract obstruction"
+      "Increased risk of preterm birth and low birth weight"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Treat asymptomatic bacteriuria in pregnancy because untreated bacteriuria increases the risk of ascending infection and maternal pyelonephritis. A urine culture showing at least 100,000 CFU/mL of a single uropathogen supports treatment even without dysuria or frequency. Select an antibiotic based on culture susceptibility, gestational age, and safety in pregnancy.",
+      "text": "Untreated bacteriuria in pregnancy is associated with progression to pyelonephritis and adverse pregnancy outcomes, including preterm birth and low birth weight. Screening and treatment reduce maternal infectious morbidity.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 56, Renal and Urinary Tract Disorders (chapter starts p. 994)",
@@ -8685,17 +8685,17 @@
     "id": "MD205-2NDSHIFT-B-087",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 29-year-old G2P1 at 30 weeks gestation presents with a 24-hour history of anorexia, low-grade fever, and right-sided abdominal pain. Physical examination shows tenderness located high in the right flank above the iliac crest, with no tenderness at McBurney's point. Which anatomic alteration accounts for this atypical clinical presentation of acute appendicitis?",
+    "question": "A pregnant patient initially experiences periumbilical pain that later localizes to the right lower quadrant as appendiceal inflammation reaches the parietal peritoneum. Which mechanism explains the localization of pain?",
     "questionImage": null,
     "options": [
-      "Inferior and medial displacement of the appendix into the pelvis",
-      "Rotation of the appendix behind the liver in every pregnancy",
-      "Direct compression of the appendix by the fetal head",
-      "The gravid uterus displaces the cecum and appendix upward and laterally"
+      "Downward traction of the round ligaments pulling the appendix into the obturator canal",
+      "Lateral migration of the gallbladder causing referred tenderness to the right lower quadrant",
+      "Superior and lateral displacement of the cecum and appendix by the enlarging gravid uterus",
+      "Irritation of the parietal peritoneum overlying the inflamed appendix"
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "As the gravid uterus enlarges, the cecum and appendix may be displaced superiorly and laterally, so appendicitis can produce pain outside the usual right lower quadrant. The degree of displacement varies; pregnancy does not invariably move the appendix to one fixed location. Maintain a broad differential and use appropriate imaging.",
+      "text": "Early appendicitis causes poorly localized visceral pain; when inflammation reaches the adjacent parietal peritoneum, pain becomes localized and more sharply defined. Pregnancy can alter the location of the appendix, but the mechanism described here is peritoneal irritation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 57, Gastrointestinal Disorders (chapter starts p. 1012)",
@@ -8710,17 +8710,17 @@
     "id": "MD205-2NDSHIFT-B-088",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A pregnant patient at 22 weeks presents with right lower-quadrant pain, fever, and localized tenderness. Acute appendicitis is suspected. Which imaging study is the preferred initial investigation because it avoids ionizing radiation?",
+    "question": "A pregnant patient has persistent right lower-quadrant pain and fever. Graded-compression ultrasonography is nondiagnostic, but clinical suspicion for appendicitis remains high. Which imaging study is the preferred next investigation when available?",
     "questionImage": null,
     "options": [
-      "Graded-compression abdominal ultrasonography",
-      "MRI without gadolinium as the routine first test before ultrasound",
-      "Plain abdominal radiography as the routine first test",
-      "Contrast CT as the mandatory first test in every pregnancy"
+      "Technetium-99m labeled hepatobiliary iminodiacetic acid scanning",
+      "Abdominal and pelvic graded-compression ultrasonography",
+      "Contrast-enhanced abdominal and pelvic computed tomography",
+      "MRI of the abdomen and pelvis without gadolinium"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "Graded-compression ultrasonography is a reasonable first imaging study for suspected appendicitis in pregnancy because it avoids ionizing radiation. If ultrasound is nondiagnostic and suspicion remains, MRI without gadolinium is commonly used next where available. CT may be considered when necessary, but it is not the mandatory first study in every pregnant patient.",
+      "text": "When ultrasound is nondiagnostic and suspicion persists, MRI without gadolinium is commonly preferred in pregnancy because it provides additional diagnostic information without ionizing radiation. CT may be used when MRI is unavailable or urgent diagnosis requires it.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 57, Gastrointestinal Disorders (chapter starts p. 1012)",
@@ -8735,17 +8735,17 @@
     "id": "MD205-2NDSHIFT-B-089",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 28-year-old G1P0 at 16 weeks gestation presents with acute onset of severe, episodic, colicky right lower abdominal pain associated with nausea and vomiting. Bedside Doppler ultrasonography shows a 7 cm cystic right adnexal mass with absent arterial and venous blood flow. Which option best represents the management?",
+    "question": "A 23-year-old at 16 weeks has an incidentally detected 6-cm simple ovarian cyst. She has no pain, the cyst has thin walls without solid components, and Doppler flow is preserved. What is the most appropriate management?",
     "questionImage": null,
     "options": [
-      "Analgesia and discharge without reassessment of ovarian perfusion",
-      "Urgently assess and detorse the ovary, preserving it when feasible",
-      "Observe until the adnexal mass resolves despite suspected torsion",
-      "Emergency salpingectomy for presumed tubal ectopic pregnancy"
+      "Conservative observation with interval ultrasound and return precautions",
+      "Immediate surgical exploration via laparoscopy or laparotomy",
+      "Transvaginal needle aspiration of the cystic ovarian mass",
+      "Administration of intramuscular medroxyprogesterone acetate"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "The acute episodic pain, adnexal mass, and absent Doppler flow raise strong concern for ovarian torsion. Urgent surgical evaluation and detorsion are indicated to preserve ovarian function when possible; pregnancy is not a reason to delay necessary surgery. Doppler flow can sometimes be preserved in torsion, so normal flow would not fully exclude it.",
+      "text": "A simple-appearing, asymptomatic ovarian cyst without suspicious features or evidence of torsion can often be managed expectantly with interval imaging and clinical follow-up. Acute pain or concern for torsion requires urgent surgical assessment.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 57, Gastrointestinal Disorders (chapter starts p. 1012)",
@@ -8760,17 +8760,17 @@
     "id": "MD205-2NDSHIFT-B-090",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old G3P2 at 24 weeks gestation presents with severe right upper quadrant pain radiating to the right scapula after meals, accompanied by fever and leukocytosis. Ultrasonography confirms acute calculous cholecystitis with gallbladder wall thickening of 5 mm and pericholecystic fluid. Despite 48 hours of intravenous hydration and antibiotics, she develops intractable pain and peritoneal signs. What is the best management?",
+    "question": "A pregnant patient presents with fever, jaundice, right upper-quadrant pain, and hypotension. Ultrasound shows a common bile duct stone with biliary dilation, consistent with acute cholangitis. Which intervention provides urgent biliary decompression?",
     "questionImage": null,
     "options": [
-      "Continue antibiotics despite worsening peritoneal signs",
-      "Use cholecystostomy as definitive treatment in every pregnancy",
-      "Perform laparoscopic cholecystectomy after resuscitation and assessment",
-      "Defer all treatment until after delivery despite deterioration"
+      "Elective open cholecystectomy deferred until six weeks postpartum",
+      "Endoscopic retrograde cholangiopancreatography with biliary decompression",
+      "Oral dissolution therapy with chenodeoxycholic acid",
+      "Emergent laparoscopic cholecystectomy"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Acute cholecystitis that persists or worsens despite initial supportive care and antibiotics requires definitive treatment during pregnancy when indicated. Laparoscopic cholecystectomy can be performed during pregnancy; delaying necessary surgery solely until after delivery risks recurrent or progressive disease. The clinical severity and maternal-fetal status guide timing.",
+      "text": "Acute cholangitis with biliary obstruction requires urgent biliary decompression, commonly by ERCP, alongside antibiotics and resuscitation. Cholecystectomy may be performed subsequently when indicated.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 58, Hepatic, Biliary, and Pancreatic Disorders (chapter starts p. 1030)",
@@ -8785,17 +8785,17 @@
     "id": "MD205-2NDSHIFT-B-091",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "In a pregnant patient with prior abdominal or pelvic surgery, what is the most common cause of mechanical small-bowel obstruction?",
+    "question": "A pregnant patient with no history of abdominal surgery develops acute abdominal distention, pain, and obstipation. Imaging demonstrates a markedly dilated, displaced cecum with a coffee-bean configuration. What is the most likely cause of the bowel obstruction?",
     "questionImage": null,
     "options": [
-      "Primary intestinal volvulus in a patient without prior surgery",
-      "Intussusception caused by fetal movement",
-      "Congenital intestinal atresia presenting for the first time in pregnancy",
-      "Intraabdominal adhesive bands"
+      "Intussusception",
+      "Intraabdominal adhesive bands",
+      "Cecal volvulus",
+      "Incarcerated femoral hernia"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "Postoperative intra-abdominal adhesions are the leading cause of small-bowel obstruction in pregnancy, particularly in patients with previous cesarean delivery or other abdominal surgery. The history of surgery is the key risk factor; volvulus and intussusception are less common causes.",
+      "text": "A markedly dilated, displaced cecum with a coffee-bean appearance is characteristic of cecal volvulus. Adhesions are the most common cause of small-bowel obstruction in patients with prior abdominal surgery, but this patient has no surgical history and imaging localizes the twist to the cecum.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 57, Gastrointestinal Disorders (chapter starts p. 1012)",
@@ -8810,17 +8810,17 @@
     "id": "MD205-2NDSHIFT-B-092",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient at 32 weeks is evaluated after a minor motor-vehicle collision. Maternal assessment is reassuring, with no bleeding, uterine tenderness, contractions, or fetal-heart-rate abnormality. What is the usual minimum period of initial cardiotocographic observation before considering discharge?",
+    "question": "A pregnant patient at 32 weeks is evaluated after a motor vehicle collision. She has frequent uterine contractions and persistent uterine tenderness, although initial fetal monitoring is reassuring. How long should continuous fetal monitoring be continued because of these concerning findings?",
     "questionImage": null,
     "options": [
-      "At least 4 hours",
-      "Thirty minutes, regardless of symptoms",
-      "A fixed 48-hour admission for every minor trauma",
-      "No fetal monitoring is needed when maternal vital signs are normal"
+      "Thirty minutes",
+      "Four hours",
+      "At least 24 hours",
+      "Forty-eight hours"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "rationale": {
-      "text": "At least 4 hours of fetal monitoring is commonly recommended after trauma in a viable pregnancy when the initial assessment is reassuring. Monitoring should be extended, often to 24 hours or more, when contractions, uterine tenderness, bleeding, ruptured membranes, nonreassuring fetal status, or other concerning findings are present. Four hours is an initial observation period, not proof that delayed abruption is impossible.",
+      "text": "Trauma in pregnancy with contractions or uterine tenderness warrants extended monitoring, commonly at least 24 hours, because of the risk of delayed placental abruption and fetal compromise. Four hours is a usual minimum only when the initial assessment is reassuring and no concerning features are present.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 50, Critical Care and Trauma (chapter starts p. 881)",
@@ -8835,17 +8835,17 @@
     "id": "MD205-2NDSHIFT-B-093",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "For a low forceps or low vacuum-assisted vaginal birth, what is the minimum station of the fetal bony skull at the level of the ischial spines or below?",
+    "question": "During assessment for operative vaginal birth, the fetal head is at the level of the ischial spines. What is the minimum station that indicates engagement of the presenting part?",
     "questionImage": null,
     "options": [
-      "Any station if the cervix is not fully dilated",
-      "At least +2 station",
-      "At least −2 station",
-      "Engagement alone, regardless of station"
+      "Station zero",
+      "Station plus two",
+      "Station minus one",
+      "Station plus one"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "Low operative vaginal birth is defined by the leading point of the fetal skull at +2 station or lower (more advanced) but not yet on the pelvic floor. The cervix must be fully dilated, membranes ruptured, fetal position known, and all other prerequisites met. A station of +2 is the minimum for the low classification; this is not a blanket statement that every procedure is safe at that station.",
+      "text": "Engagement occurs when the biparietal diameter has passed through the pelvic inlet, conventionally corresponding to station 0. Low operative vaginal birth requires a more advanced station, generally +2 or lower.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 29, Operative Vaginal Delivery (chapter starts p. 533)",
@@ -8860,17 +8860,17 @@
     "id": "MD205-2NDSHIFT-B-094",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A clinician is considering vacuum-assisted vaginal birth for a fetus at 32 weeks. Which factor is a major reason vacuum extraction is generally avoided at this gestational age?",
+    "question": "A patient in the second stage of labor has a fully dilated cervix and a fetus in frank breech presentation. Which finding contraindicates vacuum-assisted vaginal delivery?",
     "questionImage": null,
     "options": [
-      "A fetal head in occiput-anterior position",
-      "A fully dilated cervix with the head at +2 station",
-      "Gestational age below 34 completed weeks",
-      "Maternal age above 30 years"
+      "Gestational age under thirty-four completed weeks",
+      "Breech presentation",
+      "Maternal exhaustion during active pushing",
+      "Fully dilated cervix in the second stage of labor"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "Vacuum-assisted vaginal birth is generally avoided before 34 completed weeks because the preterm fetal scalp and intracranial structures are more vulnerable to injury, including subgaleal and intracranial hemorrhage. Gestational age is only one prerequisite; fetal position, station, cervical dilation, operator skill, and urgency also matter.",
+      "text": "Vacuum extraction is designed for an appropriately positioned cephalic presenting head and is contraindicated in breech presentation. Breech delivery requires a different obstetric approach and specific expertise.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 29, Operative Vaginal Delivery (chapter starts p. 533)",
@@ -8885,17 +8885,17 @@
     "id": "MD205-2NDSHIFT-B-095",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 33-year-old primigravida delivers a 3,600 g infant via operative vacuum extraction. Two hours postpartum, the infant develops pallor, tachycardia, and a diffuse, fluctuant scalp swelling that crosses suture lines and expands into the neck and over the ear auricles. Which neonatal complication is described?",
+    "question": "A term newborn has diffuse, soft scalp edema after a prolonged vaginal delivery. The swelling crosses suture lines, is not associated with anemia or hemodynamic instability, and resolves over the next day. Which condition is most likely?",
     "questionImage": null,
     "options": [
-      "Cephalohematoma confined by cranial sutures",
-      "Caput succedaneum limited to subcutaneous tissue",
-      "Subperiosteal hemorrhage that does not cross sutures",
+      "Caput succedaneum",
+      "Linear parietal skull fracture",
+      "Cephalohematoma",
       "Subgaleal hemorrhage"
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 0,
     "rationale": {
-      "text": "The diffuse fluctuant scalp collection crosses suture lines and extends broadly, including toward the neck/ears, after vacuum extraction. This pattern is subgaleal hemorrhage, a potentially life-threatening blood loss into the subaponeurotic space.",
+      "text": "Caput succedaneum is superficial scalp edema that can cross suture lines and usually resolves spontaneously. Subgaleal hemorrhage is a potentially life-threatening blood collection associated with progressive swelling, pallor, tachycardia, and blood loss.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 33, Complications of the Term Newborn (chapter starts p. 599)",
@@ -8910,17 +8910,17 @@
     "id": "MD205-2NDSHIFT-B-096",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During vaginal breech birth, the fetal trunk has delivered and the aftercoming head remains extended. Which maneuver is used to maintain flexion and guide delivery of the aftercoming head?",
+    "question": "During vaginal delivery, the fetal head has delivered but the anterior shoulder is impacted behind the maternal symphysis. Which maneuver uses rotation of the posterior shoulder to dislodge the impacted anterior shoulder?",
     "questionImage": null,
     "options": [
+      "McRoberts maneuver",
       "Mauriceau-Smellie-Veit maneuver",
-      "McRoberts maneuver for shoulder dystocia",
-      "Zavanelli maneuver for impacted shoulder dystocia",
-      "Piper forceps as the specific maneuver to flex the aftercoming head"
+      "Zavanelli maneuver",
+      "Woods screw maneuver"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "The Mauriceau–Smellie–Veit maneuver is used to maintain flexion and deliver the aftercoming head during vaginal breech birth. The operator supports the fetal body and applies controlled pressure to promote flexion; excessive traction should be avoided. Piper forceps are another instrument that may assist delivery of the aftercoming head but are not the maneuver named in this question.",
+      "text": "The Woods screw maneuver rotates the shoulders to release an impacted shoulder in shoulder dystocia. Mauriceau-Smellie-Veit is used for the aftercoming head in breech delivery; McRoberts is an initial shoulder-dystocia maneuver.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 28, Singleton Breech Delivery (chapter starts p. 518)",
@@ -8935,17 +8935,17 @@
     "id": "MD205-2NDSHIFT-B-097",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Inspection of the perineum following an uncomplicated spontaneous vaginal delivery shows a laceration involving the vaginal epithelium, perineal body, and extending through the complete thickness of both the external and internal anal sphincter complexes. The rectal mucosa remains intact. What is the formal anatomic classification of this perineal injury?",
+    "question": "After vaginal delivery, a perineal laceration extends through the external and internal anal sphincters and into the anorectal mucosa. How is this injury classified?",
     "questionImage": null,
     "options": [
-      "First-degree laceration limited to vaginal mucosa and perineal skin",
-      "Third-degree OASIS, grade 3c (both anal sphincters torn)",
-      "Second-degree tear involving perineal muscles, with sphincters intact",
-      "Fourth-degree laceration extending through the anorectal mucosa"
+      "Third-degree perineal laceration",
+      "Fourth-degree perineal laceration",
+      "First-degree perineal laceration",
+      "Second-degree perineal laceration"
     ],
     "correctAnswer": 1,
     "rationale": {
-      "text": "This is a third-degree obstetric anal sphincter injury, specifically grade 3c: both the external and internal anal sphincters are completely disrupted, while the anorectal mucosa remains intact. A fourth-degree injury also involves the anorectal mucosa. Accurate classification matters because repair technique, counseling, and follow-up depend on the extent of injury.",
+      "text": "A fourth-degree perineal laceration extends through the anal sphincter complex and anorectal mucosa. A third-degree injury involves the anal sphincter but spares the anorectal mucosa.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery (chapter starts p. 498)",
@@ -8960,17 +8960,17 @@
     "id": "MD205-2NDSHIFT-B-098",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient undergoes repair of a third- or fourth-degree obstetric anal sphincter injury. Which perioperative antibiotic-prophylaxis approach is recommended to reduce postoperative wound infection?",
+    "question": "After repair of an obstetric anal sphincter injury, which bowel-management measure helps prevent straining and wound disruption during defecation?",
     "questionImage": null,
     "options": [
-      "Give one dose of broad-spectrum antibiotic during repair",
-      "Seven-day antibiotic course",
-      "Topical antibiotic ointment",
-      "Withhold prophylaxis; treat only if infection develops"
+      "Routine placement of a tight transvaginal gauze pack for 48 hours",
+      "Use of stool softeners to maintain soft bowel movements and avoid straining",
+      "Daily transrectal antiseptic irrigation with povidone-iodine",
+      "A single prophylactic dose of a broad-spectrum antibiotic"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "rationale": {
-      "text": "A single dose of broad-spectrum antibiotic prophylaxis at the time of obstetric anal sphincter injury repair is recommended to reduce postoperative wound infection and breakdown. Postoperative care also includes a bowel regimen to avoid constipation and straining, wound review, and follow-up for pain or continence symptoms. Routine prolonged antibiotic courses are not required for every uncomplicated repair.",
+      "text": "A bowel regimen using stool softeners or laxatives helps prevent constipation and straining after OASIS repair. A single perioperative broad-spectrum antibiotic dose is also recommended for infection prophylaxis, but it does not prevent mechanical strain during defecation.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 27, Vaginal Delivery (chapter starts p. 498)",
@@ -8985,17 +8985,17 @@
     "id": "MD205-2NDSHIFT-B-099",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with a prior cesarean delivery is being assessed for eligibility for trial of labor after cesarean (TOLAC). Which uterine incision is a contraindication to TOLAC because it involves the contractile upper uterine segment?",
+    "question": "A prior cesarean operative report documents a low-transverse uterine incision with a vertical extension into the upper uterine segment, creating an inverted T-shaped scar. Which incision type is documented?",
     "questionImage": null,
     "options": [
-      "Low-transverse incision confined to the lower uterine segment",
-      "Low-vertical incision confined to the lower uterine segment",
-      "Low-transverse scar extension confined to the lower uterine segment",
-      "Classical vertical incision involving the upper uterine segment"
+      "Low vertical uterine incision",
+      "Low transverse uterine incision",
+      "Classical vertical uterine incision",
+      "Inverted T-shaped incision"
     ],
     "correctAnswer": 3,
     "rationale": {
-      "text": "A prior classical vertical incision involves the contractile upper uterine segment and carries a substantially increased risk of uterine rupture; TOLAC is contraindicated. Low-transverse scars generally have the lowest rupture risk. A low-vertical incision confined to the lower segment may be considered individually, whereas extensions into the upper segment (such as T or J extensions) also preclude routine TOLAC. The stem asks specifically about a classical incision to avoid implying a precise risk ranking between all upper-segment scars.",
+      "text": "An inverted T-shaped incision consists of a low-transverse incision with a vertical extension into the upper uterine segment. It is associated with increased rupture risk and generally contraindicates TOLAC.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 31, Prior Cesarean Delivery (chapter starts p. 571)",
@@ -9010,17 +9010,17 @@
     "id": "MD205-2NDSHIFT-B-100",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 30-year-old G2P1 at 39 weeks gestation with one prior low transverse cesarean delivery is in active labor attempting a Trial of Labor After Cesarean (TOLAC). Suddenly, the patient complains of a sharp, tearing lower abdominal pain that persists between contractions. The continuous fetal heart tracing abruptly shows prolonged fetal bradycardia of 60 bpm. Examination shows immediate loss of fetal station from plus one back to minus three, cessation of uterine contractions, and maternal hypovolemia. What is the definitive diagnosis?",
+    "question": "At repeat cesarean delivery, a prior uterine scar is found to have a thin, translucent lower-segment window with intact serosa and no hemoperitoneum or fetal extrusion. The patient remained stable and had no acute fetal bradycardia. What is this finding?",
     "questionImage": null,
     "options": [
-      "Acute placental abruption with a concealed retroplacental clot",
-      "Umbilical cord prolapse causing acute fetal bradycardia",
+      "Normal transition to the second stage of labor",
       "Spontaneous symptomatic complete uterine rupture",
+      "High spinal block from epidural migration",
       "Scar dehiscence without full-thickness uterine rupture"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "rationale": {
-      "text": "The combination of persistent fetal bradycardia, sudden loss of fetal station, cessation of contractions, tearing abdominal pain, and maternal hypovolemia during TOLAC is highly concerning for complete uterine rupture. This requires immediate laparotomy and expedited delivery with maternal resuscitation; do not delay for confirmatory imaging.",
+      "text": "Uterine scar dehiscence is incomplete separation of the myometrium with intact serosa, often discovered incidentally at cesarean delivery. Complete rupture involves full-thickness disruption and may cause hemorrhage, fetal extrusion, and acute fetal compromise.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 31, Prior Cesarean Delivery (chapter starts p. 571)",
