@@ -6591,7 +6591,7 @@
       "Replace the placenta before attempting uterine replacement",
       "Administer high-dose oxytocin before attempting uterine replacement",
       "Proceed directly to hysterectomy without attempting repositioning",
-      "Promptly replace the uterus (Johnson maneuver); relax if needed, then give uterotonics"
+      "Replace uterus promptly (Johnson maneuver); relax if needed, then give uterotonics"
     ],
     "correctAnswer": 3,
     "rationale": {
