@@ -6763,10 +6763,10 @@
     "question": "A patient with severe placental abruption develops diffuse oozing from venipuncture sites after delivery. Her fibrinogen is 95 mg/dL, platelet count is 42,000/µL, and INR is 2.4. The massive transfusion protocol is underway. Which blood component is most specifically needed to rapidly replenish fibrinogen?",
     "questionImage": null,
     "options": [
-      "Platelet concentrate as the specific fibrinogen replacement",
+      "Platelet concentrate",
       "Packed red blood cells alone to correct the coagulation deficit",
       "Cryoprecipitate",
-      "Fresh frozen plasma to replace fibrinogen as the most concentrated source"
+      "Fresh frozen plasma"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -6816,7 +6816,7 @@
       "IV clindamycin 900 mg every 8 hours plus gentamicin",
       "IV ampicillin plus gentamicin in every case",
       "Oral doxycycline plus metronidazole",
-      "IV ceftriaxone alone without anaerobic coverage"
+      "IV ceftriaxone"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -6838,8 +6838,8 @@
     "question": "A 33-year-old woman is treated for acute post-cesarean endometritis with intravenous Clindamycin and Gentamicin. On postpartum Day 5 (after 72 hours of appropriate dual-agent antibiotic therapy), she remains febrile with erratic temperature spikes up to 39.4°C (103°F) accompanied by chills and tachycardia (HR 120 bpm). Repeated physical examination shows a non-tender abdomen, firm involuting uterus, clean healing Pfannenstiel incision, and clear breath sounds. Pelvic CT scan shows bilateral ovarian veins with luminal hypodense filling defects and vessel wall enhancement. What is the definitive management strategy for this patient?",
     "questionImage": null,
     "options": [
-      "Use oral antibiotics alone without anticoagulation",
-      "Start therapeutic IV heparin while continuing broad-spectrum antibiotics",
+      "Oral antibiotics alone",
+      "Therapeutic IV heparin plus broad-spectrum antibiotics",
       "Stop antibiotics and observe; ovarian vein thrombosis resolves spontaneously",
       "Perform immediate bilateral oophorectomy"
     ],
@@ -6963,10 +6963,10 @@
     "question": "A 33-year-old postpartum woman presents on postpartum Day 2 with high fever (39.8°C), profound hypotension (BP 72/40 mmHg), diffuse scarlatiniform erythroderma, and rapid multiorgan decompensation. Blood cultures identify Streptococcus pyogenes (Group A Streptococcus). Which antimicrobial agent must be added to the broad-spectrum beta-lactam regimen specifically to halt ribosomal protein synthesis and suppress bacterial exotoxin production in severe streptococcal toxic shock syndrome?",
     "questionImage": null,
     "options": [
-      "Vancomycin alone as definitive toxin-suppressing therapy",
-      "Metronidazole as the principal antistreptococcal agent",
+      "Vancomycin",
+      "Metronidazole",
       "IV Clindamycin",
-      "Gentamicin as monotherapy to suppress streptococcal toxin production"
+      "Gentamicin"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -7038,9 +7038,9 @@
     "question": "A 19-year-old G1P0 is seen for prenatal assessment at 10 weeks gestation with no vaginal bleeding or abdominal pain. A transvaginal ultrasound shows an intrauterine gestational sac containing a fetal pole with a crown-rump length of 12 mm, but there is complete absence of fetal cardiac motion confirmed by color Doppler over 60 seconds. The internal cervical os is tightly closed. The patient is diagnosed with a missed abortion and opts for medical management. Which option describes the recommended evidence-based pharmacologic regimen?",
     "questionImage": null,
     "options": [
-      "Oxytocin infusion as the routine first-line medical regimen",
+      "Oxytocin infusion",
       "Mifepristone 200 mg orally, then misoprostol 800 µg after 24–48 hours",
-      "Misoprostol alone without considering the combination regimen",
+      "Misoprostol alone",
       "Methotrexate for a confirmed intrauterine pregnancy loss"
     ],
     "correctAnswer": 1,
@@ -7515,7 +7515,7 @@
     "options": [
       "Tranexamic acid 1 g IV infused over 10 minutes",
       "Tranexamic acid 1 g IV pushed rapidly over 1 minute",
-      "Tranexamic acid 5 g IV as a rapid bolus before delivery in every patient",
+      "Tranexamic acid 5 g IV bolus",
       "Oral tranexamic acid only after all other hemorrhage interventions fail"
     ],
     "correctAnswer": 0,
@@ -7888,7 +7888,7 @@
     "question": "A 33-year-old G1P0 at 29 weeks gestation has confirmed preterm prelabor rupture of membranes. The maternal temperature is 36.8°C, white blood cell count is normal, and fetal monitoring is reassuring. Which antimicrobial regimen represents standard evidence-based latency therapy to prolong pregnancy and reduce neonatal morbidity?",
     "questionImage": null,
     "options": [
-      "Oral amoxicillin-clavulanate as the preferred latency regimen",
+      "Amoxicillin-clavulanate",
       "No antibiotics unless maternal fever develops",
       "Immediate delivery solely because PPROM is diagnosed at 29 weeks",
       "IV ampicillin plus erythromycin for 48 hours, then oral therapy to complete 7 days"
@@ -8114,9 +8114,9 @@
     "questionImage": null,
     "options": [
       "IV magnesium sulfate",
-      "Betamethasone to prevent maternal seizures",
-      "Nifedipine as the specific fetal neuroprotective agent",
-      "Magnesium sulfate solely to stop contractions until term"
+      "Betamethasone",
+      "Nifedipine",
+      "Magnesium sulfate as a tocolytic"
     ],
     "correctAnswer": 0,
     "rationale": {
@@ -8363,7 +8363,7 @@
     "question": "A 30-year-old G1P0 at 35 weeks gestation with preeclampsia with severe features is receiving an intravenous magnesium sulfate infusion for seizure prophylaxis. During hourly assessment, the nurse notes absent patellar deep tendon reflexes and a respiratory rate of 9 breaths per minute. Urine output over the past two hours has been 15 mL per hour. What is the immediate priority action?",
     "questionImage": null,
     "options": [
-      "Give sodium bicarbonate as the specific antidote",
+      "Sodium bicarbonate",
       "Continue infusion and repeat reflex examination in four hours",
       "Stop the magnesium sulfate infusion and give intravenous calcium gluconate",
       "Administer additional magnesium sulfate to restore reflexes"
@@ -8388,9 +8388,9 @@
     "question": "A 33-year-old G2P1 at 34 weeks gestation with preeclampsia presents with persistent severe blood pressure measurements of 170/115 mmHg. Which first-line antihypertensive regimen is appropriate for the rapid acute reduction of severe pregnancy-induced hypertension?",
     "questionImage": null,
     "options": [
-      "Oral methyldopa with reassessment the following day",
-      "Subcutaneous insulin as acute antihypertensive treatment",
-      "Oral aspirin as rescue treatment for severe-range blood pressure",
+      "Oral methyldopa",
+      "Subcutaneous insulin",
+      "Oral aspirin",
       "IV labetalol or intravenous hydralazine"
     ],
     "correctAnswer": 3,
@@ -8464,9 +8464,9 @@
     "questionImage": null,
     "options": [
       "Radioactive iodine ablation during pregnancy",
-      "Levothyroxine as treatment for overt hyperthyroidism",
+      "Levothyroxine",
       "Propylthiouracil",
-      "Methimazole as the preferred first-trimester drug in all cases"
+      "Methimazole"
     ],
     "correctAnswer": 2,
     "rationale": {
@@ -8488,8 +8488,8 @@
     "question": "A 33-year-old G2P1 at 33 weeks gestation presents with generalized, severe nocturnal pruritus that predominantly affects the palms of her hands and soles of her feet. Visual inspection of the skin shows excoriations without primary dermatologic eruptions or rash. Total serum bile acid concentration is 48 µmol/L, and liver transaminases are mildly elevated. What is the standard medical therapy of choice for this condition?",
     "questionImage": null,
     "options": [
-      "Oral cholestyramine as the preferred agent proven to prevent stillbirth",
-      "Systemic corticosteroids as routine first-line therapy",
+      "Cholestyramine",
+      "Systemic corticosteroids",
       "Deliver immediately at diagnosis, regardless of gestational age or bile acids",
       "Oral ursodeoxycholic acid"
     ],
@@ -8964,8 +8964,8 @@
     "questionImage": null,
     "options": [
       "Give one dose of broad-spectrum antibiotic during repair",
-      "Give every patient a routine 7-day antibiotic course",
-      "Topical antibiotic ointment alone without systemic prophylaxis",
+      "Seven-day antibiotic course",
+      "Topical antibiotic ointment",
       "Withhold prophylaxis; treat only if infection develops"
     ],
     "correctAnswer": 0,
