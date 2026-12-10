@@ -6591,7 +6591,7 @@
       "Replace the placenta before attempting uterine replacement",
       "Administer high-dose oxytocin before attempting uterine replacement",
       "Proceed directly to hysterectomy without attempting repositioning",
-      "Replace the uterus promptly (Johnson maneuver); relax it if needed, then give uterotonics"
+      "Promptly replace the uterus (Johnson maneuver); relax if needed, then give uterotonics"
     ],
     "correctAnswer": 3,
     "rationale": {
@@ -6913,7 +6913,7 @@
     "question": "On postpartum Day 4 following a cesarean delivery for chorioamnionitis, a 33-year-old woman has persistent low-grade fever. Inspection of her Pfannenstiel incision shows extensive erythema extending 4 cm beyond the incision margin, focal serosanguinous wound drainage, and exquisite localized tenderness. Gentle palpation yields separation of the skin and subcutaneous tissue down to the rectus fascia. The rectus fascia is intact on digital probing. Which option best represents the initial surgical management?",
     "questionImage": null,
     "options": [
-      "Open and debride the incision, irrigate, pack with moist gauze, and give IV antibiotics",
+      "Open, debride, irrigate, pack with moist gauze, and give IV antibiotics",
       "Close the wound primarily over infected tissue",
       "Use oral antibiotics alone while leaving the wound closed",
       "Explore the peritoneal cavity despite intact fascia and no intra-abdominal signs"
@@ -7065,7 +7065,7 @@
     "options": [
       "Give oral antibiotics and defer source control until outpatient review",
       "Use uterotonics alone without antimicrobial treatment",
-      "Start IV antibiotics and resuscitation; promptly evacuate the uterus for source control.",
+      "IV antibiotics and resuscitation, followed by prompt uterine evacuation",
       "Perform uterine evacuation before antibiotics and resuscitation"
     ],
     "correctAnswer": 2,
