@@ -4198,5 +4198,3385 @@
     "tags": [
       "Oncology"
     ]
+  },
+  {
+    "id": "MD204-2NDSHIFT-001",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 8-month-old boy has had four episodes of otitis media, two of pneumonia and one of sinusitis since age 6 months. His older brother died of sepsis in infancy. Examination shows no palpable tonsils or cervical lymph nodes. Serum IgG, IgA and IgM are all markedly decreased, and flow cytometry shows CD19+ B cells under 1% with normal CD3+ T cells. Which defect is most likely?",
+    "questionImage": null,
+    "options": [
+      "BTK mutation",
+      "ADA deficiency",
+      "CD40 ligand deficiency",
+      "WAS protein defect"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "BTK mutation: no mature B cells\n\nWhy the other choices are incorrect:\nB: ADA: SCID, low T cells\nC: CD40L: high IgM\nD: WAS: eczema, low platelets",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 1
+  },
+  {
+    "id": "MD204-2NDSHIFT-002",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-day-old infant has a generalized seizure. Serum calcium is 6.2 mg/dL with low parathyroid hormone. There is a loud systolic murmur, micrognathia, low-set ears and a short philtrum, and the chest X-ray shows no thymic shadow. Which embryologic failure best explains the findings?",
+    "questionImage": null,
+    "options": [
+      "Third and fourth pharyngeal pouches",
+      "First pharyngeal pouch",
+      "Second pharyngeal pouch",
+      "Rathke pouch"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "3rd/4th pouch: thymus, parathyroids\n\nWhy the other choices are incorrect:\nB: 1st pouch: middle ear\nC: 2nd pouch: tonsil\nD: Rathke: pituitary",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 2
+  },
+  {
+    "id": "MD204-2NDSHIFT-003",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-month-old boy has persistent oral thrush, chronic diarrhea, failure to thrive and Pneumocystis jirovecii pneumonia. The absolute lymphocyte count is 400/microL, and the chest X-ray shows no thymic shadow. He is awaiting hematopoietic stem cell transplantation. Which step is the most important in the meantime?",
+    "questionImage": null,
+    "options": [
+      "Withhold live vaccines; irradiated blood",
+      "Give scheduled live vaccines",
+      "IVIG and outpatient review",
+      "Thymectomy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "SCID: no live vaccines, irradiated blood\n\nWhy the other choices are incorrect:\nB: Live vaccines: disseminate\nC: IVIG: T cells unfixed\nD: Thymectomy: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 3
+  },
+  {
+    "id": "MD204-2NDSHIFT-004",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old boy has had a liver abscess due to Staphylococcus aureus, a lung infection caused by Aspergillus and a Serratia lymph node abscess. Immunoglobulin levels and CD4/CD8 counts are normal. Which test is most useful for confirming the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "DHR flow cytometry",
+      "CH50 assay",
+      "CD18/CD11 flow cytometry",
+      "Serum immunoglobulin levels"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "CGD: no oxidative burst (DHR)\n\nWhy the other choices are incorrect:\nB: CH50: complement\nC: CD18: LAD\nD: IgG/IgA/IgM: antibody",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 4
+  },
+  {
+    "id": "MD204-2NDSHIFT-005",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-week-old boy has an erythematous, oozing umbilical stump. The cord has not separated. White blood cell count is 48,000/microL with neutrophil predominance, but the wound has no pus. His mother reports that her sister's son died young from severe infections. Which mechanism explains this infant's disease?",
+    "questionImage": null,
+    "options": [
+      "CD18 (beta-2 integrin) defect",
+      "NADPH oxidase defect",
+      "LYST defect",
+      "Myeloperoxidase deficiency"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "LAD-1: CD18 adhesion defect\n\nWhy the other choices are incorrect:\nB: CGD: pus forms\nC: Chediak-Higashi: albinism\nD: MPO: usually silent",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 5
+  },
+  {
+    "id": "MD204-2NDSHIFT-006",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-year-old boy has silvery-gray hair, pale skin, photophobia with nystagmus and frequent pyogenic skin infections. A peripheral smear shows giant cytoplasmic granules in neutrophils. Which gene is most likely mutated?",
+    "questionImage": null,
+    "options": [
+      "LYST",
+      "ITGB2",
+      "CYBB",
+      "WAS"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Chediak-Higashi: LYST\n\nWhy the other choices are incorrect:\nB: ITGB2: LAD-1\nC: CYBB: CGD\nD: WAS: eczema, low platelets",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 6
+  },
+  {
+    "id": "MD204-2NDSHIFT-007",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-year-old boy has recurrent episodes of non-pruritic swelling of his face, hands and abdomen, once with hoarseness after a dental extraction. Antihistamines, epinephrine and glucocorticoids have had no effect. His father has similar episodes. Which laboratory pattern is expected between attacks?",
+    "questionImage": null,
+    "options": [
+      "Low C4, low C1 inhibitor",
+      "Normal C4, high tryptase",
+      "Low C3, C3 nephritic factor",
+      "Normal complement, eosinophilia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "HAE: low C4, low C1-INH\n\nWhy the other choices are incorrect:\nB: Tryptase: anaphylaxis\nC: C3 low: nephritis\nD: Eosinophilia: allergy",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 7
+  },
+  {
+    "id": "MD204-2NDSHIFT-008",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 14-year-old girl has had a second episode of meningococcal meningitis. Immunoglobulin levels, C3, C4 and neutrophil function are normal, but CH50 is essentially undetectable. Which defect is most likely?",
+    "questionImage": null,
+    "options": [
+      "C5 to C9 deficiency",
+      "C3 deficiency",
+      "C1 inhibitor deficiency",
+      "C2 or C4 deficiency"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "MAC (C5-C9) deficiency: Neisseria\n\nWhy the other choices are incorrect:\nB: C3: pyogenic, low C3\nC: C1-INH: angioedema\nD: C2/C4: lupus-like",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 8
+  },
+  {
+    "id": "MD204-2NDSHIFT-009",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old girl with recurrent sinusitis, giardiasis and celiac disease develops urticaria, wheeze and hypotension minutes after starting a red blood cell transfusion. Serum IgA is under 7 mg/dL, with normal IgG and IgM. What is the best precaution for future transfusions?",
+    "questionImage": null,
+    "options": [
+      "Washed red cells",
+      "Steroid and antihistamine premedication",
+      "Leukoreduced red cells",
+      "IVIG before transfusion"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "IgA deficiency: washed cells\n\nWhy the other choices are incorrect:\nB: Premeds: unreliable\nC: Leukoreduction: IgA stays\nD: IVIG: contains IgA",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 9
+  },
+  {
+    "id": "MD204-2NDSHIFT-010",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-year-old boy in a coastal city has year-round nasal itching, sneezing and clear rhinorrhea, worse at night and when bedding is changed. He rubs his nose upward, and has pale boggy nasal turbinates and infraorbital darkening. Symptoms occur most days and disturb his sleep. What is the best initial maintenance therapy?",
+    "questionImage": null,
+    "options": [
+      "Intranasal corticosteroid",
+      "Oral first-generation antihistamine",
+      "Topical oxymetazoline",
+      "Oral montelukast alone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Nasal steroid: best for persistent rhinitis\n\nWhy the other choices are incorrect:\nB: Sedating: not first line\nC: Decongestant: rebound\nD: Montelukast: weaker",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 10
+  },
+  {
+    "id": "MD204-2NDSHIFT-011",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-month-old girl has an itchy, weeping, erythematous eruption on the cheeks and extensor limbs. Her father has asthma and her mother has allergic rhinitis. Skin is dry, and her serum IgE is elevated. Loss of function in which gene is most strongly associated with this condition?",
+    "questionImage": null,
+    "options": [
+      "FLG",
+      "FOXP3",
+      "CD40LG",
+      "SERPING1"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Filaggrin: skin barrier\n\nWhy the other choices are incorrect:\nB: FOXP3: IPEX\nC: CD40LG: hyper-IgM\nD: SERPING1: angioedema",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 11
+  },
+  {
+    "id": "MD204-2NDSHIFT-012",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old boy develops itchy raised wheals that migrate over his trunk and limbs and resolve within hours, 2 days after a cold. He has no lip or tongue swelling, wheeze or vomiting. Which is the most appropriate treatment?",
+    "questionImage": null,
+    "options": [
+      "Cetirizine",
+      "IM epinephrine",
+      "Oral prednisone",
+      "Food-specific IgE panel"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Antihistamine: acute hives\n\nWhy the other choices are incorrect:\nB: Epinephrine: anaphylaxis only\nC: Steroids: not routine\nD: IgE panel: unneeded",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 12
+  },
+  {
+    "id": "MD204-2NDSHIFT-013",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 22-year-old woman has recurrent sinusitis and pneumonia since adolescence and chronic giardia diarrhea. IgG and IgA are low, B-cell count is normal, and she made no antibody response to pneumococcal vaccine. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Common variable immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "Selective IgA deficiency",
+      "Transient hypogammaglobulinemia of infancy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "CVID: low IgG/IgA, poor vaccine response\n\nWhy the other choices are incorrect:\nB: XLA: boys, no B cells\nC: Selective IgA: IgG normal\nD: Transient: infants only",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 13
+  },
+  {
+    "id": "MD204-2NDSHIFT-014",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 7-month-old with mild, infrequent colds has IgG 150 mg/dL, normal IgA and IgM, normal B-cell count and normal antibody titers after vaccines. What course is expected?",
+    "questionImage": null,
+    "options": [
+      "Spontaneous recovery by 2 to 4 years",
+      "Lifelong IVIG",
+      "Hematopoietic stem cell transplant",
+      "Thymic transplant"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Transient hypogammaglobulinemia: self-resolves\n\nWhy the other choices are incorrect:\nB: IVIG: not needed\nC: HSCT: for SCID\nD: Thymus: complete DiGeorge",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 14
+  },
+  {
+    "id": "MD204-2NDSHIFT-015",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old boy has Pneumocystis pneumonia and recurrent sinopulmonary infections. IgM is high, IgG and IgA are very low, and B-cell number is normal. Defect?",
+    "questionImage": null,
+    "options": [
+      "CD40 ligand on T cells",
+      "BTK",
+      "ADA",
+      "WAS protein"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "CD40L: no class switching\n\nWhy the other choices are incorrect:\nB: BTK: no B cells\nC: ADA: SCID\nD: WAS: eczema, low platelets",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 15
+  },
+  {
+    "id": "MD204-2NDSHIFT-016",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 1-year-old boy has eczema, petechiae and recurrent otitis. Platelets are 25,000/microL with small platelet volume. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Wiskott-Aldrich syndrome",
+      "Immune thrombocytopenia",
+      "Atopic dermatitis alone",
+      "Hyper-IgE syndrome"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "WAS: eczema, small platelets, infections\n\nWhy the other choices are incorrect:\nB: ITP: large platelets, no eczema\nC: Atopic dermatitis: platelets normal\nD: Hyper-IgE: platelets normal",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 16
+  },
+  {
+    "id": "MD204-2NDSHIFT-017",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A newborn has lymphopenia. Flow cytometry: CD3 5% (low), CD19 60% (normal), CD16/56 35% (normal). Which SCID type?",
+    "questionImage": null,
+    "options": [
+      "T-B+NK+ (IL-7R alpha deficiency)",
+      "T-B-NK+ (RAG deficiency)",
+      "T-B+NK- (common gamma chain)",
+      "T-B-NK- (ADA deficiency)"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "T low, B and NK present: IL-7R alpha\n\nWhy the other choices are incorrect:\nB: RAG: B absent\nC: Gamma chain: NK absent\nD: ADA: all low",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 17
+  },
+  {
+    "id": "MD204-2NDSHIFT-018",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A newborn screening dried blood spot shows undetectable T-cell receptor excision circles (TRECs). Which condition is suspected?",
+    "questionImage": null,
+    "options": [
+      "Severe combined immunodeficiency",
+      "X-linked agammaglobulinemia",
+      "Chronic granulomatous disease",
+      "Hereditary angioedema"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Low TREC: no new T cells\n\nWhy the other choices are incorrect:\nB: XLA: TREC normal\nC: CGD: TREC normal\nD: HAE: TREC normal",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Immunology and Immune Diseases (Week 12)"
+    ],
+    "module": "Module 7: Immunology and Immune Diseases (Week 12)",
+    "itemNumber": 18
+  },
+  {
+    "id": "MD204-2NDSHIFT-019",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 18-month-old drinks 1 liter of cow's milk daily. Hb 7.5 g/dL, MCV 60 fL, RDW 20%, ferritin 5 ng/mL. Best management?",
+    "questionImage": null,
+    "options": [
+      "Oral iron and limit milk",
+      "Blood transfusion",
+      "Vitamin B12 injection",
+      "Hemoglobin electrophoresis first"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Iron deficiency: iron, cut milk\n\nWhy the other choices are incorrect:\nB: Transfusion: if unstable\nC: B12: macrocytic\nD: Electrophoresis: if no response",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 19
+  },
+  {
+    "id": "MD204-2NDSHIFT-020",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old has Hb 9.0 g/dL, RBC 5.8 x10^12/L, MCV 60 fL, normal ferritin. Mentzer index is 10. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Beta-thalassemia trait",
+      "Iron deficiency",
+      "Anemia of chronic disease",
+      "Sideroblastic anemia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Mentzer under 13: thalassemia trait\n\nWhy the other choices are incorrect:\nB: Iron deficiency: Mentzer over 13\nC: ACD: ferritin high\nD: Sideroblastic: ringed sideroblasts",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 20
+  },
+  {
+    "id": "MD204-2NDSHIFT-021",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-year-old with juvenile arthritis has Hb 9.5, MCV 78, serum iron 25 (low), TIBC 200 (low), ferritin 300 (high). Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Anemia of chronic disease",
+      "Iron deficiency anemia",
+      "Beta-thalassemia trait",
+      "Lead poisoning"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Low TIBC, high ferritin: inflammation\n\nWhy the other choices are incorrect:\nB: Iron deficiency: TIBC high\nC: Thal trait: iron normal\nD: Lead: stippling",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 21
+  },
+  {
+    "id": "MD204-2NDSHIFT-022",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-month-old has pallor, hepatosplenomegaly, Hb 5 g/dL, MCV 55 fL, target cells, nucleated red cells and HbF 90% with no HbA. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Beta-thalassemia major",
+      "Alpha-thalassemia trait",
+      "Hemoglobin H disease",
+      "Sickle cell disease"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "No HbA: beta-zero homozygote\n\nWhy the other choices are incorrect:\nB: Alpha trait: mild, no anemia\nC: HbH: milder, HbA present\nD: Sickle: sickled cells",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 22
+  },
+  {
+    "id": "MD204-2NDSHIFT-023",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A stillborn at 32 weeks has hydrops fetalis and 90% Hb Barts. Both parents, of Southeast Asian descent, have microcytosis. Fetal genotype?",
+    "questionImage": null,
+    "options": [
+      "Four alpha-gene deletion",
+      "Three alpha-gene deletion",
+      "Two alpha-gene deletion in cis",
+      "Homozygous beta-zero"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "No alpha chains: gamma-4 (Barts)\n\nWhy the other choices are incorrect:\nB: Three: HbH disease\nC: Two: trait\nD: Beta-zero: not hydrops",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 23
+  },
+  {
+    "id": "MD204-2NDSHIFT-024",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-month-old with sickle cell anemia has painful swelling of the hands and feet. Which prophylaxis is most important?",
+    "questionImage": null,
+    "options": [
+      "Penicillin",
+      "Iron supplementation",
+      "Splenectomy",
+      "Aspirin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Functional asplenia: penicillin to age 5\n\nWhy the other choices are incorrect:\nB: Iron: overload risk\nC: Splenectomy: not prophylaxis\nD: Aspirin: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 24
+  },
+  {
+    "id": "MD204-2NDSHIFT-025",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old with sickle cell disease has fever, chest pain and a new infiltrate. SpO2 is 88%. Best management?",
+    "questionImage": null,
+    "options": [
+      "Antibiotics, oxygen and transfusion",
+      "Observation",
+      "Diuretics",
+      "Aspirin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Acute chest: antibiotics, oxygen, transfuse\n\nWhy the other choices are incorrect:\nB: Observation: dangerous\nC: Diuretics: not cardiac\nD: Aspirin: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 25
+  },
+  {
+    "id": "MD204-2NDSHIFT-026",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-year-old with sickle cell anemia has transcranial Doppler velocity above 200 cm/s on two studies. Next step?",
+    "questionImage": null,
+    "options": [
+      "Chronic transfusion program",
+      "Aspirin prophylaxis",
+      "Repeat screening in 5 years",
+      "Splenectomy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "High TCD: transfuse to prevent stroke\n\nWhy the other choices are incorrect:\nB: Aspirin: no proof\nC: Repeat later: stroke risk\nD: Splenectomy: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 26
+  },
+  {
+    "id": "MD204-2NDSHIFT-027",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old has jaundice, splenomegaly, MCHC 37 g/dL, spherocytes and a negative direct Coombs test. His father had a splenectomy. Best confirmatory test?",
+    "questionImage": null,
+    "options": [
+      "Eosin-5-maleimide binding",
+      "Hemoglobin electrophoresis",
+      "G6PD assay",
+      "Direct Coombs test"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Band 3 dye binding: low in HS\n\nWhy the other choices are incorrect:\nB: Electrophoresis: hemoglobinopathy\nC: G6PD: oxidant hemolysis\nD: Coombs: already negative",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 27
+  },
+  {
+    "id": "MD204-2NDSHIFT-028",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old boy passes dark urine after eating fava beans. Which finding on supravital stain supports the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Heinz bodies",
+      "Howell-Jolly bodies",
+      "Basophilic stippling",
+      "Schistocytes"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "G6PD: denatured hemoglobin\n\nWhy the other choices are incorrect:\nB: Howell-Jolly: asplenia\nC: Stippling: lead, thalassemia\nD: Schistocytes: MAHA",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 28
+  },
+  {
+    "id": "MD204-2NDSHIFT-029",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A mother with blood group O delivers an infant with group A. The infant is jaundiced at 12 hours, with spherocytes and a weakly positive direct Coombs test. Cause?",
+    "questionImage": null,
+    "options": [
+      "ABO incompatibility",
+      "Rh incompatibility",
+      "G6PD deficiency",
+      "Physiologic jaundice"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Mother O, baby A: hemolysis\n\nWhy the other choices are incorrect:\nB: Rh: mother Rh negative\nC: G6PD: Coombs negative\nD: Physiologic: after 24 hours",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 29
+  },
+  {
+    "id": "MD204-2NDSHIFT-030",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An Rh-negative mother with no antibodies delivers an Rh-positive infant. Which measure prevents sensitization?",
+    "questionImage": null,
+    "options": [
+      "Anti-D immunoglobulin within 72 hours",
+      "Maternal corticosteroids",
+      "Maternal phototherapy",
+      "Infant iron supplement"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Anti-D clears fetal Rh cells\n\nWhy the other choices are incorrect:\nB: Steroids: no role\nC: Phototherapy: infant only\nD: Iron: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 30
+  },
+  {
+    "id": "MD204-2NDSHIFT-031",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 8-year-old has jaundice and Hb 5 g/dL two weeks after a viral illness. Direct Coombs is positive for IgG. First-line treatment?",
+    "questionImage": null,
+    "options": [
+      "Corticosteroids",
+      "Splenectomy",
+      "Rituximab",
+      "Oral iron"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Warm AIHA: steroids first\n\nWhy the other choices are incorrect:\nB: Splenectomy: refractory\nC: Rituximab: second line\nD: Iron: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 31
+  },
+  {
+    "id": "MD204-2NDSHIFT-032",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-month-old fed only goat's milk has Hb 6 g/dL, MCV 110 fL and hypersegmented neutrophils. Most likely deficiency?",
+    "questionImage": null,
+    "options": [
+      "Folate",
+      "Iron",
+      "Vitamin B12",
+      "Vitamin K"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Goat's milk: low folate\n\nWhy the other choices are incorrect:\nB: Iron: microcytic\nC: B12: less likely here\nD: Vitamin K: bleeding",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 32
+  },
+  {
+    "id": "MD204-2NDSHIFT-033",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old with short stature, cafe-au-lait spots and absent thumbs has pancytopenia. Which test confirms the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Chromosome breakage test",
+      "Bone marrow aspirate alone",
+      "Hemoglobin electrophoresis",
+      "Direct Coombs test"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Fanconi: DNA repair defect\n\nWhy the other choices are incorrect:\nB: Marrow: not specific\nC: Electrophoresis: hemoglobinopathy\nD: Coombs: autoimmune",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 33
+  },
+  {
+    "id": "MD204-2NDSHIFT-034",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-month-old with a triphalangeal thumb has Hb 5 g/dL, macrocytosis, low reticulocytes, and normal white cells and platelets. First-line treatment?",
+    "questionImage": null,
+    "options": [
+      "Corticosteroids",
+      "Oral iron",
+      "Vitamin B12",
+      "Splenectomy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Diamond-Blackfan: steroids first\n\nWhy the other choices are incorrect:\nB: Iron: not deficient\nC: B12: not deficient\nD: Splenectomy: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 34
+  },
+  {
+    "id": "MD204-2NDSHIFT-035",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A previously healthy 2-year-old has pallor after a viral illness. Hb 6 g/dL, MCV normal, reticulocytes low, white cells and platelets normal. Expected course?",
+    "questionImage": null,
+    "options": [
+      "Spontaneous recovery",
+      "Corticosteroids",
+      "Stem cell transplant",
+      "Chronic transfusion"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Transient erythroblastopenia: self-limited\n\nWhy the other choices are incorrect:\nB: Steroids: not needed\nC: HSCT: not needed\nD: Chronic transfusion: not needed",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 35
+  },
+  {
+    "id": "MD204-2NDSHIFT-036",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old has petechiae and bruising two weeks after a viral illness. Platelets 12,000/microL, no mucosal bleeding, otherwise well, normal smear. Management?",
+    "questionImage": null,
+    "options": [
+      "Observation",
+      "Platelet transfusion",
+      "Splenectomy",
+      "Chemotherapy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Acute ITP: self-limited\n\nWhy the other choices are incorrect:\nB: Transfusion: only for major bleeding\nC: Splenectomy: chronic ITP\nD: Chemotherapy: leukemia",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 36
+  },
+  {
+    "id": "MD204-2NDSHIFT-037",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-month-old boy has a swollen painful knee after a minor fall. aPTT is prolonged, PT and platelets normal, factor VIII is 3%. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Factor VIII concentrate",
+      "Fresh frozen plasma",
+      "Aspirin",
+      "Vitamin K"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Hemophilia A: replace factor VIII\n\nWhy the other choices are incorrect:\nB: FFP: less specific\nC: Aspirin: worsens bleeding\nD: Vitamin K: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 37
+  },
+  {
+    "id": "MD204-2NDSHIFT-038",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A boy with hemarthrosis has a prolonged aPTT with normal PT, factor VIII and von Willebrand factor. Which factor is deficient?",
+    "questionImage": null,
+    "options": [
+      "Factor IX",
+      "Factor VIII",
+      "Factor XI",
+      "Factor VII"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Hemophilia B: factor IX\n\nWhy the other choices are incorrect:\nB: Factor VIII: normal here\nC: Factor XI: milder bleeding\nD: Factor VII: PT prolonged",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 38
+  },
+  {
+    "id": "MD204-2NDSHIFT-039",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 13-year-old girl has heavy menses and frequent nosebleeds. Bleeding time is prolonged, aPTT mildly prolonged, platelets normal. Initial therapy for mild disease?",
+    "questionImage": null,
+    "options": [
+      "Desmopressin",
+      "Factor VIII concentrate",
+      "Platelet transfusion",
+      "Vitamin K"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "vWD type 1: desmopressin\n\nWhy the other choices are incorrect:\nB: Factor VIII: severe disease\nC: Platelets: normal count\nD: Vitamin K: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 39
+  },
+  {
+    "id": "MD204-2NDSHIFT-040",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-day-old exclusively breastfed infant born at home has melena and bruising. PT and aPTT are prolonged with normal platelets. What would have prevented this?",
+    "questionImage": null,
+    "options": [
+      "Intramuscular vitamin K at birth",
+      "Oral iron",
+      "Fresh frozen plasma",
+      "Anti-D immunoglobulin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Vitamin K deficiency bleeding\n\nWhy the other choices are incorrect:\nB: Iron: no role\nC: FFP: treatment, not prevention\nD: Anti-D: Rh disease",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 40
+  },
+  {
+    "id": "MD204-2NDSHIFT-041",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old with meningococcal sepsis has widespread purpura. Which laboratory pattern fits DIC?",
+    "questionImage": null,
+    "options": [
+      "Low fibrinogen, high D-dimer",
+      "Low platelets only",
+      "Prolonged aPTT only",
+      "High fibrinogen"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "DIC: consumed factors, fibrin breakdown\n\nWhy the other choices are incorrect:\nB: Platelets only: ITP\nC: aPTT only: hemophilia\nD: Fibrinogen high: inflammation",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 41
+  },
+  {
+    "id": "MD204-2NDSHIFT-042",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-year-old has Hb 5 g/dL, hematocrit 25% (normal 40%) and reticulocytes 4%. The RPI is 1.25. Interpretation?",
+    "questionImage": null,
+    "options": [
+      "Inadequate marrow response",
+      "Appropriate hemolysis response",
+      "Acute blood loss response",
+      "Normal erythropoiesis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "RPI under 2: hypoproliferative\n\nWhy the other choices are incorrect:\nB: Hemolysis: RPI over 3\nC: Blood loss: RPI up\nD: Normal: no anemia",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 42
+  },
+  {
+    "id": "MD204-2NDSHIFT-043",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old has bloody diarrhea followed by pallor and oliguria. Smear shows schistocytes, platelets are 40,000/microL and creatinine is elevated. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Hemolytic uremic syndrome",
+      "Immune thrombocytopenia",
+      "Disseminated intravascular coagulation",
+      "Hereditary spherocytosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "STEC: schistocytes, kidney injury\n\nWhy the other choices are incorrect:\nB: ITP: no hemolysis\nC: DIC: PT prolonged\nD: HS: no kidney injury",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 43
+  },
+  {
+    "id": "MD204-2NDSHIFT-044",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old who eats paint chips has Hb 8 g/dL, basophilic stippling and blood lead 55 micrograms/dL. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Succimer chelation",
+      "Observation only",
+      "Iron alone",
+      "Transfusion"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Lead above 45: chelate\n\nWhy the other choices are incorrect:\nB: Observation: unsafe\nC: Iron alone: not enough\nD: Transfusion: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 44
+  },
+  {
+    "id": "MD204-2NDSHIFT-045",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-month-old fed well-water formula is cyanotic with SpO2 85% unresponsive to oxygen. Blood is chocolate-brown and PaO2 is normal. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Methylene blue",
+      "Hyperbaric oxygen",
+      "Exchange transfusion first",
+      "Hydroxocobalamin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Methemoglobinemia: methylene blue\n\nWhy the other choices are incorrect:\nB: Hyperbaric: not needed\nC: Exchange: last resort\nD: Hydroxocobalamin: cyanide",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 7: Pediatric Hematology (Week 13)"
+    ],
+    "module": "Module 7: Pediatric Hematology (Week 13)",
+    "itemNumber": 45
+  },
+  {
+    "id": "MD204-2NDSHIFT-046",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old has fever, bone pain, pallor and petechiae with hepatosplenomegaly. WBC is 85,000/microL with lymphoblasts that are TdT+, CD10+ and CD19+. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Precursor B-cell acute lymphoblastic leukemia",
+      "Acute myeloid leukemia",
+      "Burkitt lymphoma",
+      "Aplastic anemia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "TdT, CD10: precursor B-ALL\n\nWhy the other choices are incorrect:\nB: AML: MPO positive\nC: Burkitt: mature B cells\nD: Aplastic: marrow empty",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 46
+  },
+  {
+    "id": "MD204-2NDSHIFT-047",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which cytogenetic finding in childhood B-ALL carries the worst prognosis?",
+    "questionImage": null,
+    "options": [
+      "t(9;22) Philadelphia chromosome",
+      "t(12;21) ETV6-RUNX1",
+      "Hyperdiploidy",
+      "Age 4 years at diagnosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Philadelphia: poor risk\n\nWhy the other choices are incorrect:\nB: t(12;21): favorable\nC: Hyperdiploidy: favorable\nD: Age 1 to 10: favorable",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 47
+  },
+  {
+    "id": "MD204-2NDSHIFT-048",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 8-year-old with T-cell ALL and a mediastinal mass starts chemotherapy and develops potassium 6.8, phosphate 9, calcium 6.5 and uric acid 14 mg/dL. Which agent most rapidly lowers uric acid?",
+    "questionImage": null,
+    "options": [
+      "Rasburicase",
+      "Allopurinol",
+      "Probenecid",
+      "Furosemide"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Urate oxidase: breaks down uric acid\n\nWhy the other choices are incorrect:\nB: Allopurinol: prevents formation only\nC: Probenecid: not effective\nD: Furosemide: not first-line",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 48
+  },
+  {
+    "id": "MD204-2NDSHIFT-049",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child with ALL in remission relapses at sites where chemotherapy penetrates poorly. Which are the classic sanctuary sites?",
+    "questionImage": null,
+    "options": [
+      "Central nervous system and testes",
+      "Spleen and liver",
+      "Kidney and bladder",
+      "Lung and pleura"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Blood barriers: CNS and testes\n\nWhy the other choices are incorrect:\nB: Spleen, liver: reached\nC: Kidney, bladder: reached\nD: Lung, pleura: reached",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 49
+  },
+  {
+    "id": "MD204-2NDSHIFT-050",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 18-month-old with Down syndrome has pancytopenia and blasts with platelet-type markers (CD41, CD61). Most likely diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Acute megakaryoblastic leukemia",
+      "Precursor B-cell ALL",
+      "Chronic myeloid leukemia",
+      "T-cell ALL"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Down under 3 years: AML-M7\n\nWhy the other choices are incorrect:\nB: B-ALL: more common after age 3\nC: CML: rare in toddlers\nD: T-ALL: not platelet markers",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 50
+  },
+  {
+    "id": "MD204-2NDSHIFT-051",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-year-old has bruising, DIC and blasts with Auer rods, with t(15;17). Which treatment induces differentiation?",
+    "questionImage": null,
+    "options": [
+      "ATRA plus arsenic trioxide",
+      "Imatinib",
+      "Rituximab",
+      "Methotrexate alone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "PML-RARA: retinoic acid\n\nWhy the other choices are incorrect:\nB: Imatinib: CML\nC: Rituximab: CD20\nD: Methotrexate: not specific",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 51
+  },
+  {
+    "id": "MD204-2NDSHIFT-052",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 15-year-old has splenomegaly, WBC 200,000/microL with full myeloid maturation, low leukocyte alkaline phosphatase and t(9;22). Targeted therapy?",
+    "questionImage": null,
+    "options": [
+      "Imatinib",
+      "ATRA",
+      "Rituximab",
+      "Asparaginase"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "BCR-ABL: tyrosine kinase inhibitor\n\nWhy the other choices are incorrect:\nB: ATRA: APL\nC: Rituximab: CD20\nD: Asparaginase: ALL",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 52
+  },
+  {
+    "id": "MD204-2NDSHIFT-053",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 14-year-old has painless cervical nodes, fever and weight loss. Biopsy shows binucleate cells with owl-eye nucleoli. Which markers are expected?",
+    "questionImage": null,
+    "options": [
+      "CD15 and CD30",
+      "CD20 and CD3",
+      "CD10 and TdT",
+      "CD34 and MPO"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Reed-Sternberg: CD15+, CD30+\n\nWhy the other choices are incorrect:\nB: CD20, CD3: not RS cells\nC: CD10, TdT: lymphoblasts\nD: CD34, MPO: myeloblasts",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 53
+  },
+  {
+    "id": "MD204-2NDSHIFT-054",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old has a rapidly enlarging ileocecal mass. Biopsy shows a starry-sky pattern with t(8;14). Which gene is dysregulated?",
+    "questionImage": null,
+    "options": [
+      "MYC",
+      "BCL2",
+      "ALK",
+      "BCR-ABL"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Burkitt: MYC and IgH\n\nWhy the other choices are incorrect:\nB: BCL2: follicular\nC: ALK: anaplastic large cell\nD: BCR-ABL: CML",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 54
+  },
+  {
+    "id": "MD204-2NDSHIFT-055",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old has cough, orthopnea and facial swelling, with a large anterior mediastinal mass. What is the safest approach to diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Biopsy under local anesthesia, avoiding general anesthesia",
+      "Intubate and perform general anesthesia for biopsy",
+      "Radiotherapy before any tissue",
+      "Wait for tumor markers"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Airway collapse risk with sedation\n\nWhy the other choices are incorrect:\nB: Intubation: collapse risk\nC: Radiotherapy first: loses diagnosis\nD: Markers: delay",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 55
+  },
+  {
+    "id": "MD204-2NDSHIFT-056",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-year-old has morning headaches, vomiting and ataxia. MRI shows a midline cerebellar vermis mass. Biopsy shows small blue cells with Homer Wright rosettes. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Medulloblastoma",
+      "Pilocytic astrocytoma",
+      "Ependymoma",
+      "Craniopharyngioma"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Vermis mass, Homer Wright rosettes\n\nWhy the other choices are incorrect:\nB: Pilocytic: cyst, mural nodule\nC: Ependymoma: fourth ventricle\nD: Craniopharyngioma: suprasellar",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 56
+  },
+  {
+    "id": "MD204-2NDSHIFT-057",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 8-year-old has a cystic cerebellar hemisphere mass with an enhancing mural nodule. Which histologic feature is expected?",
+    "questionImage": null,
+    "options": [
+      "Rosenthal fibers",
+      "Homer Wright rosettes",
+      "Perivascular pseudorosettes",
+      "Psammoma bodies"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pilocytic astrocytoma: Rosenthal fibers\n\nWhy the other choices are incorrect:\nB: Homer Wright: medulloblastoma\nC: Pseudorosettes: ependymoma\nD: Psammoma: meningioma",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 57
+  },
+  {
+    "id": "MD204-2NDSHIFT-058",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-year-old has headaches, bitemporal hemianopia and growth failure. CT shows a calcified cystic suprasellar mass. From which tissue does it arise?",
+    "questionImage": null,
+    "options": [
+      "Rathke pouch remnants",
+      "Neural crest",
+      "Pineal parenchyma",
+      "Arachnoid cap cells"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Craniopharyngioma: Rathke pouch\n\nWhy the other choices are incorrect:\nB: Neural crest: other tumors\nC: Pineal: germinoma\nD: Arachnoid: meningioma",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 58
+  },
+  {
+    "id": "MD204-2NDSHIFT-059",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-year-old has diplopia from a sixth nerve palsy, facial weakness, ataxia and pyramidal signs over 3 weeks. MRI shows a diffusely enlarged pons. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Diffuse intrinsic pontine glioma",
+      "Medulloblastoma",
+      "Ependymoma",
+      "Craniopharyngioma"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pontine expansion, cranial nerve palsies\n\nWhy the other choices are incorrect:\nB: Medulloblastoma: vermis\nC: Ependymoma: ventricle\nD: Craniopharyngioma: suprasellar",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 59
+  },
+  {
+    "id": "MD204-2NDSHIFT-060",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old has an abdominal mass crossing the midline and opsoclonus-myoclonus. Which test best supports the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Urine VMA and HVA",
+      "Serum AFP",
+      "Serum beta-hCG",
+      "Urine 5-HIAA"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Neuroblastoma: catecholamine metabolites\n\nWhy the other choices are incorrect:\nB: AFP: hepatoblastoma, yolk sac\nC: hCG: germ cell\nD: 5-HIAA: carcinoid",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 60
+  },
+  {
+    "id": "MD204-2NDSHIFT-061",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which finding in neuroblastoma indicates the worst prognosis?",
+    "questionImage": null,
+    "options": [
+      "MYCN amplification",
+      "Age under 1 year",
+      "Stage 4S disease",
+      "High TrkA expression"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "MYCN: aggressive disease\n\nWhy the other choices are incorrect:\nB: Under 1 year: favorable\nC: Stage 4S: regresses\nD: TrkA: favorable",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 61
+  },
+  {
+    "id": "MD204-2NDSHIFT-062",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old has an asymptomatic flank mass that does not cross the midline, with hypertension and hematuria. What is the next step?",
+    "questionImage": null,
+    "options": [
+      "Imaging, then nephrectomy",
+      "Percutaneous biopsy",
+      "Repeated deep palpation",
+      "Observation"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Wilms: biopsy risks tumor spill\n\nWhy the other choices are incorrect:\nB: Biopsy: upstages\nC: Palpation: rupture risk\nD: Observation: delay",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 62
+  },
+  {
+    "id": "MD204-2NDSHIFT-063",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A newborn has aniridia and genitourinary anomalies. Deletion of WT1 on chromosome 11p13 predisposes to which tumor?",
+    "questionImage": null,
+    "options": [
+      "Wilms tumor",
+      "Neuroblastoma",
+      "Hepatoblastoma",
+      "Retinoblastoma"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "WAGR: WT1 deletion\n\nWhy the other choices are incorrect:\nB: Neuroblastoma: MYCN\nC: Hepatoblastoma: Beckwith-Wiedemann\nD: Retinoblastoma: RB1",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 63
+  },
+  {
+    "id": "MD204-2NDSHIFT-064",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old has proptosis from an orbital mass. Biopsy shows small round blue cells positive for desmin and myogenin. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Embryonal rhabdomyosarcoma",
+      "Retinoblastoma",
+      "Orbital cellulitis",
+      "Metastatic neuroblastoma"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Desmin, myogenin: skeletal muscle\n\nWhy the other choices are incorrect:\nB: Retinoblastoma: leukocoria\nC: Cellulitis: infection\nD: Neuroblastoma: catecholamines",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 64
+  },
+  {
+    "id": "MD204-2NDSHIFT-065",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 14-year-old has knee pain and a distal femur mass with elevated alkaline phosphatase. Which radiographic finding is typical?",
+    "questionImage": null,
+    "options": [
+      "Sunburst periosteal reaction with Codman triangle",
+      "Onion-skin lamellar reaction",
+      "Soap-bubble lesion",
+      "Punched-out lytic lesions"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Osteosarcoma: sunburst, Codman\n\nWhy the other choices are incorrect:\nB: Onion-skin: Ewing\nC: Soap-bubble: giant cell\nD: Punched-out: myeloma",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 65
+  },
+  {
+    "id": "MD204-2NDSHIFT-066",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old has femoral shaft pain, fever and an onion-skin periosteal reaction. Biopsy shows small round blue cells. Which translocation is expected?",
+    "questionImage": null,
+    "options": [
+      "t(11;22) EWSR1-FLI1",
+      "t(2;13) PAX3-FOXO1",
+      "t(8;14) MYC-IGH",
+      "t(9;22) BCR-ABL"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Ewing: EWSR1-FLI1\n\nWhy the other choices are incorrect:\nB: t(2;13): alveolar rhabdomyosarcoma\nC: t(8;14): Burkitt\nD: t(9;22): CML",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 66
+  },
+  {
+    "id": "MD204-2NDSHIFT-067",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An 18-month-old girl has a sacrococcygeal mass with markedly elevated serum tumor marker. Which marker?",
+    "questionImage": null,
+    "options": [
+      "Alpha-fetoprotein",
+      "Beta-hCG",
+      "LDH only",
+      "Urine VMA"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Yolk sac element: AFP\n\nWhy the other choices are incorrect:\nB: hCG: choriocarcinoma\nC: LDH: nonspecific\nD: VMA: neuroblastoma",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 8: Pediatric Oncology (Week 14)"
+    ],
+    "module": "Module 8: Pediatric Oncology (Week 14)",
+    "itemNumber": 67
+  },
+  {
+    "id": "MD204-2NDSHIFT-068",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old has a barking cough and stridor only when crying, with a steeple sign on neck X-ray and SpO2 97%. Best treatment?",
+    "questionImage": null,
+    "options": [
+      "Single-dose dexamethasone",
+      "Oral amoxicillin",
+      "Codeine cough suppressant",
+      "Humidified mist alone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Croup: steroids reduce swelling\n\nWhy the other choices are incorrect:\nB: Antibiotics: viral\nC: Codeine: unsafe\nD: Mist: no benefit",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 68
+  },
+  {
+    "id": "MD204-2NDSHIFT-069",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "What is the most common cause of croup?",
+    "questionImage": null,
+    "options": [
+      "Parainfluenza virus",
+      "Respiratory syncytial virus",
+      "Haemophilus influenzae type b",
+      "Corynebacterium diphtheriae"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Parainfluenza types 1 and 2\n\nWhy the other choices are incorrect:\nB: RSV: bronchiolitis\nC: Hib: epiglottitis\nD: Diphtheria: rare, vaccine",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 69
+  },
+  {
+    "id": "MD204-2NDSHIFT-070",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old with no Hib vaccination has high fever, drooling, muffled voice and sits leaning forward. What is the most important first step?",
+    "questionImage": null,
+    "options": [
+      "Secure the airway with an experienced team",
+      "Throat swab for culture",
+      "Lateral neck X-ray first",
+      "Intramuscular steroids"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Epiglottitis: airway first\n\nWhy the other choices are incorrect:\nB: Swab: may obstruct\nC: X-ray: delays airway\nD: Steroids: not enough",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 70
+  },
+  {
+    "id": "MD204-2NDSHIFT-071",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old had sudden choking while eating peanuts, then unilateral wheeze. X-ray shows hyperinflation of the right lung on expiration. Next step?",
+    "questionImage": null,
+    "options": [
+      "Rigid bronchoscopy",
+      "Bronchodilator trial",
+      "Oral antibiotics",
+      "Observation"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Foreign body: remove it\n\nWhy the other choices are incorrect:\nB: Bronchodilator: won't clear\nC: Antibiotics: no role\nD: Observation: risk of obstruction",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 71
+  },
+  {
+    "id": "MD204-2NDSHIFT-072",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child with croup has high fever, toxic appearance and thick purulent tracheal secretions, with no response to steroids. Most likely organism?",
+    "questionImage": null,
+    "options": [
+      "Staphylococcus aureus",
+      "Parainfluenza virus alone",
+      "Haemophilus influenzae type b",
+      "Respiratory syncytial virus"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Bacterial tracheitis: S. aureus\n\nWhy the other choices are incorrect:\nB: Parainfluenza: viral croup\nC: Hib: epiglottitis\nD: RSV: bronchiolitis",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 72
+  },
+  {
+    "id": "MD204-2NDSHIFT-073",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old has fever, neck stiffness, refusal to swallow and drooling. Lateral neck X-ray shows widened prevertebral space. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Retropharyngeal abscess",
+      "Epiglottitis",
+      "Croup",
+      "Foreign body ingestion"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Widened prevertebral space\n\nWhy the other choices are incorrect:\nB: Epiglottitis: thumb sign\nC: Croup: steeple sign\nD: Foreign body: radiopaque or history",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 73
+  },
+  {
+    "id": "MD204-2NDSHIFT-074",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A thriving 2-month-old has inspiratory stridor that is worse when supine or crying and better prone. Management?",
+    "questionImage": null,
+    "options": [
+      "Reassurance",
+      "Tracheostomy",
+      "Systemic steroids",
+      "Immediate surgery"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Laryngomalacia: resolves by 12-18 months\n\nWhy the other choices are incorrect:\nB: Tracheostomy: severe only\nC: Steroids: no role\nD: Surgery: only if severe",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 74
+  },
+  {
+    "id": "MD204-2NDSHIFT-075",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-month-old in December has rhinorrhea, wheeze, retractions and hyperinflation on chest X-ray. Which management is appropriate?",
+    "questionImage": null,
+    "options": [
+      "Oxygen, hydration and suctioning",
+      "Routine nebulized salbutamol",
+      "Systemic corticosteroids",
+      "Antibiotics"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Bronchiolitis: supportive care\n\nWhy the other choices are incorrect:\nB: Salbutamol: no benefit\nC: Steroids: no benefit\nD: Antibiotics: viral",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 75
+  },
+  {
+    "id": "MD204-2NDSHIFT-076",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A former 28-week premature infant still needs supplemental oxygen at 36 weeks postmenstrual age. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Bronchopulmonary dysplasia",
+      "Respiratory distress syndrome",
+      "Transient tachypnea of the newborn",
+      "Pulmonary hypoplasia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Oxygen at 36 weeks: BPD\n\nWhy the other choices are incorrect:\nB: RDS: acute, early\nC: TTN: resolves in days\nD: Hypoplasia: present at birth",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 76
+  },
+  {
+    "id": "MD204-2NDSHIFT-077",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 30-week premature infant has grunting and retractions at 2 hours. Chest X-ray shows ground-glass opacities with air bronchograms. Cause?",
+    "questionImage": null,
+    "options": [
+      "Surfactant deficiency",
+      "Retained fetal lung fluid",
+      "Meconium aspiration",
+      "Group B streptococcal pneumonia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Immature type II pneumocytes\n\nWhy the other choices are incorrect:\nB: Fluid retention: TTN\nC: Meconium: post-term\nD: GBS: may mimic, but term",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 77
+  },
+  {
+    "id": "MD204-2NDSHIFT-078",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A term infant born by cesarean section is tachypneic at 2 hours. X-ray shows fluid in the fissures and perihilar streaking. Symptoms resolve in 48 hours. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Transient tachypnea of the newborn",
+      "Respiratory distress syndrome",
+      "Meconium aspiration syndrome",
+      "Neonatal pneumonia"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Retained lung fluid: self-limited\n\nWhy the other choices are incorrect:\nB: RDS: preterm\nC: Meconium: stained fluid\nD: Pneumonia: sepsis signs",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 78
+  },
+  {
+    "id": "MD204-2NDSHIFT-079",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A post-term infant with meconium-stained fluid is cyanotic. SpO2 is higher in the right hand than the foot, and lung fields are clear. Best treatment?",
+    "questionImage": null,
+    "options": [
+      "Inhaled nitric oxide",
+      "Prostaglandin E1",
+      "Surfactant only",
+      "Digoxin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "PPHN: pulmonary vasodilator\n\nWhy the other choices are incorrect:\nB: PGE1: ductal-dependent lesions\nC: Surfactant: lung disease\nD: Digoxin: heart failure",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 79
+  },
+  {
+    "id": "MD204-2NDSHIFT-080",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-month-old has recurrent pneumonia, greasy stools, poor weight gain and salty-tasting skin. Which test confirms the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Sweat chloride test",
+      "Serum IgE",
+      "Hemoglobin electrophoresis",
+      "Chest CT"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Cystic fibrosis: sweat chloride over 60\n\nWhy the other choices are incorrect:\nB: IgE: allergy\nC: Electrophoresis: hemoglobin\nD: CT: not diagnostic",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 80
+  },
+  {
+    "id": "MD204-2NDSHIFT-081",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which CFTR mutation is the most common worldwide?",
+    "questionImage": null,
+    "options": [
+      "F508del",
+      "G551D",
+      "W1282X",
+      "R117H"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "F508del: misfolded CFTR\n\nWhy the other choices are incorrect:\nB: G551D: gating\nC: W1282X: common in Ashkenazi\nD: R117H: mild",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 81
+  },
+  {
+    "id": "MD204-2NDSHIFT-082",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 14-year-old with cystic fibrosis has chronic productive cough. Which organism most likely colonizes the airways?",
+    "questionImage": null,
+    "options": [
+      "Pseudomonas aeruginosa",
+      "Haemophilus influenzae type b",
+      "Streptococcus pyogenes",
+      "Escherichia coli"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Mucoid Pseudomonas in older CF\n\nWhy the other choices are incorrect:\nB: Hib: vaccine-preventable\nC: Strep pyogenes: pharyngitis\nD: E. coli: not typical",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 82
+  },
+  {
+    "id": "MD204-2NDSHIFT-083",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-month-old with cystic fibrosis in hot weather has sodium 125, chloride 85, potassium 3.0 mEq/L. Which acid-base disorder is expected?",
+    "questionImage": null,
+    "options": [
+      "Hypochloremic metabolic alkalosis",
+      "Hyperchloremic metabolic acidosis",
+      "Respiratory alkalosis",
+      "Respiratory acidosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pseudo-Bartter: salt loss\n\nWhy the other choices are incorrect:\nB: Hyperchloremic acidosis: diarrhea\nC: Resp alkalosis: hyperventilation\nD: Resp acidosis: hypoventilation",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 83
+  },
+  {
+    "id": "MD204-2NDSHIFT-084",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A tall, thin 16-year-old has sudden pleuritic chest pain and dyspnea. Exam shows hyperresonance and absent breath sounds on the left. X-ray shows a 40% pneumothorax. Management?",
+    "questionImage": null,
+    "options": [
+      "Needle aspiration or chest tube",
+      "Observation only",
+      "Thoracotomy",
+      "Antibiotics"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Large symptomatic: drain\n\nWhy the other choices are incorrect:\nB: Observation: small only\nC: Thoracotomy: recurrent\nD: Antibiotics: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 84
+  },
+  {
+    "id": "MD204-2NDSHIFT-085",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A trauma patient has hypotension, distended neck veins, tracheal deviation and absent breath sounds on one side. Immediate action?",
+    "questionImage": null,
+    "options": [
+      "Needle decompression",
+      "Chest X-ray first",
+      "Chest CT",
+      "Endotracheal intubation first"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Tension pneumothorax: decompress\n\nWhy the other choices are incorrect:\nB: X-ray: delays\nC: CT: delays\nD: Intubation: worsens",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 85
+  },
+  {
+    "id": "MD204-2NDSHIFT-086",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-year-old with pneumonia remains febrile after 72 hours of antibiotics. Pleural fluid is purulent with pH 6.9, glucose 30 mg/dL. Management?",
+    "questionImage": null,
+    "options": [
+      "Chest tube drainage with antibiotics",
+      "Antibiotics alone",
+      "Diuretics",
+      "Repeated needle thoracentesis only"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Empyema: drain\n\nWhy the other choices are incorrect:\nB: Antibiotics alone: fails\nC: Diuretics: not cardiac\nD: Needle only: loculates",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 86
+  },
+  {
+    "id": "MD204-2NDSHIFT-087",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which pleural fluid finding indicates an exudate?",
+    "questionImage": null,
+    "options": [
+      "Pleural-to-serum protein ratio above 0.5",
+      "Pleural LDH below 200 U/L",
+      "Pleural-to-serum LDH ratio below 0.6",
+      "Fluid pH of 7.6"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Light criteria: protein over 0.5\n\nWhy the other choices are incorrect:\nB: LDH low: transudate\nC: LDH ratio low: transudate\nD: pH 7.6: transudate",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 87
+  },
+  {
+    "id": "MD204-2NDSHIFT-088",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which is the most common congenital chest wall deformity?",
+    "questionImage": null,
+    "options": [
+      "Pectus excavatum",
+      "Pectus carinatum",
+      "Poland syndrome",
+      "Scoliosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pectus excavatum: sunken sternum\n\nWhy the other choices are incorrect:\nB: Carinatum: less common\nC: Poland: rare\nD: Scoliosis: spine",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 88
+  },
+  {
+    "id": "MD204-2NDSHIFT-089",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 7-year-old has recurrent night cough, wheeze with exercise and a family history of atopy. Which test best confirms the diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Spirometry with bronchodilator response",
+      "Chest CT",
+      "Sweat chloride test",
+      "Bronchoscopy"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Reversible airflow obstruction\n\nWhy the other choices are incorrect:\nB: CT: not diagnostic\nC: Sweat chloride: CF\nD: Bronchoscopy: invasive",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 89
+  },
+  {
+    "id": "MD204-2NDSHIFT-090",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-year-old with asthma has severe dyspnea and retractions. Peak flow is 50% of predicted. First-line treatment?",
+    "questionImage": null,
+    "options": [
+      "Inhaled salbutamol and systemic corticosteroid",
+      "Antibiotics",
+      "Intravenous aminophylline first",
+      "Oral antihistamine"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Beta agonist plus steroid\n\nWhy the other choices are incorrect:\nB: Antibiotics: viral trigger\nC: Aminophylline: toxic, second line\nD: Antihistamine: no role",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 90
+  },
+  {
+    "id": "MD204-2NDSHIFT-091",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-year-old has asthma symptoms more than twice weekly and wakes at night twice monthly. Preferred controller?",
+    "questionImage": null,
+    "options": [
+      "Low-dose inhaled corticosteroid",
+      "Oral montelukast alone",
+      "Long-acting beta agonist alone",
+      "Daily oral prednisone"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Persistent asthma: inhaled steroid\n\nWhy the other choices are incorrect:\nB: Montelukast: second line\nC: LABA alone: unsafe\nD: Oral prednisone: toxic daily",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 91
+  },
+  {
+    "id": "MD204-2NDSHIFT-092",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "During an asthma attack a tachypneic child has PaCO2 40 mmHg. Why is this concerning?",
+    "questionImage": null,
+    "options": [
+      "It signals impending respiratory failure",
+      "It is normal and reassuring",
+      "It shows hyperventilation",
+      "It shows metabolic compensation"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Should be low: fatigue\n\nWhy the other choices are incorrect:\nB: Normal: misleading\nC: Hyperventilation: PaCO2 low\nD: Metabolic: not here",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 92
+  },
+  {
+    "id": "MD204-2NDSHIFT-093",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old has fever, cough and respiratory rate of 50/min, with no chest indrawing or danger signs. Best management?",
+    "questionImage": null,
+    "options": [
+      "Oral amoxicillin at home",
+      "Intravenous ceftriaxone admission",
+      "Azithromycin and chest CT",
+      "Observation without antibiotics"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Fast-breathing pneumonia: oral amoxicillin\n\nWhy the other choices are incorrect:\nB: Ceftriaxone: severe cases\nC: Azithromycin, CT: unnecessary\nD: No antibiotics: bacterial risk",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 93
+  },
+  {
+    "id": "MD204-2NDSHIFT-094",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 3-year-old has cough, fever and tachypnea. SpO2 is 97% on room air, there is no chest indrawing or danger sign, and he feeds well. His mother can bring him back for review. How is this classified and managed under the Philippine pCAP guideline?",
+    "questionImage": null,
+    "options": [
+      "Non-severe pCAP (A or B): outpatient oral amoxicillin",
+      "Severe pCAP (C): admit for IV ampicillin",
+      "Very severe pCAP (D): ICU admission",
+      "Non-severe pCAP: chest X-ray and macrolide first"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "pCAP A or B: outpatient amoxicillin\n\nWhy the other choices are incorrect:\nB: Severe pCAP: needs indrawing, hypoxia\nC: pCAP D: respiratory failure\nD: A or B: no X-ray, amoxicillin first",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 94
+  },
+  {
+    "id": "MD204-2NDSHIFT-095",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old with complete Hib vaccination has chest indrawing, SpO2 91% and cannot feed (pCAP C). Which empiric antibiotic is recommended?",
+    "questionImage": null,
+    "options": [
+      "Penicillin G",
+      "Ampicillin",
+      "Oral amoxicillin",
+      "Ceftriaxone plus vancomycin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "pCAP C, Hib complete: penicillin G\n\nWhy the other choices are incorrect:\nB: Ampicillin: Hib incomplete or unknown\nC: Oral amoxicillin: non-severe only\nD: Ceftriaxone, vancomycin: not first-line",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 95
+  },
+  {
+    "id": "MD204-2NDSHIFT-096",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 14-month-old with chest indrawing and hypoxia (pCAP C) has not completed Hib vaccination. Which empiric antibiotic is recommended?",
+    "questionImage": null,
+    "options": [
+      "Ampicillin",
+      "Penicillin G",
+      "Oral amoxicillin",
+      "Oral azithromycin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "pCAP C, Hib incomplete: ampicillin\n\nWhy the other choices are incorrect:\nB: Penicillin G: Hib complete\nC: Oral amoxicillin: non-severe only\nD: Azithromycin: not first-line",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 96
+  },
+  {
+    "id": "MD204-2NDSHIFT-097",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which finding in a child with pneumonia indicates severe pCAP requiring admission?",
+    "questionImage": null,
+    "options": [
+      "Cyanosis",
+      "Fever alone",
+      "Cough with clear rhinorrhea",
+      "Mild tachypnea with normal SpO2"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Cyanosis: respiratory failure sign\n\nWhy the other choices are incorrect:\nB: Fever alone: not severity\nC: Rhinorrhea: not severity\nD: Mild tachypnea: non-severe",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 97
+  },
+  {
+    "id": "MD204-2NDSHIFT-098",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old with non-severe pCAP is still febrile after 72 hours of oral amoxicillin. What is appropriate?",
+    "questionImage": null,
+    "options": [
+      "Reevaluate and change or add an antibiotic",
+      "Stop all antibiotics",
+      "Repeat CRP to judge response",
+      "Continue the same dose for two weeks"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "No response at 72 hours: reassess\n\nWhy the other choices are incorrect:\nB: Stopping: untreated\nC: CRP: not for response\nD: Same dose: no benefit",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 98
+  },
+  {
+    "id": "MD204-2NDSHIFT-099",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old has high fever, chills and lobar consolidation. Most common bacterial cause?",
+    "questionImage": null,
+    "options": [
+      "Streptococcus pneumoniae",
+      "Staphylococcus aureus",
+      "Mycoplasma pneumoniae",
+      "Klebsiella pneumoniae"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pneumococcus: lobar pneumonia\n\nWhy the other choices are incorrect:\nB: S. aureus: post-influenza\nC: Mycoplasma: interstitial\nD: Klebsiella: rare",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 99
+  },
+  {
+    "id": "MD204-2NDSHIFT-100",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old has a gradual dry cough, headache and low-grade fever. X-ray shows patchy infiltrates worse than exam findings. Cold agglutinins are positive. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Azithromycin",
+      "Amoxicillin",
+      "Ceftriaxone",
+      "Oseltamivir"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Mycoplasma: no cell wall\n\nWhy the other choices are incorrect:\nB: Amoxicillin: beta-lactam fails\nC: Ceftriaxone: beta-lactam fails\nD: Oseltamivir: influenza",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 100
+  },
+  {
+    "id": "MD204-2NDSHIFT-101",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child's spirometry shows FVC 55%, FEV1 58%, FEV1/FVC 0.95 and low total lung capacity. Pattern?",
+    "questionImage": null,
+    "options": [
+      "Restrictive",
+      "Obstructive",
+      "Normal",
+      "Mixed"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Low volumes, high ratio\n\nWhy the other choices are incorrect:\nB: Obstructive: ratio low\nC: Normal: values low\nD: Mixed: ratio low",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 101
+  },
+  {
+    "id": "MD204-2NDSHIFT-102",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child with chronic wet cough, clubbing and recurrent infections needs imaging for suspected bronchiectasis. Best test?",
+    "questionImage": null,
+    "options": [
+      "High-resolution CT",
+      "Plain chest X-ray",
+      "Sputum culture",
+      "Spirometry"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "HRCT: dilated airways\n\nWhy the other choices are incorrect:\nB: X-ray: insensitive\nC: Culture: organism only\nD: Spirometry: function only",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 9: Pediatric Respiratory Diseases (Week 15)"
+    ],
+    "module": "Module 9: Pediatric Respiratory Diseases (Week 15)",
+    "itemNumber": 102
+  },
+  {
+    "id": "MD204-2NDSHIFT-103",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which is the most common congenital heart defect?",
+    "questionImage": null,
+    "options": [
+      "Ventricular septal defect",
+      "Atrial septal defect",
+      "Patent ductus arteriosus",
+      "Tetralogy of Fallot"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "VSD: about 30 percent\n\nWhy the other choices are incorrect:\nB: ASD: less common\nC: PDA: less common\nD: TOF: cyanotic",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 103
+  },
+  {
+    "id": "MD204-2NDSHIFT-104",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 6-week-old with a large ventricular septal defect has tachypnea, sweating with feeds and hepatomegaly. Initial management?",
+    "questionImage": null,
+    "options": [
+      "Furosemide and caloric support",
+      "Immediate surgery at 1 week",
+      "Prostaglandin E1",
+      "Indomethacin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Left-to-right shunt: treat failure first\n\nWhy the other choices are incorrect:\nB: Surgery: after medical therapy\nC: PGE1: ductal-dependent\nD: Indomethacin: closes PDA",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 104
+  },
+  {
+    "id": "MD204-2NDSHIFT-105",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 5-year-old has a wide fixed split second heart sound and a systolic ejection murmur at the left upper sternal border. ECG shows rsR' in V1. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Secundum atrial septal defect",
+      "Ventricular septal defect",
+      "Patent ductus arteriosus",
+      "Coarctation of the aorta"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Fixed split S2: ASD\n\nWhy the other choices are incorrect:\nB: VSD: holosystolic\nC: PDA: continuous murmur\nD: Coarctation: weak femoral pulses",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 105
+  },
+  {
+    "id": "MD204-2NDSHIFT-106",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A premature infant has a continuous machinery murmur, bounding pulses and a wide pulse pressure. Which drug promotes closure?",
+    "questionImage": null,
+    "options": [
+      "Indomethacin or ibuprofen",
+      "Prostaglandin E1",
+      "Digoxin",
+      "Propranolol"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Prostaglandin inhibitors close PDA\n\nWhy the other choices are incorrect:\nB: PGE1: keeps duct open\nC: Digoxin: failure\nD: Propranolol: no effect",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 106
+  },
+  {
+    "id": "MD204-2NDSHIFT-107",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which congenital heart defect is most associated with Down syndrome?",
+    "questionImage": null,
+    "options": [
+      "Atrioventricular septal defect",
+      "Tetralogy of Fallot",
+      "Coarctation of the aorta",
+      "Transposition of the great arteries"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Endocardial cushion defect\n\nWhy the other choices are incorrect:\nB: TOF: 22q11\nC: Coarctation: Turner\nD: TGA: infant of diabetic mother",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 107
+  },
+  {
+    "id": "MD204-2NDSHIFT-108",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-day-old collapses with shock, absent femoral pulses and arm blood pressure higher than leg. Immediate treatment?",
+    "questionImage": null,
+    "options": [
+      "Prostaglandin E1 infusion",
+      "Indomethacin",
+      "Digoxin",
+      "Oral beta blocker"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Coarctation: reopen the duct\n\nWhy the other choices are incorrect:\nB: Indomethacin: closes duct\nC: Digoxin: too slow\nD: Beta blocker: worsens shock",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 108
+  },
+  {
+    "id": "MD204-2NDSHIFT-109",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old has hypertension, weak femoral pulses and a systolic murmur. Which chest X-ray finding is characteristic?",
+    "questionImage": null,
+    "options": [
+      "Rib notching and a 3 sign",
+      "Boot-shaped heart",
+      "Snowman sign",
+      "Egg-on-a-string heart"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Collaterals erode ribs\n\nWhy the other choices are incorrect:\nB: Boot-shaped: Tetralogy\nC: Snowman: anomalous venous return\nD: Egg on string: TGA",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 109
+  },
+  {
+    "id": "MD204-2NDSHIFT-110",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 2-year-old has an ejection click and a crescendo-decrescendo systolic murmur at the left upper sternal border. Echo shows severe valvar pulmonary stenosis. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Balloon valvuloplasty",
+      "Surgical VSD closure",
+      "Indomethacin",
+      "Prostaglandin E1"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Pulmonary stenosis: dilate valve\n\nWhy the other choices are incorrect:\nB: VSD closure: wrong lesion\nC: Indomethacin: PDA\nD: PGE1: duct-dependent",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 110
+  },
+  {
+    "id": "MD204-2NDSHIFT-111",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old with an uncorrected large VSD develops cyanosis and clubbing, with right-to-left flow on echo. Mechanism?",
+    "questionImage": null,
+    "options": [
+      "Reversal of shunt from pulmonary vascular disease",
+      "Aortic override",
+      "Coronary artery anomaly",
+      "Valve regurgitation"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Eisenmenger syndrome\n\nWhy the other choices are incorrect:\nB: Override: Tetralogy\nC: Coronary: other disease\nD: Regurgitation: not shunt",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 111
+  },
+  {
+    "id": "MD204-2NDSHIFT-112",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A healthy 4-year-old has a soft, vibratory, musical systolic murmur at the left lower sternal border that changes with position. ECG and echo are normal. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Innocent (Still) murmur",
+      "Ventricular septal defect",
+      "Hypertrophic cardiomyopathy",
+      "Aortic stenosis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Still murmur: benign\n\nWhy the other choices are incorrect:\nB: VSD: harsh\nC: HCM: Valsalva\nD: Aortic stenosis: click",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 112
+  },
+  {
+    "id": "MD204-2NDSHIFT-113",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "What is the most common presentation of heart failure in infants?",
+    "questionImage": null,
+    "options": [
+      "Tachypnea and feeding difficulty with sweating",
+      "Peripheral edema",
+      "Ascites",
+      "Orthopnea"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Infants: feeding and breathing\n\nWhy the other choices are incorrect:\nB: Edema: late\nC: Ascites: late\nD: Orthopnea: older children",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 113
+  },
+  {
+    "id": "MD204-2NDSHIFT-114",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which drug reduces afterload and is a standard long-term therapy in children with heart failure?",
+    "questionImage": null,
+    "options": [
+      "ACE inhibitor",
+      "Digoxin",
+      "Furosemide",
+      "Hydrochlorothiazide"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "ACE inhibitor: afterload reduction\n\nWhy the other choices are incorrect:\nB: Digoxin: symptoms only\nC: Furosemide: symptoms only\nD: Thiazide: symptoms only",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 114
+  },
+  {
+    "id": "MD204-2NDSHIFT-115",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 9-year-old has fever and migratory polyarthritis two weeks after a sore throat. Which is a major Jones criterion?",
+    "questionImage": null,
+    "options": [
+      "Migratory polyarthritis",
+      "Fever",
+      "Elevated ESR",
+      "Prolonged PR interval"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Major: carditis, arthritis, chorea\n\nWhy the other choices are incorrect:\nB: Fever: minor\nC: ESR: minor\nD: PR interval: minor",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 115
+  },
+  {
+    "id": "MD204-2NDSHIFT-116",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which valve is most often affected in acute rheumatic carditis?",
+    "questionImage": null,
+    "options": [
+      "Mitral valve",
+      "Aortic valve",
+      "Tricuspid valve",
+      "Pulmonic valve"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Mitral first\n\nWhy the other choices are incorrect:\nB: Aortic: second\nC: Tricuspid: rare\nD: Pulmonic: rare",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 116
+  },
+  {
+    "id": "MD204-2NDSHIFT-117",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 10-year-old girl has emotional lability and purposeless involuntary movements three months after streptococcal pharyngitis. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Sydenham chorea",
+      "Tourette syndrome",
+      "Huntington disease",
+      "Wilson disease"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Late rheumatic major criterion\n\nWhy the other choices are incorrect:\nB: Tourette: stereotyped tics\nC: Huntington: adult\nD: Wilson: liver signs",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 117
+  },
+  {
+    "id": "MD204-2NDSHIFT-118",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which is the preferred secondary prophylaxis after rheumatic fever?",
+    "questionImage": null,
+    "options": [
+      "Benzathine penicillin G every 3 to 4 weeks",
+      "Daily oral amoxicillin",
+      "Monthly azithromycin",
+      "Weekly oral erythromycin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Prevents recurrence\n\nWhy the other choices are incorrect:\nB: Amoxicillin: not standard\nC: Azithromycin: monthly not used\nD: Erythromycin: not standard",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 118
+  },
+  {
+    "id": "MD204-2NDSHIFT-119",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which drug is first-line for the arthritis of acute rheumatic fever?",
+    "questionImage": null,
+    "options": [
+      "Aspirin or naproxen",
+      "Corticosteroids",
+      "Methotrexate",
+      "Colchicine"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Anti-inflammatory: NSAIDs\n\nWhy the other choices are incorrect:\nB: Steroids: severe carditis\nC: Methotrexate: no role\nD: Colchicine: gout",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 119
+  },
+  {
+    "id": "MD204-2NDSHIFT-120",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 4-year-old after a viral illness has an enlarged heart with ejection fraction 25%. What is the most common cause of dilated cardiomyopathy in children?",
+    "questionImage": null,
+    "options": [
+      "Viral myocarditis or idiopathic",
+      "Chronic hypertension",
+      "Alcohol",
+      "Doxorubicin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Usually post-viral\n\nWhy the other choices are incorrect:\nB: Hypertension: adults\nC: Alcohol: adults\nD: Doxorubicin: cancer survivors",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 120
+  },
+  {
+    "id": "MD204-2NDSHIFT-121",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 15-year-old athlete has exertional syncope, a systolic murmur that increases with Valsalva and a family history of sudden death. Underlying cause?",
+    "questionImage": null,
+    "options": [
+      "Beta-myosin heavy chain mutation",
+      "Dystrophin mutation",
+      "Coxsackie B myocarditis",
+      "Anthracycline toxicity"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "HCM: sarcomere gene\n\nWhy the other choices are incorrect:\nB: Dystrophin: Duchenne\nC: Coxsackie: dilated\nD: Anthracycline: dilated",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 121
+  },
+  {
+    "id": "MD204-2NDSHIFT-122",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which drug is first-line in symptomatic hypertrophic obstructive cardiomyopathy?",
+    "questionImage": null,
+    "options": [
+      "Beta blocker",
+      "Digoxin",
+      "Furosemide",
+      "Nitroglycerin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Slows rate, relaxes ventricle\n\nWhy the other choices are incorrect:\nB: Digoxin: worsens\nC: Furosemide: worsens\nD: Nitroglycerin: worsens",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 122
+  },
+  {
+    "id": "MD204-2NDSHIFT-123",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child has dyspnea, hepatomegaly and ascites. Echo shows normal ventricular size and ejection fraction with biatrial enlargement and diastolic dysfunction. Diagnosis?",
+    "questionImage": null,
+    "options": [
+      "Restrictive cardiomyopathy",
+      "Dilated cardiomyopathy",
+      "Hypertrophic cardiomyopathy",
+      "Constrictive pericarditis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Stiff ventricle, large atria\n\nWhy the other choices are incorrect:\nB: Dilated: low EF\nC: HCM: thick septum\nD: Constrictive: calcified pericardium",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 123
+  },
+  {
+    "id": "MD204-2NDSHIFT-124",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A 12-year-old has sharp chest pain worse when supine and better leaning forward, a friction rub and diffuse ST elevation with PR depression. Treatment?",
+    "questionImage": null,
+    "options": [
+      "Ibuprofen plus colchicine",
+      "Antibiotics",
+      "Thrombolysis",
+      "Immediate pericardiocentesis"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Viral pericarditis: anti-inflammatory\n\nWhy the other choices are incorrect:\nB: Antibiotics: viral\nC: Thrombolysis: infarct\nD: Pericardiocentesis: tamponade only",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 124
+  },
+  {
+    "id": "MD204-2NDSHIFT-125",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "A child with a pericardial effusion has hypotension, muffled heart sounds, distended neck veins and pulsus paradoxus. Next step?",
+    "questionImage": null,
+    "options": [
+      "Pericardiocentesis",
+      "Diuretics",
+      "Fluid restriction",
+      "Digoxin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Tamponade: drain\n\nWhy the other choices are incorrect:\nB: Diuretics: lower preload\nC: Fluid restriction: harmful\nD: Digoxin: no benefit",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 125
+  },
+  {
+    "id": "MD204-2NDSHIFT-126",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which ECG finding is characteristic of an atrioventricular septal defect?",
+    "questionImage": null,
+    "options": [
+      "Superior (left) axis deviation",
+      "Right axis deviation only",
+      "Delta wave",
+      "Peaked T waves"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Displaced conduction tissue\n\nWhy the other choices are incorrect:\nB: Right axis: ASD secundum\nC: Delta wave: WPW\nD: Peaked T: hyperkalemia",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 126
+  },
+  {
+    "id": "MD204-2NDSHIFT-127",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "What is the best initial imaging test for suspected structural congenital heart disease?",
+    "questionImage": null,
+    "options": [
+      "Echocardiography",
+      "Cardiac MRI",
+      "CT angiography",
+      "Cardiac catheterization"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Echo: noninvasive, detailed\n\nWhy the other choices are incorrect:\nB: MRI: advanced\nC: CT: advanced, radiation\nD: Catheter: invasive",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 127
+  },
+  {
+    "id": "MD204-2NDSHIFT-128",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which marker is the most specific for myocardial injury?",
+    "questionImage": null,
+    "options": [
+      "Troponin I or T",
+      "CK-MB",
+      "LDH",
+      "Myoglobin"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Cardiac-specific\n\nWhy the other choices are incorrect:\nB: CK-MB: less specific\nC: LDH: nonspecific\nD: Myoglobin: nonspecific",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 128
+  },
+  {
+    "id": "MD204-2NDSHIFT-129",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "An infant with respiratory distress has markedly elevated BNP. What does this suggest?",
+    "questionImage": null,
+    "options": [
+      "Heart failure",
+      "Asthma",
+      "Pneumonia alone",
+      "Foreign body aspiration"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "Wall stretch releases BNP\n\nWhy the other choices are incorrect:\nB: Asthma: BNP normal\nC: Pneumonia: BNP normal\nD: Foreign body: BNP normal",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 129
+  },
+  {
+    "id": "MD204-2NDSHIFT-130",
+    "subject": "Pediatrics",
+    "topic": "2nd Shifting",
+    "question": "Which test best defines aortic arch and collateral anatomy in an older child with suspected coarctation, without ionizing radiation?",
+    "questionImage": null,
+    "options": [
+      "Cardiac MRI",
+      "CT angiography",
+      "Chest X-ray",
+      "Cardiac catheterization"
+    ],
+    "correctAnswer": 0,
+    "rationale": {
+      "text": "MRI: no radiation\n\nWhy the other choices are incorrect:\nB: CT: radiation\nC: X-ray: limited\nD: Catheter: invasive",
+      "images": []
+    },
+    "source": "MD204 Revised 2nd Shifting Examination",
+    "tags": [
+      "2nd Shifting",
+      "MD204",
+      "Module 10: Pediatric Cardiovascular Diseases (Week 16)"
+    ],
+    "module": "Module 10: Pediatric Cardiovascular Diseases (Week 16)",
+    "itemNumber": 130
   }
 ]
