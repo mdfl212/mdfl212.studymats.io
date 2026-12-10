@@ -6735,7 +6735,7 @@
     "id": "MD205-2NDSHIFT-B-009",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A patient with postpartum hemorrhage is first assessed 12 hours after birth. The team considers tranexamic acid. Which timing statement best reflects the evidence-based treatment window for TXA in postpartum hemorrhage?",
+    "question": "A patient with postpartum hemorrhage is first assessed 12 hours after birth. The team reviews the evidence-based timing for tranexamic acid. Which statement is incorrect?",
     "questionImage": null,
     "options": [
       "TXA should be administered prophylactically before delivery in every birth",
@@ -7610,17 +7610,17 @@
     "id": "MD205-2NDSHIFT-B-044",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During first-trimester ultrasound of twins, the intertwin membrane inserts into the placenta with a triangular wedge of chorionic tissue at its base. What is this sonographic sign called, and what chorionicity does it support?",
+    "question": "A first-trimester ultrasound shows a single placental mass in a twin pregnancy. The intertwin membrane inserts into the placenta at a right angle, without a triangular chorionic projection. Which sonographic sign supports monochorionic-diamniotic placentation?",
     "questionImage": null,
     "options": [
+      "T-sign",
+      "Double bubble sign",
       "Lambda sign",
-      "T-sign, supporting monochorionic diamniotic placentation",
-      "A single placental mass without membrane assessment",
-      "Cord entanglement, diagnostic of dichorionicity"
+      "Keyhole sign"
     ],
     "correctAnswer": 0,
     "rationale": {
-      "text": "The lambda or twin-peak sign is a triangular projection of chorionic tissue at the base of the intertwin membrane and supports dichorionicity. The T-sign, with a thin membrane meeting the placenta at a right angle, supports monochorionic diamniotic placentation. Ultrasound assessment should include the placental mass, membrane insertion, and fetal number.",
+      "text": "The T-sign is produced when the thin intertwin membrane meets the single placenta at a right angle and supports monochorionic-diamniotic placentation. The lambda sign indicates dichorionicity.",
       "images": []
     },
     "source": "Williams Obstetrics, 26e, Ch. 48, Multifetal Pregnancy (chapter starts p. 838)",
@@ -8363,7 +8363,7 @@
     "question": "A patient receiving magnesium sulfate for seizure prophylaxis develops absent deep tendon reflexes and respiratory depression. The infusion is stopped. Which medication is the specific antidote for magnesium toxicity?",
     "questionImage": null,
     "options": [
-      "Stop the magnesium sulfate infusion and administer intravenous calcium gluconate",
+      "Administer intravenous sodium bicarbonate as the specific antidote",
       "Administer intravenous furosemide to accelerate renal magnesium clearance",
       "Intravenous calcium gluconate",
       "Increase the magnesium sulfate infusion rate to prevent eclamptic convulsions"
