@@ -6760,7 +6760,7 @@
     "id": "MD205-2NDSHIFT-B-010",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 36-year-old G4P3 with severe abruptio placentae delivers a stillborn infant and develops massive postpartum hemorrhage secondary to acute consumptive disseminated intravascular coagulation (DIC). Vital signs are: BP 74/42 mmHg, HR 138 bpm. Point-of-care laboratory evaluation shows: Hemoglobin 6.2 g/dL, Platelets 42,000/µL, PT/INR 2.4, and plasma Fibrinogen 95 mg/dL. Massive Transfusion Protocol (MTP) is activated. In addition to infusing Packed Red Blood Cells (PRBCs) and Fresh Frozen Plasma (FFP) in a balanced 1:1 ratio, which transfusion product is specifically required to rapidly correct this patient's critical fibrinogen deficit to achieve the minimum target threshold (>200 mg/dL)?",
+    "question": "A patient with severe placental abruption develops diffuse oozing from venipuncture sites after delivery. Her fibrinogen is 95 mg/dL, platelet count is 42,000/µL, and INR is 2.4. The massive transfusion protocol is underway. Which blood component is most specifically needed to rapidly replenish fibrinogen?",
     "questionImage": null,
     "options": [
       "Platelet concentrate as the specific fibrinogen replacement",
@@ -7210,7 +7210,7 @@
     "id": "MD205-2NDSHIFT-B-028",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Following administration of single-dose systemic methotrexate for an unruptured tubal ectopic pregnancy, on which post-treatment surveillance days must serum beta-hCG levels be measured to document the mandatory minimum 15% decline required to confirm therapeutic success?",
+    "question": "A patient receiving single-dose methotrexate for a stable tubal ectopic pregnancy returns for scheduled biochemical follow-up. Which two post-treatment days are used to assess the initial β-hCG response, with a required decline of at least 15% between measurements?",
     "questionImage": null,
     "options": [
       "Day 4 and Day 7",
@@ -7335,7 +7335,7 @@
     "id": "MD205-2NDSHIFT-B-033",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During an emergent cesarean delivery performed for severe placental abruption, the obstetrician inspects the uterus and observes widespread, dark purplish-blue, ecchymotic extravasation of blood dissecting throughout the entire myometrium and beneath the uterine serosa. Which named clinical condition is present?",
+    "question": "At cesarean delivery for severe placental abruption, the surgeon finds the uterine surface diffusely blue-purple and ecchymotic because blood has infiltrated the myometrium and extended beneath the serosa. What is this uterine manifestation called?",
     "questionImage": null,
     "options": [
       "Amniotic fluid embolism with isolated pulmonary vascular collapse",
@@ -7485,7 +7485,7 @@
     "id": "MD205-2NDSHIFT-B-039",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Under the core framework of Patient Blood Management in Obstetrics, which intervention represents the primary target of Pillar 1?",
+    "question": "A hospital is implementing the three-pillar Patient Blood Management framework for obstetric patients. Which activity belongs to the first pillar, performed before delivery or surgery?",
     "questionImage": null,
     "options": [
       "Preventing all cesarean deliveries to reduce operative blood loss",
@@ -7535,7 +7535,7 @@
     "id": "MD205-2NDSHIFT-B-041",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A 36-year-old G4P3 with suspected placenta previa presents with unprovoked vaginal bleeding. Which clinical scenario represents an absolute indication for immediate delivery regardless of gestational age?",
+    "question": "A patient with placenta previa develops ongoing heavy vaginal bleeding despite initial resuscitation. Her blood pressure remains unstable and the fetal tracing becomes persistently abnormal. Which finding makes immediate delivery necessary regardless of gestational age?",
     "questionImage": null,
     "options": [
       "A low-lying placenta without bleeding or maternal compromise",
@@ -7560,7 +7560,7 @@
     "id": "MD205-2NDSHIFT-B-042",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which obstetric complication represents the leading trigger for acute consumptive coagulopathy and Disseminated Intravascular Coagulation in pregnancy?",
+    "question": "A patient with extensive placental separation develops diffuse bleeding and laboratory evidence of consumptive coagulopathy. Which obstetric event is the classic precipitating cause of this acute DIC?",
     "questionImage": null,
     "options": [
       "Intrahepatic cholestasis without coagulopathy",
@@ -7585,7 +7585,7 @@
     "id": "MD205-2NDSHIFT-B-043",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "In monozygotic twinning embryology, cleavage of the fertilized ovum occurring between Days 4 and 8 post-fertilization results in which specific anatomical placental and membrane configuration?",
+    "question": "Ultrasound in a twin pregnancy shows one shared chorion and two separate amniotic sacs. Which timing of monozygotic embryonic division most commonly produces this monochorionic-diamniotic arrangement?",
     "questionImage": null,
     "options": [
       "Dichorionic diamniotic twins from early cleavage",
@@ -7610,7 +7610,7 @@
     "id": "MD205-2NDSHIFT-B-044",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "On a first-trimester pelvic ultrasound at 8 weeks gestation, the presence of which sonographic sign reliably confirms a dichorionic diamniotic twin pregnancy by demonstrating a triangular projection of placental tissue extending into the base of the dividing inter-twin septum?",
+    "question": "During first-trimester ultrasound of twins, the intertwin membrane inserts into the placenta with a triangular wedge of chorionic tissue at its base. What is this sonographic sign called, and what chorionicity does it support?",
     "questionImage": null,
     "options": [
       "Lambda sign",
@@ -7685,7 +7685,7 @@
     "id": "MD205-2NDSHIFT-B-047",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which vascular connection across a shared monochorionic placenta is primarily responsible for the development of Twin-to-Twin Transfusion Syndrome?",
+    "question": "A monochorionic twin pregnancy develops unequal fetal blood volumes because one twin transfers blood through a deep placental vessel connection to the other. Which type of anastomosis is the principal mechanism underlying TTTS?",
     "questionImage": null,
     "options": [
       "Superficial bidirectional arterio-arterial anastomoses as the primary mechanism",
@@ -7935,7 +7935,7 @@
     "id": "MD205-2NDSHIFT-B-057",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "In asymmetric fetal growth restriction secondary to chronic uteroplacental insufficiency, which hemodynamic compensatory response accounts for the clinical phenomenon known as the brain-sparing effect?",
+    "question": "A growth-restricted fetus with chronic placental insufficiency has increased resistance in the umbilical artery and reduced resistance in the middle cerebral artery. What fetal circulatory adaptation explains this Doppler pattern?",
     "questionImage": null,
     "options": [
       "Reduced fetal cardiac output with selective hepatic hyperperfusion",
@@ -8010,7 +8010,7 @@
     "id": "MD205-2NDSHIFT-B-060",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "According to standard obstetrical classifications, which gestational age tier defines very preterm birth?",
+    "question": "A newborn is delivered at 30 weeks and 5 days of gestation. According to standard gestational-age categories, how should this birth be classified?",
     "questionImage": null,
     "options": [
       "Birth occurring between twenty-eight and thirty-one weeks plus six days",
@@ -8185,7 +8185,7 @@
     "id": "MD205-2NDSHIFT-B-067",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "At what precise gestational age does an ongoing pregnancy transition from late term to postterm gestation?",
+    "question": "A pregnancy has reached 42 weeks and 0 days without delivery. Which standardized gestational-age category now applies?",
     "questionImage": null,
     "options": [
       "At 40 weeks plus 0 days",
@@ -8210,7 +8210,7 @@
     "id": "MD205-2NDSHIFT-B-068",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "A neonate delivered at 42 weeks plus 3 days exhibits long thin extremities, loose wrinkled peeling parchment-like skin, prominent fingernails, advanced alertness, and yellow-green meconium staining of the skin and umbilical cord. Which clinical syndrome is described?",
+    "question": "A newborn delivered at 42 weeks and 3 days is thin, has loose peeling skin and long nails, and is stained with meconium. Which post-term complication pattern is represented?",
     "questionImage": null,
     "options": [
       "Clifford syndrome",
@@ -8310,7 +8310,7 @@
     "id": "MD205-2NDSHIFT-B-072",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which clinical or laboratory finding in a preeclamptic patient fulfills the diagnostic criteria for preeclampsia with severe features?",
+    "question": "A patient with preeclampsia has persistent right upper-quadrant pain and AST/ALT values more than twice the upper limit of normal. Which diagnostic feature does this laboratory finding establish?",
     "questionImage": null,
     "options": [
       "Serum transaminases elevated to twice the upper limit of normal",
@@ -8335,7 +8335,7 @@
     "id": "MD205-2NDSHIFT-B-073",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "What are the three cardinal diagnostic components that comprise the laboratory criteria for HELLP syndrome?",
+    "question": "A pregnant patient develops microangiopathic hemolysis, elevated aminotransferases, and thrombocytopenia. Which syndrome is defined by this triad?",
     "questionImage": null,
     "options": [
       "Leukocytosis, fever, and uterine tenderness",
@@ -8510,7 +8510,7 @@
     "id": "MD205-2NDSHIFT-B-080",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Which congenital anomaly is most specifically characteristic of pregestational maternal diabetes mellitus with poor glycemic control during early embryogenesis?",
+    "question": "A fetus of a mother with poorly controlled pregestational diabetes has a caudal developmental defect. Which congenital anomaly is classically associated with diabetic embryopathy?",
     "questionImage": null,
     "options": [
       "Sacral agenesis",
@@ -8585,7 +8585,7 @@
     "id": "MD205-2NDSHIFT-B-083",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "What laboratory threshold for serum total bile acids marks severe intrahepatic cholestasis of pregnancy that confers an increased risk of sudden intrauterine fetal demise?",
+    "question": "A patient with intrahepatic cholestasis of pregnancy has a peak total serum bile acid concentration of 112 µmol/L. Which threshold places her in the category associated with substantially increased stillbirth risk?",
     "questionImage": null,
     "options": [
       "Total bile acids of 20 µmol/L",
@@ -8635,7 +8635,7 @@
     "id": "MD205-2NDSHIFT-B-085",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "Why does the target dose of levothyroxine typically need to be increased by twenty-five to thirty percent in pregnant women with preexisting primary hypothyroidism?",
+    "question": "A pregnant patient with established primary hypothyroidism requires a higher levothyroxine dose than before conception. Which pregnancy-related change is the principal explanation?",
     "questionImage": null,
     "options": [
       "Placental deiodinase completely blocks maternal T4 synthesis",
@@ -8910,7 +8910,7 @@
     "id": "MD205-2NDSHIFT-B-096",
     "subject": "Obstetrics and Gynecology",
     "topic": "2nd Shifting B",
-    "question": "During an assisted vaginal breech delivery of a frank breech fetus at term, the fetal legs and trunk have delivered to the level of the umbilicus. Which classic obstetric maneuver is used to promote head flexion and deliver the aftercoming head?",
+    "question": "During vaginal breech birth, the fetal trunk has delivered and the aftercoming head remains extended. Which maneuver is used to maintain flexion and guide delivery of the aftercoming head?",
     "questionImage": null,
     "options": [
       "Mauriceau-Smellie-Veit maneuver",
